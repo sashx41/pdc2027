@@ -18,7 +18,7 @@ Not usable from the session: pdc.tv match centre (needs JavaScript), skysports.c
 
 - A score goes into the file only when two sources agree (dartsscores and dartsorakel; Wikipedia stands in for one of them). One source alone: the match stays as it is and the report names it.
 - Averages come from dartsorakel, one decimal. Missing average: leave the field out, never guess.
-- A finished match: `status: "done"`, both `sets`, `winner`, the date it was played. A match in play when the update runs: leave it `scheduled`; the file is updated after sessions, not during.
+- A finished match: `status: "done"`, both `sets`, `winner`, the date it was played. A match in play when the update runs (owner 390 a, 11 Dec): `status: "live"` with the `sets` won so far on both players, no `winner`, no averages. Only when dartsscores shows it in progress with a set score; a match that has started but shows no score yet stays `scheduled`. The page shows a LIVE badge next to the "as of" time.
 - Round 2 and later: add the match with its `slot` (round 1 slots 1 and 2 feed round 2 slot 1, and so on), its date from the order of play, `status: "scheduled"`, as soon as both players are known. The players' `name` strings are the `winner` strings of the feeding matches.
 - `updatedAt` is set to the time of the change (UTC). Every push runs `node validate.js`; a file that fails is not pushed.
 - Never remove a match. A correction changes the value and adds a line to CHANGELOG.md with the source.
@@ -30,7 +30,7 @@ Sessions at Alexandra Palace: afternoon from 12:30 UK (13:30 Berlin), evening fr
 The scheduled task runs at 10 past the hour, Berlin time:
 
 - 08:10: catches anything the midnight run missed from the evening before.
-- 13:10 to 23:10 and 00:10, every hour: matches that finished during the sessions. A match still in play stays `scheduled`; the next run picks it up.
+- 13:10 to 23:10 and 00:10, every hour: matches that finished during the sessions. A match in play is written as `live` with its set score; the next run finishes it.
 
 Outside the days of play the task finds nothing and pushes nothing.
 
