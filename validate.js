@@ -3,18 +3,24 @@ const fs = require('fs');
 const data = JSON.parse(fs.readFileSync('wc2027.json', 'utf8'));
 const fail = (msg) => { console.error('INVALID: ' + msg); process.exit(1); };
 const ROUND_IDS = ['r1', 'r2', 'r3', 'r4', 'qf', 'sf', 'f'];
+const SLOTS = { r1: 64, r2: 32, r3: 16, r4: 8, qf: 4, sf: 2, f: 1 };
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s);
 if (data.version !== 1) fail('version must be 1');
 if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(data.updatedAt)) fail('updatedAt must be an ISO UTC time');
+if (!Array.isArray(data.sources) || !data.sources.every((s) => typeof s === 'string' && s.startsWith('https://'))) fail('sources must be https URLs');
 if (!Array.isArray(data.rounds) || data.rounds.map((r) => r.id).join() !== ROUND_IDS.join()) fail('rounds must be ' + ROUND_IDS.join(', '));
 const ids = new Set();
 for (const round of data.rounds) {
   if (!round.name || !round.name.en || !round.name.de) fail(round.id + ': name.en and name.de');
   if (!Number.isInteger(round.bestOf) || round.bestOf % 2 === 0) fail(round.id + ': bestOf must be odd');
   const toWin = (round.bestOf + 1) / 2;
+  const slots = new Set();
   for (const m of round.matches) {
     if (!m.id || ids.has(m.id)) fail(round.id + ': every match needs a unique id');
     ids.add(m.id);
+    if (!Number.isInteger(m.slot) || m.slot < 1 || m.slot > SLOTS[round.id] || slots.has(m.slot)) fail(m.id + ': slot 1 to ' + SLOTS[round.id] + ', unique');
+    slots.add(m.slot);
+    if (m.session != null && !['afternoon', 'evening'].includes(m.session)) fail(m.id + ': session afternoon or evening');
     if (!isDate(m.date)) fail(m.id + ': date YYYY-MM-DD');
     if (!Array.isArray(m.players) || m.players.length !== 2) fail(m.id + ': two players');
     m.players.forEach((p, i) => {
@@ -22,7 +28,10 @@ for (const round of data.rounds) {
       if (p.seed != null && !(Number.isInteger(p.seed) && p.seed >= 1 && p.seed <= 32)) fail(m.id + ': seed 1 to 32');
       if (p.sets != null && !(Number.isInteger(p.sets) && p.sets >= 0 && p.sets <= toWin)) fail(m.id + ': sets 0 to ' + toWin);
       if (p.average != null && !(typeof p.average === 'number' && p.average > 0 && p.average < 130)) fail(m.id + ': average');
+      if (p.country != null && !/^[A-Z]{2}$/.test(p.country)) fail(m.id + ': country ISO two letters');
+      ['legs', 'oneEighties'].forEach((k) => { if (p[k] != null && !(Number.isInteger(p[k]) && p[k] >= 0)) fail(m.id + ': ' + k); });
     });
+    if (m.status === 'scheduled' && m.players.some((p) => p.sets != null || m.winner)) fail(m.id + ': a scheduled match has no sets and no winner');
     if (!['scheduled', 'live', 'done'].includes(m.status)) fail(m.id + ': status scheduled, live or done');
     if (m.status === 'done') {
       const [a, b] = m.players;

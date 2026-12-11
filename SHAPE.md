@@ -1,0 +1,56 @@
+# wc2027.json: the shape
+
+The 99darts World Championship pages are built against this text, not against the file of the day. Version 1. Fields never change meaning; new fields are only added.
+
+## Top level
+
+| field | type | meaning |
+|---|---|---|
+| `version` | 1 | shape version |
+| `tournament`, `venue` | string | names, English |
+| `firstDay`, `final` | `YYYY-MM-DD` | tournament dates |
+| `updatedAt` | ISO UTC, `2026-12-11T09:40:00Z` | when the file was last changed. The page shows it as its "as of" time. Never the word "live" |
+| `sources` | string[] | where the data came from |
+| `rounds` | round[] | always the 7 rounds below, in this order |
+
+## Round
+
+| field | meaning |
+|---|---|
+| `id` | `r1`, `r2`, `r3`, `r4`, `qf`, `sf`, `f` |
+| `name.en`, `name.de` | round name per language |
+| `bestOf` | sets; a match is won with `(bestOf + 1) / 2` sets |
+| `matches` | match[]; a round with no played or scheduled match has `[]` |
+
+## Match
+
+| field | required | meaning |
+|---|---|---|
+| `id` | yes | unique, `<round>-<slot>`, e.g. `r1-07`, `qf-3` |
+| `slot` | yes | position in the draw, 1 to 64 in round 1, 1 to 32 in round 2, 16, 8, 4, 2, 1. Slot `n` of a round feeds slot `ceil(n / 2)` of the next round, so the tree can be derived: round 1 slots 1 and 2 play each other in round 2 slot 1 |
+| `date` | yes | `YYYY-MM-DD`, local London date; for a scheduled match the planned day |
+| `session` | no | `afternoon` or `evening` |
+| `status` | yes | `scheduled` (not started), `live` (playing now), `done` (finished) |
+| `players` | yes | exactly two, in draw order (the seed or higher half first) |
+| `winner` | done only | the `name` of one of the two players |
+| `order` | no | integer, the match's order within its session on stage (1 first) |
+
+## Player
+
+| field | required | meaning |
+|---|---|---|
+| `name` | yes | as pdc.tv writes it |
+| `seed` | no | 1 to 32 |
+| `country` | no | ISO 3166 two letters; filled at least for `DE` so the German page can lead with the Germans |
+| `sets` | done or live | sets won so far |
+| `average` | no | three dart average of the match, one decimal |
+| `legs` | no | legs won in the match |
+| `oneEighties` | no | 180s thrown in the match |
+
+## Rules a reader may rely on
+
+- A `done` match has both `sets`, one of them equal to `(bestOf + 1) / 2`, and a `winner` that matches the sets.
+- A `scheduled` match has no `sets`, no `winner`.
+- A player of round `n + 1` appears exactly as the `winner` string of a round `n` match, so a reader can follow a player by name.
+- Nothing in the file is ever deleted; a correction changes a value and `updatedAt`.
+- `node validate.js` enforces all of this and runs on every push; a file that fails is not on `main`.

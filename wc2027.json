@@ -4,15 +4,1076 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-11T09:20:00Z",
-  "source": "https://www.pdc.tv/",
+  "updatedAt": "2026-12-11T09:40:00Z",
   "rounds": [
-    { "id": "r1", "name": { "en": "First round", "de": "1. Runde" }, "bestOf": 5, "matches": [] },
-    { "id": "r2", "name": { "en": "Second round", "de": "2. Runde" }, "bestOf": 5, "matches": [] },
-    { "id": "r3", "name": { "en": "Third round", "de": "3. Runde" }, "bestOf": 7, "matches": [] },
-    { "id": "r4", "name": { "en": "Fourth round", "de": "Achtelfinale" }, "bestOf": 7, "matches": [] },
-    { "id": "qf", "name": { "en": "Quarterfinals", "de": "Viertelfinale" }, "bestOf": 9, "matches": [] },
-    { "id": "sf", "name": { "en": "Semifinals", "de": "Halbfinale" }, "bestOf": 11, "matches": [] },
-    { "id": "f", "name": { "en": "Final", "de": "Finale" }, "bestOf": 13, "matches": [] }
+    {
+      "id": "r1",
+      "name": {
+        "en": "First round",
+        "de": "1. Runde"
+      },
+      "bestOf": 5,
+      "matches": [
+        {
+          "id": "r1-01",
+          "slot": 1,
+          "date": "2026-12-11",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Luke Littler",
+              "seed": 1
+            },
+            {
+              "name": "Christian Kist"
+            }
+          ]
+        },
+        {
+          "id": "r1-02",
+          "slot": 2,
+          "date": "2026-12-12",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Maik Kuivenhoven"
+            },
+            {
+              "name": "Adam Sevada"
+            }
+          ]
+        },
+        {
+          "id": "r1-03",
+          "slot": 3,
+          "date": "2026-12-11",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Joe Cullen",
+              "seed": 32
+            },
+            {
+              "name": "Tommy Morris"
+            }
+          ]
+        },
+        {
+          "id": "r1-04",
+          "slot": 4,
+          "date": "2026-12-12",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Scott Williams"
+            },
+            {
+              "name": "Jeffrey de Zwaan"
+            }
+          ]
+        },
+        {
+          "id": "r1-05",
+          "slot": 5,
+          "date": "2026-12-13",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Chris Dobey",
+              "seed": 16
+            },
+            {
+              "name": "Cor Dekker"
+            }
+          ]
+        },
+        {
+          "id": "r1-06",
+          "slot": 6,
+          "date": "2026-12-13",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ian White"
+            },
+            {
+              "name": "Kam Weng Cheng"
+            }
+          ]
+        },
+        {
+          "id": "r1-07",
+          "slot": 7,
+          "date": "2026-12-16",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Kevin Doets",
+              "seed": 17
+            },
+            {
+              "name": "Dawid Herberg"
+            }
+          ]
+        },
+        {
+          "id": "r1-08",
+          "slot": 8,
+          "date": "2026-12-13",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Connor Scutt"
+            },
+            {
+              "name": "Carl Wilson"
+            }
+          ]
+        },
+        {
+          "id": "r1-09",
+          "slot": 9,
+          "date": "2026-12-12",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "James Wade",
+              "seed": 8
+            },
+            {
+              "name": "Beau Greaves"
+            }
+          ]
+        },
+        {
+          "id": "r1-10",
+          "slot": 10,
+          "date": "2026-12-12",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Gabriel Clemens",
+              "country": "DE"
+            },
+            {
+              "name": "Mal Cuming"
+            }
+          ]
+        },
+        {
+          "id": "r1-11",
+          "slot": 11,
+          "date": "2026-12-12",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Cameron Menzies",
+              "seed": 25
+            },
+            {
+              "name": "Jack Drayton"
+            }
+          ]
+        },
+        {
+          "id": "r1-12",
+          "slot": 12,
+          "date": "2026-12-11",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Jeffrey de Graaf"
+            },
+            {
+              "name": "David Fidler"
+            }
+          ]
+        },
+        {
+          "id": "r1-13",
+          "slot": 13,
+          "date": "2026-12-19",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Nathan Aspinall",
+              "seed": 9
+            },
+            {
+              "name": "Jimmy van Schie"
+            }
+          ]
+        },
+        {
+          "id": "r1-14",
+          "slot": 14,
+          "date": "2026-12-12",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Callan Rydz"
+            },
+            {
+              "name": "Kaya Baysal"
+            }
+          ]
+        },
+        {
+          "id": "r1-15",
+          "slot": 15,
+          "date": "2026-12-14",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Rob Cross",
+              "seed": 24
+            },
+            {
+              "name": "Derek Coulson"
+            }
+          ]
+        },
+        {
+          "id": "r1-16",
+          "slot": 16,
+          "date": "2026-12-19",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ricardo Pietreczko",
+              "country": "DE"
+            },
+            {
+              "name": "Daniel Klose",
+              "country": "DE"
+            }
+          ]
+        },
+        {
+          "id": "r1-17",
+          "slot": 17,
+          "date": "2026-12-16",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Luke Humphries",
+              "seed": 4
+            },
+            {
+              "name": "Owen Bates"
+            }
+          ]
+        },
+        {
+          "id": "r1-18",
+          "slot": 18,
+          "date": "2026-12-17",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Bradley Brooks"
+            },
+            {
+              "name": "Paul Krohne",
+              "country": "DE"
+            }
+          ]
+        },
+        {
+          "id": "r1-19",
+          "slot": 19,
+          "date": "2026-12-18",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "William O'Connor",
+              "seed": 29
+            },
+            {
+              "name": "Lihao Wen"
+            }
+          ]
+        },
+        {
+          "id": "r1-20",
+          "slot": 20,
+          "date": "2026-12-17",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ritchie Edhouse"
+            },
+            {
+              "name": "Darius Labanauskas"
+            }
+          ]
+        },
+        {
+          "id": "r1-21",
+          "slot": 21,
+          "date": "2026-12-16",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Josh Rock",
+              "seed": 13
+            },
+            {
+              "name": "Adam Gawlas"
+            }
+          ]
+        },
+        {
+          "id": "r1-22",
+          "slot": 22,
+          "date": "2026-12-15",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "James Hurrell"
+            },
+            {
+              "name": "Charlie Manby"
+            }
+          ]
+        },
+        {
+          "id": "r1-23",
+          "slot": 23,
+          "date": "2026-12-17",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Jermaine Wattimena",
+              "seed": 20
+            },
+            {
+              "name": "Jesus Salate"
+            }
+          ]
+        },
+        {
+          "id": "r1-24",
+          "slot": 24,
+          "date": "2026-12-17",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ricky Evans"
+            },
+            {
+              "name": "Darryl Pilgrim"
+            }
+          ]
+        },
+        {
+          "id": "r1-25",
+          "slot": 25,
+          "date": "2026-12-15",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Jonny Clayton",
+              "seed": 5
+            },
+            {
+              "name": "Joe Hunt"
+            }
+          ]
+        },
+        {
+          "id": "r1-26",
+          "slot": 26,
+          "date": "2026-12-15",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Cristo Reyes"
+            },
+            {
+              "name": "Archie Self"
+            }
+          ]
+        },
+        {
+          "id": "r1-27",
+          "slot": 27,
+          "date": "2026-12-13",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Andrew Gilding",
+              "seed": 28
+            },
+            {
+              "name": "Lok Yin Lee"
+            }
+          ]
+        },
+        {
+          "id": "r1-28",
+          "slot": 28,
+          "date": "2026-12-14",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Kim Huybrechts"
+            },
+            {
+              "name": "Haruki Muramatsu"
+            }
+          ]
+        },
+        {
+          "id": "r1-29",
+          "slot": 29,
+          "date": "2026-12-18",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Martin Schindler",
+              "seed": 12,
+              "country": "DE"
+            },
+            {
+              "name": "Mario Vandenbogaerde"
+            }
+          ]
+        },
+        {
+          "id": "r1-30",
+          "slot": 30,
+          "date": "2026-12-16",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Karel Sedlacek"
+            },
+            {
+              "name": "David Munyua"
+            }
+          ]
+        },
+        {
+          "id": "r1-31",
+          "slot": 31,
+          "date": "2026-12-19",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Krzysztof Ratajski",
+              "seed": 21
+            },
+            {
+              "name": "Jim Long"
+            }
+          ]
+        },
+        {
+          "id": "r1-32",
+          "slot": 32,
+          "date": "2026-12-16",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Sebastian Bialecki"
+            },
+            {
+              "name": "Christian Perez"
+            }
+          ]
+        },
+        {
+          "id": "r1-33",
+          "slot": 33,
+          "date": "2026-12-13",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Gian van Veen",
+              "seed": 2
+            },
+            {
+              "name": "Fred Krueger"
+            }
+          ]
+        },
+        {
+          "id": "r1-34",
+          "slot": 34,
+          "date": "2026-12-18",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Peter Wright"
+            },
+            {
+              "name": "Henry Coates"
+            }
+          ]
+        },
+        {
+          "id": "r1-35",
+          "slot": 35,
+          "date": "2026-12-15",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Daryl Gurney",
+              "seed": 31
+            },
+            {
+              "name": "Andras Borbely"
+            }
+          ]
+        },
+        {
+          "id": "r1-36",
+          "slot": 36,
+          "date": "2026-12-17",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Mensur Suljovic"
+            },
+            {
+              "name": "Stef Kosters"
+            }
+          ]
+        },
+        {
+          "id": "r1-37",
+          "slot": 37,
+          "date": "2026-12-19",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Danny Noppert",
+              "seed": 15
+            },
+            {
+              "name": "Brayden Hall"
+            }
+          ]
+        },
+        {
+          "id": "r1-38",
+          "slot": 38,
+          "date": "2026-12-15",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Justin Hood"
+            },
+            {
+              "name": "Daniel Larsson"
+            }
+          ]
+        },
+        {
+          "id": "r1-39",
+          "slot": 39,
+          "date": "2026-12-13",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Gary Anderson",
+              "seed": 18
+            },
+            {
+              "name": "Jurjen van der Velde"
+            }
+          ]
+        },
+        {
+          "id": "r1-40",
+          "slot": 40,
+          "date": "2026-12-14",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Michael Smith"
+            },
+            {
+              "name": "Brody Klinge"
+            }
+          ]
+        },
+        {
+          "id": "r1-41",
+          "slot": 41,
+          "date": "2026-12-14",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ross Smith",
+              "seed": 7
+            },
+            {
+              "name": "Rusty-Jake Rodriguez"
+            }
+          ]
+        },
+        {
+          "id": "r1-42",
+          "slot": 42,
+          "date": "2026-12-16",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Rob Owen"
+            },
+            {
+              "name": "David Cameron"
+            }
+          ]
+        },
+        {
+          "id": "r1-43",
+          "slot": 43,
+          "date": "2026-12-12",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Niels Zonneveld",
+              "seed": 26
+            },
+            {
+              "name": "Gary Mawson"
+            }
+          ]
+        },
+        {
+          "id": "r1-44",
+          "slot": 44,
+          "date": "2026-12-13",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Madars Razma"
+            },
+            {
+              "name": "Paolo Nebrida"
+            }
+          ]
+        },
+        {
+          "id": "r1-45",
+          "slot": 45,
+          "date": "2026-12-17",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Stephen Bunting",
+              "seed": 10
+            },
+            {
+              "name": "Motomu Sakai"
+            }
+          ]
+        },
+        {
+          "id": "r1-46",
+          "slot": 46,
+          "date": "2026-12-13",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Lukas Wenig",
+              "country": "DE"
+            },
+            {
+              "name": "Vicky Pruim"
+            }
+          ]
+        },
+        {
+          "id": "r1-47",
+          "slot": 47,
+          "date": "2026-12-17",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Dirk van Duijvenbode",
+              "seed": 23
+            },
+            {
+              "name": "Rudie van Staden"
+            }
+          ]
+        },
+        {
+          "id": "r1-48",
+          "slot": 48,
+          "date": "2026-12-16",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Raymond van Barneveld"
+            },
+            {
+              "name": "Gemma Hayter"
+            }
+          ]
+        },
+        {
+          "id": "r1-49",
+          "slot": 49,
+          "date": "2026-12-17",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Gerwyn Price",
+              "seed": 3
+            },
+            {
+              "name": "Raymond Smith"
+            }
+          ]
+        },
+        {
+          "id": "r1-50",
+          "slot": 50,
+          "date": "2026-12-15",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Alan Soutar"
+            },
+            {
+              "name": "Alexander Merkx"
+            }
+          ]
+        },
+        {
+          "id": "r1-51",
+          "slot": 51,
+          "date": "2026-12-16",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Niko Springer",
+              "seed": 30,
+              "country": "DE"
+            },
+            {
+              "name": "Tom Bissell"
+            }
+          ]
+        },
+        {
+          "id": "r1-52",
+          "slot": 52,
+          "date": "2026-12-18",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Brendan Dolan"
+            },
+            {
+              "name": "Ryuta Arihara"
+            }
+          ]
+        },
+        {
+          "id": "r1-53",
+          "slot": 53,
+          "date": "2026-12-15",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ryan Searle",
+              "seed": 14
+            },
+            {
+              "name": "Tom Sykes"
+            }
+          ]
+        },
+        {
+          "id": "r1-54",
+          "slot": 54,
+          "date": "2026-12-18",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Mickey Mansell"
+            },
+            {
+              "name": "Cam Crabtree"
+            }
+          ]
+        },
+        {
+          "id": "r1-55",
+          "slot": 55,
+          "date": "2026-12-19",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Luke Woodhouse",
+              "seed": 19
+            },
+            {
+              "name": "Ben Robb"
+            }
+          ]
+        },
+        {
+          "id": "r1-56",
+          "slot": 56,
+          "date": "2026-12-19",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Richard Veenstra"
+            },
+            {
+              "name": "Man Lok Leung"
+            }
+          ]
+        },
+        {
+          "id": "r1-57",
+          "slot": 57,
+          "date": "2026-12-18",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Michael van Gerwen",
+              "seed": 6
+            },
+            {
+              "name": "José Marques"
+            }
+          ]
+        },
+        {
+          "id": "r1-58",
+          "slot": 58,
+          "date": "2026-12-18",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Keane Barry"
+            },
+            {
+              "name": "Fallon Sherrock"
+            }
+          ]
+        },
+        {
+          "id": "r1-59",
+          "slot": 59,
+          "date": "2026-12-18",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ryan Joyce",
+              "seed": 27
+            },
+            {
+              "name": "Leon Weber",
+              "country": "DE"
+            }
+          ]
+        },
+        {
+          "id": "r1-60",
+          "slot": 60,
+          "date": "2026-12-19",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Mike De Decker"
+            },
+            {
+              "name": "Nitin Kumar"
+            }
+          ]
+        },
+        {
+          "id": "r1-61",
+          "slot": 61,
+          "date": "2026-12-12",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Wessel Nijman",
+              "seed": 11
+            },
+            {
+              "name": "Jamai van den Herik"
+            }
+          ]
+        },
+        {
+          "id": "r1-62",
+          "slot": 62,
+          "date": "2026-12-11",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Max Hopp",
+              "country": "DE"
+            },
+            {
+              "name": "Greg Ritchie"
+            }
+          ]
+        },
+        {
+          "id": "r1-63",
+          "slot": 63,
+          "date": "2026-12-15",
+          "session": "evening",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Damon Heta",
+              "seed": 22
+            },
+            {
+              "name": "Anton Östlund"
+            }
+          ]
+        },
+        {
+          "id": "r1-64",
+          "slot": 64,
+          "date": "2026-12-19",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Dave Chisnall"
+            },
+            {
+              "name": "Lisa Ashton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": {
+        "en": "Second round",
+        "de": "2. Runde"
+      },
+      "bestOf": 5,
+      "matches": []
+    },
+    {
+      "id": "r3",
+      "name": {
+        "en": "Third round",
+        "de": "3. Runde"
+      },
+      "bestOf": 7,
+      "matches": []
+    },
+    {
+      "id": "r4",
+      "name": {
+        "en": "Fourth round",
+        "de": "Achtelfinale"
+      },
+      "bestOf": 7,
+      "matches": []
+    },
+    {
+      "id": "qf",
+      "name": {
+        "en": "Quarterfinals",
+        "de": "Viertelfinale"
+      },
+      "bestOf": 9,
+      "matches": []
+    },
+    {
+      "id": "sf",
+      "name": {
+        "en": "Semifinals",
+        "de": "Halbfinale"
+      },
+      "bestOf": 11,
+      "matches": []
+    },
+    {
+      "id": "f",
+      "name": {
+        "en": "Final",
+        "de": "Finale"
+      },
+      "bestOf": 13,
+      "matches": []
+    }
+  ],
+  "sources": [
+    "https://www.skysports.com/darts/news/13618783/world-darts-championship-2027-schedule-and-dates-for-luke-littler-michael-van-gerwen-beau-greaves-matches-confirmed",
+    "https://cswdarts.co.uk/darts/world-darts-championship/2027/draw"
   ]
 }
