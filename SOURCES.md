@@ -30,7 +30,7 @@ Sessions at Alexandra Palace: afternoon from 12:30 UK (13:30 Berlin), evening fr
 The scheduled task runs at 10 past the hour, Berlin time:
 
 - 08:10: catches anything the midnight run missed from the evening before.
-- 13:10 to 23:10 and 00:10, every hour: matches that finished during the sessions. A match in play is written as `live` with its set score; the next run finishes it.
+- 13:10 to 23:10 and 00:10, every hour, plus a second task at 13:40 to 23:40: every half hour during the sessions. A match in play is written as `live` with its set score; the next run finishes it.
 
 Outside the days of play the task finds nothing and pushes nothing.
 
