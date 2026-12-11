@@ -9,3 +9,4 @@ jobs:
         with:
           node-version: 20
       - run: node validate.js
+      - run: node render.js --check

@@ -27,7 +27,15 @@ Not usable from the session: pdc.tv match centre (needs JavaScript), skysports.c
 
 Sessions at Alexandra Palace: afternoon from 12:30 UK (13:30 Berlin), evening from 19:00 UK (20:00 Berlin), the evening ends around 23:00 UK (midnight Berlin).
 
-- 08:10 Berlin: the previous evening's matches.
-- 18:10 Berlin: the afternoon's matches (on days with an afternoon session).
+The scheduled task runs at 10 past the hour, Berlin time:
+
+- 08:10: catches anything the midnight run missed from the evening before.
+- 13:10 to 23:10 and 00:10, every hour: matches that finished during the sessions. A match still in play stays `scheduled`; the next run picks it up.
+
+Outside the days of play the task finds nothing and pushes nothing.
 
 Days of play: 11 to 23 Dec, 27 to 30 Dec, 1 to 3 Jan 2027. No play 24 to 26 Dec and 31 Dec.
+
+## After every change
+
+`node render.js` writes `wc2027.md` and `wc2027.de.md` from the JSON: the same results as plain Markdown tables, so search engines and AI tools can read them without running the page. Both files are committed with the JSON; the workflow fails when they are out of date (`node render.js --check`).

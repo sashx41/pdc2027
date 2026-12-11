@@ -54,3 +54,7 @@ The 99darts World Championship pages are built against this text, not against th
 - A player of round `n + 1` appears exactly as the `winner` string of a round `n` match, so a reader can follow a player by name.
 - Nothing in the file is ever deleted; a correction changes a value and `updatedAt`.
 - `node validate.js` enforces all of this and runs on every push; a file that fails is not on `main`.
+
+## Markdown twins
+
+`wc2027.md` (English) and `wc2027.de.md` (German) are rendered from the JSON by `node render.js` and carry the same results as tables, one per round, with the `updatedAt` time as an "as of" line. They exist for readers without JavaScript, search engines and AI tools. They are derived; the JSON stays the source.
