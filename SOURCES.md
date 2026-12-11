@@ -16,8 +16,9 @@ Not usable from the session: pdc.tv match centre (needs JavaScript), skysports.c
 
 ## Rules
 
-- A score goes into the file only when two sources agree (dartsscores and dartsorakel; Wikipedia stands in for one of them). One source alone: the match stays as it is and the report names it.
-- Averages come from dartsorakel, one decimal. Missing average: leave the field out, never guess.
+- A finished score from dartsscores (shown as FT with a set score) goes into the file at once; dartsscores is the one source that is current during a session (owner, 11 Dec 2026 evening, after the first night showed dartsorakel, Wikipedia and ESPN hours behind). A second source that later disagrees corrects the value through CHANGELOG.md. A score that only a slower source has (dartsorakel, Wikipedia, ESPN) and dartsscores does not yet show: wait for dartsscores. A match that dartsscores marks finished without a score ("Final score to follow") stays as it is.
+- Averages may be added to a `done` match by a later run, as soon as dartsorakel has them. Adding a missing average is not a correction and needs no CHANGELOG line.
+- Averages come from dartsorakel, one decimal. Missing average: leave the field out, never guess. The fetch tool often returns a stored copy of dartsorakel that is hours old; the retrieved_at note says how old.
 - A finished match: `status: "done"`, both `sets`, `winner`, the date it was played. A match in play when the update runs (owner 390 a, 11 Dec): `status: "live"` with the `sets` won so far on both players, no `winner`, no averages. Only when dartsscores shows it in progress with a set score; a match that has started but shows no score yet stays `scheduled`. The page shows a LIVE badge next to the "as of" time.
 - Round 2 and later: add the match with its `slot` (round 1 slots 1 and 2 feed round 2 slot 1, and so on), its date from the order of play, `status: "scheduled"`, as soon as both players are known. The players' `name` strings are the `winner` strings of the feeding matches.
 - `updatedAt` is set to the time of the change (UTC). Every push runs `node validate.js`; a file that fails is not pushed.
