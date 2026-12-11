@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "tournament": "2027 PDC World Darts Championship",
+  "venue": "Alexandra Palace, London",
+  "firstDay": "2026-12-11",
+  "final": "2027-01-03",
+  "updatedAt": "2026-12-11T09:20:00Z",
+  "source": "https://www.pdc.tv/",
+  "rounds": [
+    { "id": "r1", "name": { "en": "First round", "de": "1. Runde" }, "bestOf": 5, "matches": [] },
+    { "id": "r2", "name": { "en": "Second round", "de": "2. Runde" }, "bestOf": 5, "matches": [] },
+    { "id": "r3", "name": { "en": "Third round", "de": "3. Runde" }, "bestOf": 7, "matches": [] },
+    { "id": "r4", "name": { "en": "Fourth round", "de": "Achtelfinale" }, "bestOf": 7, "matches": [] },
+    { "id": "qf", "name": { "en": "Quarterfinals", "de": "Viertelfinale" }, "bestOf": 9, "matches": [] },
+    { "id": "sf", "name": { "en": "Semifinals", "de": "Halbfinale" }, "bestOf": 11, "matches": [] },
+    { "id": "f", "name": { "en": "Final", "de": "Finale" }, "bestOf": 13, "matches": [] }
+  ]
+}

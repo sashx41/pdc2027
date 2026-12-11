@@ -1,0 +1,36 @@
+// Checks wc2027.json before it goes live. No dependencies: node validate.js
+const fs = require('fs');
+const data = JSON.parse(fs.readFileSync('wc2027.json', 'utf8'));
+const fail = (msg) => { console.error('INVALID: ' + msg); process.exit(1); };
+const ROUND_IDS = ['r1', 'r2', 'r3', 'r4', 'qf', 'sf', 'f'];
+const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s);
+if (data.version !== 1) fail('version must be 1');
+if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(data.updatedAt)) fail('updatedAt must be an ISO UTC time');
+if (!Array.isArray(data.rounds) || data.rounds.map((r) => r.id).join() !== ROUND_IDS.join()) fail('rounds must be ' + ROUND_IDS.join(', '));
+const ids = new Set();
+for (const round of data.rounds) {
+  if (!round.name || !round.name.en || !round.name.de) fail(round.id + ': name.en and name.de');
+  if (!Number.isInteger(round.bestOf) || round.bestOf % 2 === 0) fail(round.id + ': bestOf must be odd');
+  const toWin = (round.bestOf + 1) / 2;
+  for (const m of round.matches) {
+    if (!m.id || ids.has(m.id)) fail(round.id + ': every match needs a unique id');
+    ids.add(m.id);
+    if (!isDate(m.date)) fail(m.id + ': date YYYY-MM-DD');
+    if (!Array.isArray(m.players) || m.players.length !== 2) fail(m.id + ': two players');
+    m.players.forEach((p, i) => {
+      if (!p || typeof p.name !== 'string' || !p.name) fail(m.id + ': player ' + (i + 1) + ' name');
+      if (p.seed != null && !(Number.isInteger(p.seed) && p.seed >= 1 && p.seed <= 32)) fail(m.id + ': seed 1 to 32');
+      if (p.sets != null && !(Number.isInteger(p.sets) && p.sets >= 0 && p.sets <= toWin)) fail(m.id + ': sets 0 to ' + toWin);
+      if (p.average != null && !(typeof p.average === 'number' && p.average > 0 && p.average < 130)) fail(m.id + ': average');
+    });
+    if (!['scheduled', 'live', 'done'].includes(m.status)) fail(m.id + ': status scheduled, live or done');
+    if (m.status === 'done') {
+      const [a, b] = m.players;
+      if (a.sets == null || b.sets == null) fail(m.id + ': a done match needs both set counts');
+      if (Math.max(a.sets, b.sets) !== toWin || a.sets === b.sets) fail(m.id + ': a done match ends ' + toWin + ' to less');
+      if (!m.winner || (m.winner !== a.name && m.winner !== b.name)) fail(m.id + ': winner must be one of the players');
+      if ((a.sets > b.sets ? a.name : b.name) !== m.winner) fail(m.id + ': winner does not match the sets');
+    }
+  }
+}
+console.log('ok: ' + ids.size + ' matches');
