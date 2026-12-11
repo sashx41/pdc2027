@@ -4,7 +4,7 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-11T22:16:25Z",
+  "updatedAt": "2026-12-11T23:16:44Z",
   "rounds": [
     {
       "id": "r1",
@@ -197,15 +197,18 @@
           "slot": 12,
           "date": "2026-12-11",
           "session": "evening",
-          "status": "scheduled",
+          "status": "done",
           "players": [
             {
-              "name": "Jeffrey de Graaf"
+              "name": "Jeffrey de Graaf",
+              "sets": 3
             },
             {
-              "name": "David Fidler"
+              "name": "David Fidler",
+              "sets": 0
             }
-          ]
+          ],
+          "winner": "Jeffrey de Graaf"
         },
         {
           "id": "r1-13",
