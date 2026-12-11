@@ -1,0 +1,33 @@
+# Sources and the update routine
+
+Checked 11 Dec 2026 from the Claude session (which hosts its fetch tool can read). The routine below is what the scheduled update follows; a person updating by hand follows it too.
+
+## Sources, in the order to read them
+
+1. **dartsscores.co.uk**, https://dartsscores.co.uk/world-darts-championship
+   Order of play with times, and set scores as matches finish ("Last 128, Bo5 sets", "FT"). Fast, readable, the first source for scores.
+2. **dartsorakel.com**, https://www.dartsorakel.com/ ("Latest results")
+   Set scores and both players' three dart averages, per match a stats page `https://dartsorakel.com/match/stats/<id>`. The source for averages and the second source for scores.
+3. **Wikipedia**, https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship
+   The draw with results and averages in the bracket, usually within hours. Third source; its stored copy can lag a day.
+4. **Sky Sports darts news** (schedule and reports, https://www.skysports.com/darts/news) and **ESPN** (https://www.espn.co.uk/darts/) for a report when the three above disagree.
+
+Not usable from the session: pdc.tv match centre (needs JavaScript), skysports.com/darts/results, BBC Sport, Flashscore, mastercaller, dartsdatabase (blocked or not rendered).
+
+## Rules
+
+- A score goes into the file only when two sources agree (dartsscores and dartsorakel; Wikipedia stands in for one of them). One source alone: the match stays as it is and the report names it.
+- Averages come from dartsorakel, one decimal. Missing average: leave the field out, never guess.
+- A finished match: `status: "done"`, both `sets`, `winner`, the date it was played. A match in play when the update runs: leave it `scheduled`; the file is updated after sessions, not during.
+- Round 2 and later: add the match with its `slot` (round 1 slots 1 and 2 feed round 2 slot 1, and so on), its date from the order of play, `status: "scheduled"`, as soon as both players are known. The players' `name` strings are the `winner` strings of the feeding matches.
+- `updatedAt` is set to the time of the change (UTC). Every push runs `node validate.js`; a file that fails is not pushed.
+- Never remove a match. A correction changes the value and adds a line to CHANGELOG.md with the source.
+
+## When
+
+Sessions at Alexandra Palace: afternoon from 12:30 UK (13:30 Berlin), evening from 19:00 UK (20:00 Berlin), the evening ends around 23:00 UK (midnight Berlin).
+
+- 08:10 Berlin: the previous evening's matches.
+- 18:10 Berlin: the afternoon's matches (on days with an afternoon session).
+
+Days of play: 11 to 23 Dec, 27 to 30 Dec, 1 to 3 Jan 2027. No play 24 to 26 Dec and 31 Dec.
