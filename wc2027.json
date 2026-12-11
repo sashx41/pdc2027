@@ -4,7 +4,7 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-11T09:40:00Z",
+  "updatedAt": "2026-12-11T20:35:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -50,16 +50,19 @@
           "slot": 3,
           "date": "2026-12-11",
           "session": "evening",
-          "status": "scheduled",
+          "status": "done",
           "players": [
             {
               "name": "Joe Cullen",
-              "seed": 32
+              "seed": 32,
+              "sets": 3
             },
             {
-              "name": "Tommy Morris"
+              "name": "Tommy Morris",
+              "sets": 1
             }
-          ]
+          ],
+          "winner": "Joe Cullen"
         },
         {
           "id": "r1-04",
