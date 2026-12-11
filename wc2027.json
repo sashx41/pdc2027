@@ -4,7 +4,7 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-11T21:45:00Z",
+  "updatedAt": "2026-12-11T22:16:25Z",
   "rounds": [
     {
       "id": "r1",
@@ -19,16 +19,19 @@
           "slot": 1,
           "date": "2026-12-11",
           "session": "evening",
-          "status": "scheduled",
+          "status": "done",
           "players": [
             {
               "name": "Luke Littler",
-              "seed": 1
+              "seed": 1,
+              "sets": 3
             },
             {
-              "name": "Christian Kist"
+              "name": "Christian Kist",
+              "sets": 0
             }
-          ]
+          ],
+          "winner": "Luke Littler"
         },
         {
           "id": "r1-02",
