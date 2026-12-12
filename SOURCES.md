@@ -5,6 +5,7 @@ Checked 11 Dec 2026 from the Claude session (which hosts its fetch tool can read
 ## Sources, in the order to read them
 
 1. **dartsscores.co.uk**, https://dartsscores.co.uk/world-darts-championship
+   Read it fresh with `node read-source.js https://dartsscores.co.uk/live` (matches in progress and today's finished ones) and `node read-source.js https://dartsscores.co.uk/world-darts-championship` (results, order of play): the page's own text, straight from the site (owner 414 a, 12 Dec 2026, after the fetch tool's summaries and stored copies showed "final score to follow" and "no live matches" while the page had the score). Only when the script fails, read it with the fetch tool and say so in the report.
    Order of play with times, and set scores as matches finish ("Last 128, Bo5 sets", "FT"). Fast, readable, the first source for scores.
 2. **Oddspedia**, https://oddspedia.com/us/darts/world/pdc-world-championship (final scores only; added by the owner, 413 b, 12 Dec 2026, after it showed a final score while dartsscores still said "Final score to follow"). Its times are US Eastern.
 
