@@ -4,17 +4,22 @@
 // update), so final scores are readable without a browser. A match in play is
 // left out of the plain page; live set scores come from dartsscores /live.
 // One line per match: start (UTC) | home v away | status | sets home:away |
-// winner | last update (UTC). No dependencies.
+// winner | last update (UTC) | averages home / away (finished matches only).
+// The averages come from the match's statistics feed, the same request
+// Flashscore's own match page makes, with the page's public feed sign
+// (owner 430 a, 12 Dec 2026). No dependencies.
 const https = require('https');
 
 const URL_PAGE = 'https://www.flashscore.com/darts/world/pdc-world-championship/';
 const STATUS = { 1: 'scheduled', 2: 'live', 3: 'finished' };
 
-const get = (target, hops = 0) => new Promise((resolve, reject) => {
-  const req = https.get(target, { headers: { 'user-agent': 'Mozilla/5.0 (pdc2027-results)', accept: 'text/html' }, timeout: 30000 }, (res) => {
+const FEED = 'https://global.flashscore.ninja/2/x/feed/df_stp_1_';
+
+const get = (target, hops = 0, extra = {}) => new Promise((resolve, reject) => {
+  const req = https.get(target, { headers: { 'user-agent': 'Mozilla/5.0 (pdc2027-results)', accept: 'text/html', ...extra }, timeout: 30000 }, (res) => {
     if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && hops < 5) {
       res.resume();
-      resolve(get(new URL(res.headers.location, target).toString(), hops + 1));
+      resolve(get(new URL(res.headers.location, target).toString(), hops + 1, extra));
       return;
     }
     if (res.statusCode !== 200) { res.resume(); reject(new Error(`HTTP ${res.statusCode}`)); return; }
@@ -26,6 +31,18 @@ const get = (target, hops = 0) => new Promise((resolve, reject) => {
   req.on('timeout', () => req.destroy(new Error('timeout after 30 s')));
   req.on('error', reject);
 });
+
+// The statistics feed: rows "sN" (name), "sH" (home), "sA" (away). Returns
+// "88.57 / 89.84" or "-" when the feed has no average yet.
+const averages = (id, sign) => get(FEED + id, 0, { 'x-fsign': sign, referer: 'https://www.flashscore.com/' })
+  .then((feed) => {
+    const row = feed.split('TS÷RW¬').find((r) => /PV÷Average/.test(r));
+    if (!row) return '-';
+    const value = (side) => { const m = row.match(new RegExp('ID÷' + side + '¬PT÷VA¬PV÷([0-9.]+)')); return m ? m[1] : null; };
+    const home = value('sH'); const away = value('sA');
+    return home && away ? `${home} / ${away}` : '-';
+  })
+  .catch((err) => `failed (${err.message})`);
 
 const iso = (seconds) => (Number.isFinite(seconds) && seconds > 0 ? new Date(seconds * 1000).toISOString().replace('.000Z', 'Z') : '-');
 
@@ -44,13 +61,14 @@ get(URL_PAGE).then((html) => {
     return true;
   });
   if (records.length === 0) throw new Error('no match data in the page (layout changed?)');
-  console.log(`# ${URL_PAGE} read ${new Date().toISOString()}, ${records.length} matches`);
-  records
-    .sort((a, b) => Number(a.AD) - Number(b.AD))
-    .forEach((f) => {
+  const sign = (html.match(/"feed_sign":"([^"]+)"/) || [])[1];
+  console.log(`# ${URL_PAGE} read ${new Date().toISOString()}, ${records.length} matches${sign ? '' : ', no feed sign in the page: no averages'}`);
+  records.sort((a, b) => Number(a.AD) - Number(b.AD));
+  return Promise.all(records.map((f) => (f.AB === '3' && sign ? averages(f.AA, sign) : Promise.resolve('-'))))
+    .then((avgs) => records.forEach((f, i) => {
       const status = STATUS[f.AB] || `unknown (${f.AB})`;
       const sets = f.AG != null && f.AH != null ? `${f.AG}:${f.AH}` : '-';
       const winner = f.AS === '1' ? f.AE : f.AS === '2' ? f.AF : '-';
-      console.log([iso(Number(f.AD)), `${f.AE} v ${f.AF}`, status, sets, `winner ${winner}`, `updated ${iso(Number(f.AO))}`].join(' | '));
-    });
+      console.log([iso(Number(f.AD)), `${f.AE} v ${f.AF}`, status, sets, `winner ${winner}`, `updated ${iso(Number(f.AO))}`, `averages ${avgs[i]}`].join(' | '));
+    }));
 }).catch((err) => { console.error(`failed: ${err.message}`); process.exit(1); });

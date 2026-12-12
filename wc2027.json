@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T16:23:07Z",
-  "checkedAt": "2026-12-12T16:23:07Z",
+  "updatedAt": "2026-12-12T16:29:26Z",
+  "checkedAt": "2026-12-12T16:29:26Z",
   "rounds": [
     {
       "id": "r1",
@@ -994,12 +994,12 @@
               "name": "Wessel Nijman",
               "seed": 11,
               "sets": 3,
-              "average": 95.2
+              "average": 95.6
             },
             {
               "name": "Jamai van den Herik",
               "sets": 2,
-              "average": 93.9
+              "average": 93.1
             }
           ],
           "winner": "Wessel Nijman"
