@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T16:16:16Z",
-  "checkedAt": "2026-12-12T16:16:16Z",
+  "updatedAt": "2026-12-12T16:22:49Z",
+  "checkedAt": "2026-12-12T16:22:49Z",
   "rounds": [
     {
       "id": "r1",
@@ -196,11 +196,13 @@
             {
               "name": "Cameron Menzies",
               "seed": 25,
-              "sets": 0
+              "sets": 0,
+              "average": 88.6
             },
             {
               "name": "Jack Drayton",
-              "sets": 3
+              "sets": 3,
+              "average": 89.8
             }
           ],
           "winner": "Jack Drayton"
@@ -214,11 +216,13 @@
           "players": [
             {
               "name": "Jeffrey de Graaf",
-              "sets": 3
+              "sets": 3,
+              "average": 95
             },
             {
               "name": "David Fidler",
-              "sets": 0
+              "sets": 0,
+              "average": 86.3
             }
           ],
           "winner": "Jeffrey de Graaf"
@@ -1005,11 +1009,13 @@
             {
               "name": "Max Hopp",
               "country": "DE",
-              "sets": 3
+              "sets": 3,
+              "average": 97.7
             },
             {
               "name": "Greg Ritchie",
-              "sets": 2
+              "sets": 2,
+              "average": 93.9
             }
           ],
           "winner": "Max Hopp"
