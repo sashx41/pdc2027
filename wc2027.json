@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T21:16:15Z",
-  "checkedAt": "2026-12-12T21:16:15Z",
+  "updatedAt": "2026-12-12T21:42:00Z",
+  "checkedAt": "2026-12-12T21:42:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -164,14 +164,16 @@
           "slot": 9,
           "date": "2026-12-12",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "James Wade",
-              "seed": 8
+              "seed": 8,
+              "sets": 0
             },
             {
-              "name": "Beau Greaves"
+              "name": "Beau Greaves",
+              "sets": 0
             }
           ]
         },
@@ -711,16 +713,21 @@
           "slot": 43,
           "date": "2026-12-12",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Niels Zonneveld",
-              "seed": 26
+              "seed": 26,
+              "sets": 3,
+              "average": 97.7
             },
             {
-              "name": "Gary Mawson"
+              "name": "Gary Mawson",
+              "sets": 0,
+              "average": 86.4
             }
-          ]
+          ],
+          "winner": "Niels Zonneveld"
         },
         {
           "id": "r1-44",
