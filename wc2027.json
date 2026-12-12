@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T15:16:00Z",
-  "checkedAt": "2026-12-12T15:16:00Z",
+  "updatedAt": "2026-12-12T15:27:09Z",
+  "checkedAt": "2026-12-12T15:27:09Z",
   "rounds": [
     {
       "id": "r1",
@@ -244,7 +244,7 @@
           "slot": 14,
           "date": "2026-12-12",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Callan Rydz"

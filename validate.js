@@ -36,7 +36,8 @@ for (const round of data.rounds) {
       ['legs', 'oneEighties'].forEach((k) => { if (p[k] != null && !(Number.isInteger(p[k]) && p[k] >= 0)) fail(m.id + ': ' + k); });
     });
     if (m.status === 'scheduled' && m.players.some((p) => p.sets != null || m.winner)) fail(m.id + ': a scheduled match has no sets and no winner');
-    if (!['scheduled', 'live', 'done'].includes(m.status)) fail(m.id + ': status scheduled, live or done');
+    if (m.status === 'ended' && (m.winner || m.players.some((p) => p.sets != null || p.average != null))) fail(m.id + ': an ended match has no sets, no averages and no winner');
+    if (!['scheduled', 'live', 'ended', 'done'].includes(m.status)) fail(m.id + ': status scheduled, live, ended or done');
     if (m.status === 'done') {
       const [a, b] = m.players;
       if (a.sets == null || b.sets == null) fail(m.id + ': a done match needs both set counts');

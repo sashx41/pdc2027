@@ -23,6 +23,7 @@ const TEXT = {
     averages: 'Averages',
     scheduled: 'scheduled',
     live: 'playing now',
+    ended: 'finished, score to follow',
     noMatches: 'No matches yet.',
     afternoon: 'afternoon',
     evening: 'evening',
@@ -40,6 +41,7 @@ const TEXT = {
     averages: 'Averages',
     scheduled: 'offen',
     live: 'läuft gerade',
+    ended: 'beendet, Ergebnis folgt',
     noMatches: 'Noch keine Partien.',
     afternoon: 'nachmittags',
     evening: 'abends',
@@ -100,6 +102,8 @@ function render(lang) {
         result = `**${esc(m.winner)}** ${a.sets}:${b.sets}`;
       } else if (m.status === 'live') {
         result = `${t.live}, ${a.sets ?? 0}:${b.sets ?? 0}`;
+      } else if (m.status === 'ended') {
+        result = t.ended;
       } else {
         result = t.scheduled;
       }

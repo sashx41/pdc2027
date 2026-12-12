@@ -31,7 +31,7 @@ The 99darts World Championship pages are built against this text, not against th
 | `slot` | yes | position in the draw, 1 to 64 in round 1, 1 to 32 in round 2, 16, 8, 4, 2, 1. Slot `n` of a round feeds slot `ceil(n / 2)` of the next round, so the tree can be derived: round 1 slots 1 and 2 play each other in round 2 slot 1 |
 | `date` | yes | `YYYY-MM-DD`, local London date; for a scheduled match the planned day |
 | `session` | no | `afternoon` or `evening` |
-| `status` | yes | `scheduled` (not started), `live` (playing now), `done` (finished) |
+| `status` | yes | `scheduled` (not started), `live` (playing now), `ended` (finished, final score not known yet; added 12 Dec 2026, owner), `done` (finished) |
 | `players` | yes | exactly two, in draw order (the seed or higher half first) |
 | `winner` | done only | the `name` of one of the two players |
 | `order` | no | integer, the match's order within its session on stage (1 first) |
@@ -52,6 +52,7 @@ The 99darts World Championship pages are built against this text, not against th
 
 - A `done` match has both `sets`, one of them equal to `(bestOf + 1) / 2`, and a `winner` that matches the sets.
 - A `scheduled` match has no `sets`, no `winner`.
+- An `ended` match has no `sets`, no averages, no `winner`. It becomes `done` as soon as a source has the final score. A reader that does not know `ended` may show it as scheduled.
 - A player of round `n + 1` appears exactly as the `winner` string of a round `n` match, so a reader can follow a player by name.
 - Nothing in the file is ever deleted; a correction changes a value and `updatedAt`.
 - `node validate.js` enforces all of this and runs on every push; a file that fails is not on `main`.
