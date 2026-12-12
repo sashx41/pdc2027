@@ -6,17 +6,19 @@ Checked 11 Dec 2026 from the Claude session (which hosts its fetch tool can read
 
 1. **dartsscores.co.uk**, https://dartsscores.co.uk/world-darts-championship
    Order of play with times, and set scores as matches finish ("Last 128, Bo5 sets", "FT"). Fast, readable, the first source for scores.
-2. **dartsorakel.com**, https://www.dartsorakel.com/ ("Latest results")
+2. **Oddspedia**, https://oddspedia.com/us/darts/world/pdc-world-championship (final scores only; added by the owner, 413 b, 12 Dec 2026, after it showed a final score while dartsscores still said "Final score to follow"). Its times are US Eastern.
+
+3. **dartsorakel.com**, https://www.dartsorakel.com/ ("Latest results")
    Set scores and both players' three dart averages, per match a stats page `https://dartsorakel.com/match/stats/<id>`. The source for averages and the second source for scores.
-3. **Wikipedia**, https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship
+4. **Wikipedia**, https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship
    The draw with results and averages in the bracket, usually within hours. Third source; its stored copy can lag a day.
-4. **Sky Sports darts news** (schedule and reports, https://www.skysports.com/darts/news) and **ESPN** (https://www.espn.co.uk/darts/) for a report when the three above disagree.
+5. **Sky Sports darts news** (schedule and reports, https://www.skysports.com/darts/news) and **ESPN** (https://www.espn.co.uk/darts/) for a report when the sources above disagree.
 
 Not usable from the session: pdc.tv match centre (needs JavaScript), skysports.com/darts/results, BBC Sport, Flashscore, mastercaller, dartsdatabase (blocked or not rendered).
 
 ## Rules
 
-- A finished score from dartsscores (shown as FT with a set score) goes into the file at once; dartsscores is the one source that is current during a session (owner, 11 Dec 2026 evening, after the first night showed dartsorakel, Wikipedia and ESPN hours behind). A second source that later disagrees corrects the value through CHANGELOG.md. A score that only a slower source has (dartsorakel, Wikipedia, ESPN) and dartsscores does not yet show: wait for dartsscores. A match that dartsscores marks finished without a score ("Final score to follow") stays as it is.
+- A finished score from dartsscores (shown as FT with a set score) goes into the file at once; dartsscores is the one source that is current during a session (owner, 11 Dec 2026 evening, after the first night showed dartsorakel, Wikipedia and ESPN hours behind). A second source that later disagrees corrects the value through CHANGELOG.md. A score that only a slower source has (dartsorakel, Wikipedia, ESPN) and dartsscores does not yet show: wait for dartsscores. A match that dartsscores marks finished without a score ("Final score to follow") takes the final set score from Oddspedia when Oddspedia shows it as Final (owner 413 b); without that it stays as it is. Oddspedia is used for nothing else (no live scores, no averages, no matches dartsscores does not mark finished).
 - Averages may be added to a `done` match by a later run, as soon as dartsorakel has them. Adding a missing average is not a correction and needs no CHANGELOG line.
 - Averages come from dartsorakel, one decimal. Missing average: leave the field out, never guess. The fetch tool often returns a stored copy of dartsorakel that is hours old; the retrieved_at note says how old.
 - A finished match: `status: "done"`, both `sets`, `winner`, the date it was played. A match in play when the update runs (owner 390 a, 11 Dec): `status: "live"` with the `sets` won so far on both players, no `winner`, no averages. Only when dartsscores shows it in progress with a set score; a match that has started but shows no score yet stays `scheduled`. The page shows a LIVE badge next to the "as of" time.
