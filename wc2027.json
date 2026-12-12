@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T21:42:00Z",
-  "checkedAt": "2026-12-12T21:42:00Z",
+  "updatedAt": "2026-12-12T22:11:00Z",
+  "checkedAt": "2026-12-12T22:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -164,18 +164,21 @@
           "slot": 9,
           "date": "2026-12-12",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "James Wade",
               "seed": 8,
-              "sets": 0
+              "sets": 0,
+              "average": 83.3
             },
             {
               "name": "Beau Greaves",
-              "sets": 0
+              "sets": 3,
+              "average": 94.8
             }
-          ]
+          ],
+          "winner": "Beau Greaves"
         },
         {
           "id": "r1-10",
