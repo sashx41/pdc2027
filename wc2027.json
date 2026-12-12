@@ -4,7 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-11T23:16:44Z",
+  "updatedAt": "2026-12-12T13:23:40Z",
+  "checkedAt": "2026-12-12T13:23:40Z",
   "rounds": [
     {
       "id": "r1",
@@ -72,15 +73,18 @@
           "slot": 4,
           "date": "2026-12-12",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "done",
           "players": [
             {
-              "name": "Scott Williams"
+              "name": "Scott Williams",
+              "sets": 3
             },
             {
-              "name": "Jeffrey de Zwaan"
+              "name": "Jeffrey de Zwaan",
+              "sets": 0
             }
-          ]
+          ],
+          "winner": "Scott Williams"
         },
         {
           "id": "r1-05",

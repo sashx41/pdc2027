@@ -10,6 +10,7 @@ The 99darts World Championship pages are built against this text, not against th
 | `tournament`, `venue` | string | names, English |
 | `firstDay`, `final` | `YYYY-MM-DD` | tournament dates |
 | `updatedAt` | ISO UTC, `2026-12-11T09:40:00Z` | when the file was last changed. The page shows it as its "as of" time. Never the word "live" |
+| `checkedAt` | ISO UTC, optional | when the update routine last read the sources, also when nothing changed (owner 412 a, 12 Dec 2026). Never before `updatedAt`. The page shows "Last checked" when it is later than `updatedAt`; older pages ignore it |
 | `sources` | string[] | where the data came from |
 | `rounds` | round[] | always the 7 rounds below, in this order |
 

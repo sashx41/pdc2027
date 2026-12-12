@@ -7,6 +7,10 @@ const SLOTS = { r1: 64, r2: 32, r3: 16, r4: 8, qf: 4, sf: 2, f: 1 };
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s);
 if (data.version !== 1) fail('version must be 1');
 if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(data.updatedAt)) fail('updatedAt must be an ISO UTC time');
+if (data.checkedAt != null) {
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(data.checkedAt)) fail('checkedAt must be an ISO UTC time');
+  if (data.checkedAt < data.updatedAt) fail('checkedAt cannot be before updatedAt');
+}
 if (!Array.isArray(data.sources) || !data.sources.every((s) => typeof s === 'string' && s.startsWith('https://'))) fail('sources must be https URLs');
 if (!Array.isArray(data.rounds) || data.rounds.map((r) => r.id).join() !== ROUND_IDS.join()) fail('rounds must be ' + ROUND_IDS.join(', '));
 const ids = new Set();
