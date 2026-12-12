@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T19:46:00Z",
-  "checkedAt": "2026-12-12T20:16:00Z",
+  "updatedAt": "2026-12-12T20:40:00Z",
+  "checkedAt": "2026-12-12T20:40:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -41,15 +41,20 @@
           "slot": 2,
           "date": "2026-12-12",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
-              "name": "Maik Kuivenhoven"
+              "name": "Maik Kuivenhoven",
+              "sets": 2,
+              "average": 83.5
             },
             {
-              "name": "Adam Sevada"
+              "name": "Adam Sevada",
+              "sets": 3,
+              "average": 87.5
             }
-          ]
+          ],
+          "winner": "Adam Sevada"
         },
         {
           "id": "r1-03",
@@ -1066,6 +1071,22 @@
       },
       "bestOf": 5,
       "matches": [
+        {
+          "id": "r2-01",
+          "slot": 1,
+          "date": "2026-12-20",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Luke Littler",
+              "seed": 1
+            },
+            {
+              "name": "Adam Sevada"
+            }
+          ]
+        },
         {
           "id": "r2-02",
           "slot": 2,
