@@ -4,6 +4,8 @@ Checked 11 Dec 2026 from the Claude session (which hosts its fetch tool can read
 
 ## Sources, in the order to read them
 
+0. **Flashscore**, https://www.flashscore.com/darts/world/pdc-world-championship/ (owner 421 a, 12 Dec 2026: the main source for live set scores and final scores; the others below stay as backups). Read it with `node read-flashscore.js`: one line per match from the data inside the plain page (start, players, scheduled / live / finished, sets, winner, last update; names are "Last F."). It had Drayton 3:0 Menzies while dartsscores still said "Final score to follow". When Flashscore and dartsscores both show a final score and they differ, dartsscores wins and the run reports it. When the script fails, the backups below decide as before.
+
 1. **dartsscores.co.uk**, https://dartsscores.co.uk/world-darts-championship
    Read it fresh with `node read-source.js https://dartsscores.co.uk/live` (matches in progress and today's finished ones) and `node read-source.js https://dartsscores.co.uk/world-darts-championship` (results, order of play): the page's own text, straight from the site (owner 414 a, 12 Dec 2026, after the fetch tool's summaries and stored copies showed "final score to follow" and "no live matches" while the page had the score). Only when the script fails, read it with the fetch tool and say so in the report.
    Order of play with times, and set scores as matches finish ("Last 128, Bo5 sets", "FT"). Fast, readable, the first source for scores.

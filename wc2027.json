@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T13:46:10Z",
-  "checkedAt": "2026-12-12T14:16:54Z",
+  "updatedAt": "2026-12-12T14:22:28Z",
+  "checkedAt": "2026-12-12T14:22:28Z",
   "rounds": [
     {
       "id": "r1",
@@ -185,7 +185,7 @@
           "slot": 11,
           "date": "2026-12-12",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Cameron Menzies",
@@ -194,9 +194,10 @@
             },
             {
               "name": "Jack Drayton",
-              "sets": 0
+              "sets": 3
             }
-          ]
+          ],
+          "winner": "Jack Drayton"
         },
         {
           "id": "r1-12",
