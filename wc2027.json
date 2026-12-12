@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T14:23:33Z",
-  "checkedAt": "2026-12-12T14:23:33Z",
+  "updatedAt": "2026-12-12T14:27:46Z",
+  "checkedAt": "2026-12-12T14:27:46Z",
   "rounds": [
     {
       "id": "r1",
@@ -25,11 +25,13 @@
             {
               "name": "Luke Littler",
               "seed": 1,
-              "sets": 3
+              "sets": 3,
+              "average": 102.1
             },
             {
               "name": "Christian Kist",
-              "sets": 0
+              "sets": 0,
+              "average": 91.8
             }
           ],
           "winner": "Luke Littler"
@@ -59,11 +61,13 @@
             {
               "name": "Joe Cullen",
               "seed": 32,
-              "sets": 3
+              "sets": 3,
+              "average": 97.0
             },
             {
               "name": "Tommy Morris",
-              "sets": 1
+              "sets": 1,
+              "average": 91.5
             }
           ],
           "winner": "Joe Cullen"
@@ -77,11 +81,13 @@
           "players": [
             {
               "name": "Scott Williams",
-              "sets": 3
+              "sets": 3,
+              "average": 93.6
             },
             {
               "name": "Jeffrey de Zwaan",
-              "sets": 0
+              "sets": 0,
+              "average": 85.3
             }
           ],
           "winner": "Scott Williams"
