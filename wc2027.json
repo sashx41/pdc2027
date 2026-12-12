@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T16:29:26Z",
-  "checkedAt": "2026-12-12T16:29:26Z",
+  "updatedAt": "2026-12-12T16:41:13Z",
+  "checkedAt": "2026-12-12T16:41:13Z",
   "rounds": [
     {
       "id": "r1",
@@ -1094,6 +1094,21 @@
             },
             {
               "name": "Jeffrey de Graaf"
+            }
+          ]
+        },
+        {
+          "id": "r2-31",
+          "slot": 31,
+          "date": "2026-12-20",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Wessel Nijman"
+            },
+            {
+              "name": "Max Hopp"
             }
           ]
         }
