@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T14:22:28Z",
-  "checkedAt": "2026-12-12T14:22:28Z",
+  "updatedAt": "2026-12-12T14:23:33Z",
+  "checkedAt": "2026-12-12T14:23:33Z",
   "rounds": [
     {
       "id": "r1",
@@ -1043,7 +1043,24 @@
         "de": "2. Runde"
       },
       "bestOf": 5,
-      "matches": []
+      "matches": [
+        {
+          "id": "r2-02",
+          "slot": 2,
+          "date": "2026-12-20",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Joe Cullen",
+              "seed": 32
+            },
+            {
+              "name": "Scott Williams"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "r3",
