@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T15:27:09Z",
-  "checkedAt": "2026-12-12T15:27:09Z",
+  "updatedAt": "2026-12-12T15:41:00Z",
+  "checkedAt": "2026-12-12T15:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -244,15 +244,20 @@
           "slot": 14,
           "date": "2026-12-12",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
-              "name": "Callan Rydz"
+              "name": "Callan Rydz",
+              "sets": 3,
+              "average": 93.2
             },
             {
-              "name": "Kaya Baysal"
+              "name": "Kaya Baysal",
+              "sets": 0,
+              "average": 92.9
             }
-          ]
+          ],
+          "winner": "Callan Rydz"
         },
         {
           "id": "r1-15",
@@ -979,14 +984,16 @@
           "slot": 61,
           "date": "2026-12-12",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Wessel Nijman",
-              "seed": 11
+              "seed": 11,
+              "sets": 0
             },
             {
-              "name": "Jamai van den Herik"
+              "name": "Jamai van den Herik",
+              "sets": 0
             }
           ]
         },
