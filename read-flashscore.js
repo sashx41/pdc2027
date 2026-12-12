@@ -1,7 +1,8 @@
 // Prints every PDC World Championship match from Flashscore's tournament page,
 // fresh from the site: node read-flashscore.js. Owner 421 a, 12 Dec 2026: the
 // plain page carries each match's data (status, set score, winner, last
-// update), so live set scores and final scores are readable without a browser.
+// update), so final scores are readable without a browser. A match in play is
+// left out of the plain page; live set scores come from dartsscores /live.
 // One line per match: start (UTC) | home v away | status | sets home:away |
 // winner | last update (UTC). No dependencies.
 const https = require('https');
