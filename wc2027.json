@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T19:46:00Z",
-  "checkedAt": "2026-12-13T20:16:00Z",
+  "updatedAt": "2026-12-13T20:42:00Z",
+  "checkedAt": "2026-12-13T20:42:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -762,15 +762,20 @@
           "slot": 44,
           "date": "2026-12-13",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
-              "name": "Madars Razma"
+              "name": "Madars Razma",
+              "sets": 1,
+              "average": 85.2
             },
             {
-              "name": "Paolo Nebrida"
+              "name": "Paolo Nebrida",
+              "sets": 3,
+              "average": 87.2
             }
-          ]
+          ],
+          "winner": "Paolo Nebrida"
         },
         {
           "id": "r1-45",
@@ -793,14 +798,16 @@
           "slot": 46,
           "date": "2026-12-13",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Lukas Wenig",
-              "country": "DE"
+              "country": "DE",
+              "sets": 0
             },
             {
-              "name": "Vicky Pruim"
+              "name": "Vicky Pruim",
+              "sets": 0
             }
           ]
         },
@@ -1181,6 +1188,22 @@
             },
             {
               "name": "Jeffrey de Graaf"
+            }
+          ]
+        },
+        {
+          "id": "r2-22",
+          "slot": 22,
+          "date": "2026-12-20",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Niels Zonneveld",
+              "seed": 26
+            },
+            {
+              "name": "Paolo Nebrida"
             }
           ]
         },
