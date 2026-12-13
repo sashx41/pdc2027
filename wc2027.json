@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T22:42:00Z",
-  "checkedAt": "2026-12-13T23:11:00Z",
+  "updatedAt": "2026-12-13T23:31:00Z",
+  "checkedAt": "2026-12-13T23:31:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -34,7 +34,8 @@
               "average": 91.8
             }
           ],
-          "winner": "Luke Littler"
+          "winner": "Luke Littler",
+          "order": 3
         },
         {
           "id": "r1-02",
@@ -54,7 +55,8 @@
               "average": 87.5
             }
           ],
-          "winner": "Adam Sevada"
+          "winner": "Adam Sevada",
+          "order": 1
         },
         {
           "id": "r1-03",
@@ -75,7 +77,8 @@
               "average": 91.5
             }
           ],
-          "winner": "Joe Cullen"
+          "winner": "Joe Cullen",
+          "order": 1
         },
         {
           "id": "r1-04",
@@ -95,7 +98,8 @@
               "average": 85.3
             }
           ],
-          "winner": "Scott Williams"
+          "winner": "Scott Williams",
+          "order": 1
         },
         {
           "id": "r1-05",
@@ -116,7 +120,8 @@
               "average": 89.1
             }
           ],
-          "winner": "Cor Dekker"
+          "winner": "Cor Dekker",
+          "order": 4
         },
         {
           "id": "r1-06",
@@ -136,7 +141,8 @@
               "average": 86
             }
           ],
-          "winner": "Ian White"
+          "winner": "Ian White",
+          "order": 1
         },
         {
           "id": "r1-07",
@@ -152,7 +158,8 @@
             {
               "name": "Dawid Herberg"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-08",
@@ -172,7 +179,8 @@
               "average": 80.8
             }
           ],
-          "winner": "Connor Scutt"
+          "winner": "Connor Scutt",
+          "order": 2
         },
         {
           "id": "r1-09",
@@ -193,7 +201,8 @@
               "average": 94.8
             }
           ],
-          "winner": "Beau Greaves"
+          "winner": "Beau Greaves",
+          "order": 3
         },
         {
           "id": "r1-10",
@@ -214,7 +223,8 @@
               "average": 92.2
             }
           ],
-          "winner": "Gabriel Clemens"
+          "winner": "Gabriel Clemens",
+          "order": 4
         },
         {
           "id": "r1-11",
@@ -235,7 +245,8 @@
               "average": 89.8
             }
           ],
-          "winner": "Jack Drayton"
+          "winner": "Jack Drayton",
+          "order": 2
         },
         {
           "id": "r1-12",
@@ -255,7 +266,8 @@
               "average": 86.3
             }
           ],
-          "winner": "Jeffrey de Graaf"
+          "winner": "Jeffrey de Graaf",
+          "order": 4
         },
         {
           "id": "r1-13",
@@ -271,7 +283,8 @@
             {
               "name": "Jimmy van Schie"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-14",
@@ -291,7 +304,8 @@
               "average": 92.9
             }
           ],
-          "winner": "Callan Rydz"
+          "winner": "Callan Rydz",
+          "order": 3
         },
         {
           "id": "r1-15",
@@ -307,7 +321,8 @@
             {
               "name": "Derek Coulson"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-16",
@@ -324,7 +339,8 @@
               "name": "Daniel Klose",
               "country": "DE"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-17",
@@ -340,7 +356,8 @@
             {
               "name": "Owen Bates"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-18",
@@ -356,7 +373,8 @@
               "name": "Paul Krohne",
               "country": "DE"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-19",
@@ -372,7 +390,8 @@
             {
               "name": "Lihao Wen"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-20",
@@ -387,7 +406,8 @@
             {
               "name": "Darius Labanauskas"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-21",
@@ -403,7 +423,8 @@
             {
               "name": "Adam Gawlas"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-22",
@@ -418,7 +439,8 @@
             {
               "name": "Charlie Manby"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-23",
@@ -434,7 +456,8 @@
             {
               "name": "Jesus Salate"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-24",
@@ -449,7 +472,8 @@
             {
               "name": "Darryl Pilgrim"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-25",
@@ -465,7 +489,8 @@
             {
               "name": "Joe Hunt"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-26",
@@ -480,7 +505,8 @@
             {
               "name": "Archie Self"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-27",
@@ -501,7 +527,8 @@
               "average": 84.9
             }
           ],
-          "winner": "Andrew Gilding"
+          "winner": "Andrew Gilding",
+          "order": 3
         },
         {
           "id": "r1-28",
@@ -516,7 +543,8 @@
             {
               "name": "Haruki Muramatsu"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-29",
@@ -533,7 +561,8 @@
             {
               "name": "Mario Vandenbogaerde"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-30",
@@ -548,7 +577,8 @@
             {
               "name": "David Munyua"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-31",
@@ -564,7 +594,8 @@
             {
               "name": "Jim Long"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-32",
@@ -579,7 +610,8 @@
             {
               "name": "Christian Perez"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-33",
@@ -600,7 +632,8 @@
               "average": 78
             }
           ],
-          "winner": "Gian van Veen"
+          "winner": "Gian van Veen",
+          "order": 3
         },
         {
           "id": "r1-34",
@@ -615,7 +648,8 @@
             {
               "name": "Henry Coates"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-35",
@@ -631,7 +665,8 @@
             {
               "name": "Andras Borbely"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-36",
@@ -646,7 +681,8 @@
             {
               "name": "Stef Kosters"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-37",
@@ -662,7 +698,8 @@
             {
               "name": "Brayden Hall"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-38",
@@ -677,7 +714,8 @@
             {
               "name": "Daniel Larsson"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-39",
@@ -698,7 +736,8 @@
               "average": 77.9
             }
           ],
-          "winner": "Gary Anderson"
+          "winner": "Gary Anderson",
+          "order": 4
         },
         {
           "id": "r1-40",
@@ -713,7 +752,8 @@
             {
               "name": "Brody Klinge"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-41",
@@ -729,7 +769,8 @@
             {
               "name": "Rusty-Jake Rodriguez"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-42",
@@ -744,7 +785,8 @@
             {
               "name": "David Cameron"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-43",
@@ -765,7 +807,8 @@
               "average": 86.4
             }
           ],
-          "winner": "Niels Zonneveld"
+          "winner": "Niels Zonneveld",
+          "order": 2
         },
         {
           "id": "r1-44",
@@ -785,7 +828,8 @@
               "average": 87.2
             }
           ],
-          "winner": "Paolo Nebrida"
+          "winner": "Paolo Nebrida",
+          "order": 1
         },
         {
           "id": "r1-45",
@@ -801,7 +845,8 @@
             {
               "name": "Motomu Sakai"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-46",
@@ -822,7 +867,8 @@
               "average": 75.3
             }
           ],
-          "winner": "Lukas Wenig"
+          "winner": "Lukas Wenig",
+          "order": 2
         },
         {
           "id": "r1-47",
@@ -838,7 +884,8 @@
             {
               "name": "Rudie van Staden"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-48",
@@ -853,7 +900,8 @@
             {
               "name": "Gemma Hayter"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-49",
@@ -869,7 +917,8 @@
             {
               "name": "Raymond Smith"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-50",
@@ -884,7 +933,8 @@
             {
               "name": "Alexander Merkx"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-51",
@@ -901,7 +951,8 @@
             {
               "name": "Tom Bissell"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-52",
@@ -916,7 +967,8 @@
             {
               "name": "Ryuta Arihara"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-53",
@@ -932,7 +984,8 @@
             {
               "name": "Tom Sykes"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-54",
@@ -947,7 +1000,8 @@
             {
               "name": "Cam Crabtree"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-55",
@@ -963,7 +1017,8 @@
             {
               "name": "Ben Robb"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-56",
@@ -978,7 +1033,8 @@
             {
               "name": "Man Lok Leung"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-57",
@@ -994,7 +1050,8 @@
             {
               "name": "José Marques"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r1-58",
@@ -1009,7 +1066,8 @@
             {
               "name": "Fallon Sherrock"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-59",
@@ -1026,7 +1084,8 @@
               "name": "Leon Weber",
               "country": "DE"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r1-60",
@@ -1041,7 +1100,8 @@
             {
               "name": "Nitin Kumar"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r1-61",
@@ -1062,7 +1122,8 @@
               "average": 93.1
             }
           ],
-          "winner": "Wessel Nijman"
+          "winner": "Wessel Nijman",
+          "order": 4
         },
         {
           "id": "r1-62",
@@ -1083,7 +1144,8 @@
               "average": 93.9
             }
           ],
-          "winner": "Max Hopp"
+          "winner": "Max Hopp",
+          "order": 2
         },
         {
           "id": "r1-63",
@@ -1099,7 +1161,8 @@
             {
               "name": "Anton Östlund"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r1-64",
@@ -1114,7 +1177,8 @@
             {
               "name": "Lisa Ashton"
             }
-          ]
+          ],
+          "order": 2
         }
       ]
     },
@@ -1140,7 +1204,8 @@
             {
               "name": "Adam Sevada"
             }
-          ]
+          ],
+          "order": 1
         },
         {
           "id": "r2-02",
@@ -1156,7 +1221,8 @@
             {
               "name": "Scott Williams"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "r2-03",
@@ -1171,7 +1237,8 @@
             {
               "name": "Ian White"
             }
-          ]
+          ],
+          "order": 3
         },
         {
           "id": "r2-05",
@@ -1187,7 +1254,8 @@
               "name": "Gabriel Clemens",
               "country": "DE"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "r2-06",
@@ -1202,7 +1270,8 @@
             {
               "name": "Jeffrey de Graaf"
             }
-          ]
+          ],
+          "order": 5
         },
         {
           "id": "r2-22",
@@ -1218,7 +1287,8 @@
             {
               "name": "Paolo Nebrida"
             }
-          ]
+          ],
+          "order": 6
         },
         {
           "id": "r2-31",
@@ -1233,7 +1303,8 @@
             {
               "name": "Max Hopp"
             }
-          ]
+          ],
+          "order": 7
         }
       ]
     },
