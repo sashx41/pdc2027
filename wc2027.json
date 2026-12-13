@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T22:12:00Z",
-  "checkedAt": "2026-12-13T22:12:00Z",
+  "updatedAt": "2026-12-13T22:42:00Z",
+  "checkedAt": "2026-12-13T22:42:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -684,18 +684,21 @@
           "slot": 39,
           "date": "2026-12-13",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Gary Anderson",
               "seed": 18,
-              "sets": 1
+              "sets": 3,
+              "average": 93.9
             },
             {
               "name": "Jurjen van der Velde",
-              "sets": 0
+              "sets": 0,
+              "average": 77.9
             }
-          ]
+          ],
+          "winner": "Gary Anderson"
         },
         {
           "id": "r1-40",
