@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T13:46:00Z",
-  "checkedAt": "2026-12-13T13:46:00Z",
+  "updatedAt": "2026-12-13T14:16:00Z",
+  "checkedAt": "2026-12-13T14:16:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -128,7 +128,7 @@
             {
               "name": "Kam Weng Cheng",
               "sets": 0,
-              "average": 86.0
+              "average": 86
             }
           ],
           "winner": "Ian White"
@@ -154,7 +154,7 @@
           "slot": 8,
           "date": "2026-12-13",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Connor Scutt"
