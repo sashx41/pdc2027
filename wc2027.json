@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T14:41:05Z",
-  "checkedAt": "2026-12-13T14:41:05Z",
+  "updatedAt": "2026-12-13T15:15:55Z",
+  "checkedAt": "2026-12-13T15:15:55Z",
   "rounds": [
     {
       "id": "r1",
@@ -482,7 +482,7 @@
           "slot": 27,
           "date": "2026-12-13",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Andrew Gilding",
