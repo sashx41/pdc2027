@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T14:16:00Z",
-  "checkedAt": "2026-12-13T14:16:00Z",
+  "updatedAt": "2026-12-13T14:41:05Z",
+  "checkedAt": "2026-12-13T14:41:05Z",
   "rounds": [
     {
       "id": "r1",
@@ -154,15 +154,20 @@
           "slot": 8,
           "date": "2026-12-13",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
-              "name": "Connor Scutt"
+              "name": "Connor Scutt",
+              "sets": 3,
+              "average": 100.1
             },
             {
-              "name": "Carl Wilson"
+              "name": "Carl Wilson",
+              "sets": 1,
+              "average": 80.8
             }
-          ]
+          ],
+          "winner": "Connor Scutt"
         },
         {
           "id": "r1-09",
