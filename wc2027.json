@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T20:42:00Z",
-  "checkedAt": "2026-12-13T20:42:00Z",
+  "updatedAt": "2026-12-13T21:15:00Z",
+  "checkedAt": "2026-12-13T21:15:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -798,18 +798,21 @@
           "slot": 46,
           "date": "2026-12-13",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Lukas Wenig",
               "country": "DE",
-              "sets": 0
+              "sets": 3,
+              "average": 82.4
             },
             {
               "name": "Vicky Pruim",
-              "sets": 0
+              "sets": 0,
+              "average": 75.3
             }
-          ]
+          ],
+          "winner": "Lukas Wenig"
         },
         {
           "id": "r1-47",
