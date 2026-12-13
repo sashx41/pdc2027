@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-12T22:46:16Z",
-  "checkedAt": "2026-12-12T23:16:26Z",
+  "updatedAt": "2026-12-13T07:11:24Z",
+  "checkedAt": "2026-12-13T07:11:24Z",
   "rounds": [
     {
       "id": "r1",
@@ -185,16 +185,21 @@
           "slot": 10,
           "date": "2026-12-12",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Gabriel Clemens",
-              "country": "DE"
+              "country": "DE",
+              "sets": 3,
+              "average": 89.9
             },
             {
-              "name": "Mal Cuming"
+              "name": "Mal Cuming",
+              "sets": 2,
+              "average": 92.2
             }
-          ]
+          ],
+          "winner": "Gabriel Clemens"
         },
         {
           "id": "r1-11",
@@ -1110,6 +1115,22 @@
             },
             {
               "name": "Scott Williams"
+            }
+          ]
+        },
+        {
+          "id": "r2-05",
+          "slot": 5,
+          "date": "2026-12-20",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Beau Greaves"
+            },
+            {
+              "name": "Gabriel Clemens",
+              "country": "DE"
             }
           ]
         },
