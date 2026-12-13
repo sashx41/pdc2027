@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T21:46:00Z",
-  "checkedAt": "2026-12-13T21:46:00Z",
+  "updatedAt": "2026-12-13T22:12:00Z",
+  "checkedAt": "2026-12-13T22:12:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -586,16 +586,21 @@
           "slot": 33,
           "date": "2026-12-13",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Gian van Veen",
-              "seed": 2
+              "seed": 2,
+              "sets": 3,
+              "average": 101
             },
             {
-              "name": "Fred Krueger"
+              "name": "Fred Krueger",
+              "sets": 0,
+              "average": 78
             }
-          ]
+          ],
+          "winner": "Gian van Veen"
         },
         {
           "id": "r1-34",
@@ -679,14 +684,16 @@
           "slot": 39,
           "date": "2026-12-13",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Gary Anderson",
-              "seed": 18
+              "seed": 18,
+              "sets": 1
             },
             {
-              "name": "Jurjen van der Velde"
+              "name": "Jurjen van der Velde",
+              "sets": 0
             }
           ]
         },
