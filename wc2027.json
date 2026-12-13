@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T07:11:24Z",
-  "checkedAt": "2026-12-13T12:40:00Z",
+  "updatedAt": "2026-12-13T13:16:00Z",
+  "checkedAt": "2026-12-13T13:16:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -118,7 +118,7 @@
           "slot": 6,
           "date": "2026-12-13",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Ian White"
