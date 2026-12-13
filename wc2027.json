@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T15:40:00Z",
-  "checkedAt": "2026-12-13T15:40:00Z",
+  "updatedAt": "2026-12-13T16:11:05Z",
+  "checkedAt": "2026-12-13T16:11:05Z",
   "rounds": [
     {
       "id": "r1",
@@ -107,11 +107,11 @@
             {
               "name": "Chris Dobey",
               "seed": 16,
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Cor Dekker",
-              "sets": 0
+              "sets": 1
             }
           ]
         },
