@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T16:11:05Z",
-  "checkedAt": "2026-12-13T16:11:05Z",
+  "updatedAt": "2026-12-13T16:41:04Z",
+  "checkedAt": "2026-12-13T16:41:04Z",
   "rounds": [
     {
       "id": "r1",
@@ -102,18 +102,21 @@
           "slot": 5,
           "date": "2026-12-13",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Chris Dobey",
               "seed": 16,
-              "sets": 1
+              "sets": 2,
+              "average": 93.5
             },
             {
               "name": "Cor Dekker",
-              "sets": 1
+              "sets": 3,
+              "average": 89.1
             }
-          ]
+          ],
+          "winner": "Cor Dekker"
         },
         {
           "id": "r1-06",
@@ -1132,6 +1135,21 @@
             },
             {
               "name": "Scott Williams"
+            }
+          ]
+        },
+        {
+          "id": "r2-03",
+          "slot": 3,
+          "date": "2026-12-20",
+          "session": "afternoon",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Cor Dekker"
+            },
+            {
+              "name": "Ian White"
             }
           ]
         },
