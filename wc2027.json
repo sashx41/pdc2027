@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T15:15:55Z",
-  "checkedAt": "2026-12-13T15:15:55Z",
+  "updatedAt": "2026-12-13T15:40:00Z",
+  "checkedAt": "2026-12-13T15:40:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -102,14 +102,16 @@
           "slot": 5,
           "date": "2026-12-13",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Chris Dobey",
-              "seed": 16
+              "seed": 16,
+              "sets": 0
             },
             {
-              "name": "Cor Dekker"
+              "name": "Cor Dekker",
+              "sets": 0
             }
           ]
         },
@@ -482,16 +484,21 @@
           "slot": 27,
           "date": "2026-12-13",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Andrew Gilding",
-              "seed": 28
+              "seed": 28,
+              "sets": 3,
+              "average": 96.6
             },
             {
-              "name": "Lok Yin Lee"
+              "name": "Lok Yin Lee",
+              "sets": 0,
+              "average": 84.9
             }
-          ]
+          ],
+          "winner": "Andrew Gilding"
         },
         {
           "id": "r1-28",
