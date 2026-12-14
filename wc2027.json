@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-14T10:17:24Z",
-  "checkedAt": "2026-12-14T19:10:57Z",
+  "updatedAt": "2026-12-14T19:46:26Z",
+  "checkedAt": "2026-12-14T19:46:26Z",
   "rounds": [
     {
       "id": "r1",
@@ -585,7 +585,7 @@
           "slot": 28,
           "date": "2026-12-14",
           "session": "evening",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Kim Huybrechts",
