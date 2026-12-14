@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-14T19:46:26Z",
-  "checkedAt": "2026-12-14T19:46:26Z",
+  "updatedAt": "2026-12-14T20:11:06Z",
+  "checkedAt": "2026-12-14T20:11:06Z",
   "rounds": [
     {
       "id": "r1",
@@ -585,18 +585,23 @@
           "slot": 28,
           "date": "2026-12-14",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Kim Huybrechts",
-              "country": "BE"
+              "country": "BE",
+              "sets": 0,
+              "average": 86.9
             },
             {
               "name": "Haruki Muramatsu",
-              "country": "JP"
+              "country": "JP",
+              "sets": 3,
+              "average": 92.5
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Haruki Muramatsu"
         },
         {
           "id": "r1-29",
@@ -1388,6 +1393,23 @@
             {
               "name": "Jeffrey de Graaf",
               "country": "SE"
+            }
+          ]
+        },
+        {
+          "id": "r2-14",
+          "slot": 14,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Andrew Gilding",
+              "seed": 28,
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Haruki Muramatsu",
+              "country": "JP"
             }
           ]
         },
