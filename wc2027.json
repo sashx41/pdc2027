@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-13T23:31:00Z",
-  "checkedAt": "2026-12-14T07:11:00Z",
+  "updatedAt": "2026-12-14T10:04:41Z",
+  "checkedAt": "2026-12-14T10:04:41Z",
   "rounds": [
     {
       "id": "r1",
@@ -1194,7 +1194,6 @@
           "id": "r2-01",
           "slot": 1,
           "date": "2026-12-20",
-          "session": "afternoon",
           "status": "scheduled",
           "players": [
             {
@@ -1204,14 +1203,12 @@
             {
               "name": "Adam Sevada"
             }
-          ],
-          "order": 1
+          ]
         },
         {
           "id": "r2-02",
           "slot": 2,
           "date": "2026-12-20",
-          "session": "afternoon",
           "status": "scheduled",
           "players": [
             {
@@ -1221,14 +1218,12 @@
             {
               "name": "Scott Williams"
             }
-          ],
-          "order": 2
+          ]
         },
         {
           "id": "r2-03",
           "slot": 3,
           "date": "2026-12-20",
-          "session": "afternoon",
           "status": "scheduled",
           "players": [
             {
@@ -1237,14 +1232,12 @@
             {
               "name": "Ian White"
             }
-          ],
-          "order": 3
+          ]
         },
         {
           "id": "r2-05",
           "slot": 5,
           "date": "2026-12-20",
-          "session": "afternoon",
           "status": "scheduled",
           "players": [
             {
@@ -1254,14 +1247,12 @@
               "name": "Gabriel Clemens",
               "country": "DE"
             }
-          ],
-          "order": 4
+          ]
         },
         {
           "id": "r2-06",
           "slot": 6,
           "date": "2026-12-20",
-          "session": "afternoon",
           "status": "scheduled",
           "players": [
             {
@@ -1270,14 +1261,12 @@
             {
               "name": "Jeffrey de Graaf"
             }
-          ],
-          "order": 5
+          ]
         },
         {
           "id": "r2-22",
           "slot": 22,
           "date": "2026-12-20",
-          "session": "afternoon",
           "status": "scheduled",
           "players": [
             {
@@ -1287,14 +1276,12 @@
             {
               "name": "Paolo Nebrida"
             }
-          ],
-          "order": 6
+          ]
         },
         {
           "id": "r2-31",
           "slot": 31,
           "date": "2026-12-20",
-          "session": "afternoon",
           "status": "scheduled",
           "players": [
             {
@@ -1303,8 +1290,7 @@
             {
               "name": "Max Hopp"
             }
-          ],
-          "order": 7
+          ]
         }
       ]
     },
