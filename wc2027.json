@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-14T20:45:58Z",
-  "checkedAt": "2026-12-14T20:45:58Z",
+  "updatedAt": "2026-12-14T21:11:06Z",
+  "checkedAt": "2026-12-14T21:11:06Z",
   "rounds": [
     {
       "id": "r1",
@@ -339,19 +339,24 @@
           "slot": 15,
           "date": "2026-12-14",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Rob Cross",
               "seed": 24,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 3,
+              "average": 97.1
             },
             {
               "name": "Derek Coulson",
-              "country": "GB-WLS"
+              "country": "GB-WLS",
+              "sets": 0,
+              "average": 89.8
             }
           ],
-          "order": 2
+          "order": 2,
+          "winner": "Rob Cross"
         },
         {
           "id": "r1-16",
