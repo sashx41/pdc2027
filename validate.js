@@ -32,7 +32,7 @@ for (const round of data.rounds) {
       if (p.seed != null && !(Number.isInteger(p.seed) && p.seed >= 1 && p.seed <= 32)) fail(m.id + ': seed 1 to 32');
       if (p.sets != null && !(Number.isInteger(p.sets) && p.sets >= 0 && p.sets <= toWin)) fail(m.id + ': sets 0 to ' + toWin);
       if (p.average != null && !(typeof p.average === 'number' && p.average > 0 && p.average < 130)) fail(m.id + ': average');
-      if (p.country != null && !/^[A-Z]{2}$/.test(p.country)) fail(m.id + ': country ISO two letters');
+      if (p.country != null && !/^([A-Z]{2}|GB-(ENG|SCT|WLS|NIR))$/.test(p.country)) fail(m.id + ': country ISO two letters or GB-ENG, GB-SCT, GB-WLS, GB-NIR');
       ['legs', 'oneEighties'].forEach((k) => { if (p[k] != null && !(Number.isInteger(p[k]) && p[k] >= 0)) fail(m.id + ': ' + k); });
     });
     if (m.status === 'scheduled' && m.players.some((p) => p.sets != null || m.winner)) fail(m.id + ': a scheduled match has no sets and no winner');

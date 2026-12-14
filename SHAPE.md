@@ -42,7 +42,7 @@ The 99darts World Championship pages are built against this text, not against th
 |---|---|---|
 | `name` | yes | as pdc.tv writes it |
 | `seed` | no | 1 to 32 |
-| `country` | no | ISO 3166 two letters; filled at least for `DE` so the German page can lead with the Germans |
+| `country` | no | ISO 3166 two letters, or `GB-ENG`, `GB-SCT`, `GB-WLS`, `GB-NIR` for the UK home nations (the codes of 99darts Settings; added 14 Dec 2026, owner 448 a). Filled for every player from Flashscore; the page shows it as a flag. A reader that does not know a code shows no flag |
 | `sets` | done or live | sets won so far |
 | `average` | no | three dart average of the match, one decimal |
 | `legs` | no | legs won in the match |

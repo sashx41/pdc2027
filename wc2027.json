@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-14T10:04:41Z",
-  "checkedAt": "2026-12-14T10:04:41Z",
+  "updatedAt": "2026-12-14T10:17:24Z",
+  "checkedAt": "2026-12-14T10:17:24Z",
   "rounds": [
     {
       "id": "r1",
@@ -26,12 +26,14 @@
               "name": "Luke Littler",
               "seed": 1,
               "sets": 3,
-              "average": 102.1
+              "average": 102.1,
+              "country": "GB-ENG"
             },
             {
               "name": "Christian Kist",
               "sets": 0,
-              "average": 91.8
+              "average": 91.8,
+              "country": "NL"
             }
           ],
           "winner": "Luke Littler",
@@ -47,12 +49,14 @@
             {
               "name": "Maik Kuivenhoven",
               "sets": 2,
-              "average": 83.5
+              "average": 83.5,
+              "country": "NL"
             },
             {
               "name": "Adam Sevada",
               "sets": 3,
-              "average": 87.5
+              "average": 87.5,
+              "country": "US"
             }
           ],
           "winner": "Adam Sevada",
@@ -69,12 +73,14 @@
               "name": "Joe Cullen",
               "seed": 32,
               "sets": 3,
-              "average": 97
+              "average": 97,
+              "country": "GB-ENG"
             },
             {
               "name": "Tommy Morris",
               "sets": 1,
-              "average": 91.5
+              "average": 91.5,
+              "country": "GB-ENG"
             }
           ],
           "winner": "Joe Cullen",
@@ -90,12 +96,14 @@
             {
               "name": "Scott Williams",
               "sets": 3,
-              "average": 93.6
+              "average": 93.6,
+              "country": "GB-ENG"
             },
             {
               "name": "Jeffrey de Zwaan",
               "sets": 0,
-              "average": 85.3
+              "average": 85.3,
+              "country": "NL"
             }
           ],
           "winner": "Scott Williams",
@@ -112,12 +120,14 @@
               "name": "Chris Dobey",
               "seed": 16,
               "sets": 2,
-              "average": 93.5
+              "average": 93.5,
+              "country": "GB-ENG"
             },
             {
               "name": "Cor Dekker",
               "sets": 3,
-              "average": 89.1
+              "average": 89.1,
+              "country": "NO"
             }
           ],
           "winner": "Cor Dekker",
@@ -133,12 +143,14 @@
             {
               "name": "Ian White",
               "sets": 3,
-              "average": 96.4
+              "average": 96.4,
+              "country": "GB-ENG"
             },
             {
               "name": "Kam Weng Cheng",
               "sets": 0,
-              "average": 86
+              "average": 86,
+              "country": "MO"
             }
           ],
           "winner": "Ian White",
@@ -153,10 +165,12 @@
           "players": [
             {
               "name": "Kevin Doets",
-              "seed": 17
+              "seed": 17,
+              "country": "NL"
             },
             {
-              "name": "Dawid Herberg"
+              "name": "Dawid Herberg",
+              "country": "PL"
             }
           ],
           "order": 3
@@ -171,12 +185,14 @@
             {
               "name": "Connor Scutt",
               "sets": 3,
-              "average": 100.1
+              "average": 100.1,
+              "country": "GB-ENG"
             },
             {
               "name": "Carl Wilson",
               "sets": 1,
-              "average": 80.8
+              "average": 80.8,
+              "country": "GB-ENG"
             }
           ],
           "winner": "Connor Scutt",
@@ -193,12 +209,14 @@
               "name": "James Wade",
               "seed": 8,
               "sets": 0,
-              "average": 83.3
+              "average": 83.3,
+              "country": "GB-ENG"
             },
             {
               "name": "Beau Greaves",
               "sets": 3,
-              "average": 94.8
+              "average": 94.8,
+              "country": "GB-ENG"
             }
           ],
           "winner": "Beau Greaves",
@@ -220,7 +238,8 @@
             {
               "name": "Mal Cuming",
               "sets": 2,
-              "average": 92.2
+              "average": 92.2,
+              "country": "AU"
             }
           ],
           "winner": "Gabriel Clemens",
@@ -237,12 +256,14 @@
               "name": "Cameron Menzies",
               "seed": 25,
               "sets": 0,
-              "average": 88.6
+              "average": 88.6,
+              "country": "GB-SCT"
             },
             {
               "name": "Jack Drayton",
               "sets": 3,
-              "average": 89.8
+              "average": 89.8,
+              "country": "GB-ENG"
             }
           ],
           "winner": "Jack Drayton",
@@ -258,12 +279,14 @@
             {
               "name": "Jeffrey de Graaf",
               "sets": 3,
-              "average": 95
+              "average": 95,
+              "country": "SE"
             },
             {
               "name": "David Fidler",
               "sets": 0,
-              "average": 86.3
+              "average": 86.3,
+              "country": "CZ"
             }
           ],
           "winner": "Jeffrey de Graaf",
@@ -278,10 +301,12 @@
           "players": [
             {
               "name": "Nathan Aspinall",
-              "seed": 9
+              "seed": 9,
+              "country": "GB-ENG"
             },
             {
-              "name": "Jimmy van Schie"
+              "name": "Jimmy van Schie",
+              "country": "NL"
             }
           ],
           "order": 3
@@ -296,12 +321,14 @@
             {
               "name": "Callan Rydz",
               "sets": 3,
-              "average": 93.2
+              "average": 93.2,
+              "country": "GB-ENG"
             },
             {
               "name": "Kaya Baysal",
               "sets": 0,
-              "average": 92.9
+              "average": 92.9,
+              "country": "TR"
             }
           ],
           "winner": "Callan Rydz",
@@ -316,10 +343,12 @@
           "players": [
             {
               "name": "Rob Cross",
-              "seed": 24
+              "seed": 24,
+              "country": "GB-ENG"
             },
             {
-              "name": "Derek Coulson"
+              "name": "Derek Coulson",
+              "country": "GB-WLS"
             }
           ],
           "order": 2
@@ -351,10 +380,12 @@
           "players": [
             {
               "name": "Luke Humphries",
-              "seed": 4
+              "seed": 4,
+              "country": "GB-ENG"
             },
             {
-              "name": "Owen Bates"
+              "name": "Owen Bates",
+              "country": "GB-ENG"
             }
           ],
           "order": 3
@@ -367,7 +398,8 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Bradley Brooks"
+              "name": "Bradley Brooks",
+              "country": "GB-ENG"
             },
             {
               "name": "Paul Krohne",
@@ -385,10 +417,12 @@
           "players": [
             {
               "name": "William O'Connor",
-              "seed": 29
+              "seed": 29,
+              "country": "IE"
             },
             {
-              "name": "Lihao Wen"
+              "name": "Lihao Wen",
+              "country": "CN"
             }
           ],
           "order": 4
@@ -401,10 +435,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Ritchie Edhouse"
+              "name": "Ritchie Edhouse",
+              "country": "GB-ENG"
             },
             {
-              "name": "Darius Labanauskas"
+              "name": "Darius Labanauskas",
+              "country": "LT"
             }
           ],
           "order": 2
@@ -418,10 +454,12 @@
           "players": [
             {
               "name": "Josh Rock",
-              "seed": 13
+              "seed": 13,
+              "country": "GB-NIR"
             },
             {
-              "name": "Adam Gawlas"
+              "name": "Adam Gawlas",
+              "country": "CZ"
             }
           ],
           "order": 4
@@ -434,10 +472,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "James Hurrell"
+              "name": "James Hurrell",
+              "country": "GB-ENG"
             },
             {
-              "name": "Charlie Manby"
+              "name": "Charlie Manby",
+              "country": "GB-ENG"
             }
           ],
           "order": 2
@@ -451,10 +491,12 @@
           "players": [
             {
               "name": "Jermaine Wattimena",
-              "seed": 20
+              "seed": 20,
+              "country": "NL"
             },
             {
-              "name": "Jesus Salate"
+              "name": "Jesus Salate",
+              "country": "AR"
             }
           ],
           "order": 2
@@ -467,10 +509,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Ricky Evans"
+              "name": "Ricky Evans",
+              "country": "GB-ENG"
             },
             {
-              "name": "Darryl Pilgrim"
+              "name": "Darryl Pilgrim",
+              "country": "GB-ENG"
             }
           ],
           "order": 4
@@ -484,10 +528,12 @@
           "players": [
             {
               "name": "Jonny Clayton",
-              "seed": 5
+              "seed": 5,
+              "country": "GB-WLS"
             },
             {
-              "name": "Joe Hunt"
+              "name": "Joe Hunt",
+              "country": "GB-ENG"
             }
           ],
           "order": 3
@@ -500,10 +546,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Cristo Reyes"
+              "name": "Cristo Reyes",
+              "country": "ES"
             },
             {
-              "name": "Archie Self"
+              "name": "Archie Self",
+              "country": "GB-ENG"
             }
           ],
           "order": 1
@@ -519,12 +567,14 @@
               "name": "Andrew Gilding",
               "seed": 28,
               "sets": 3,
-              "average": 96.6
+              "average": 96.6,
+              "country": "GB-ENG"
             },
             {
               "name": "Lok Yin Lee",
               "sets": 0,
-              "average": 84.9
+              "average": 84.9,
+              "country": "HK"
             }
           ],
           "winner": "Andrew Gilding",
@@ -538,10 +588,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Kim Huybrechts"
+              "name": "Kim Huybrechts",
+              "country": "BE"
             },
             {
-              "name": "Haruki Muramatsu"
+              "name": "Haruki Muramatsu",
+              "country": "JP"
             }
           ],
           "order": 1
@@ -559,7 +611,8 @@
               "country": "DE"
             },
             {
-              "name": "Mario Vandenbogaerde"
+              "name": "Mario Vandenbogaerde",
+              "country": "BE"
             }
           ],
           "order": 4
@@ -572,10 +625,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Karel Sedlacek"
+              "name": "Karel Sedlacek",
+              "country": "CZ"
             },
             {
-              "name": "David Munyua"
+              "name": "David Munyua",
+              "country": "KE"
             }
           ],
           "order": 1
@@ -589,10 +644,12 @@
           "players": [
             {
               "name": "Krzysztof Ratajski",
-              "seed": 21
+              "seed": 21,
+              "country": "PL"
             },
             {
-              "name": "Jim Long"
+              "name": "Jim Long",
+              "country": "CA"
             }
           ],
           "order": 3
@@ -605,10 +662,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Sebastian Bialecki"
+              "name": "Sebastian Bialecki",
+              "country": "PL"
             },
             {
-              "name": "Christian Perez"
+              "name": "Christian Perez",
+              "country": "PH"
             }
           ],
           "order": 1
@@ -624,12 +683,14 @@
               "name": "Gian van Veen",
               "seed": 2,
               "sets": 3,
-              "average": 101
+              "average": 101,
+              "country": "NL"
             },
             {
               "name": "Fred Krueger",
               "sets": 0,
-              "average": 78
+              "average": 78,
+              "country": "US"
             }
           ],
           "winner": "Gian van Veen",
@@ -643,10 +704,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Peter Wright"
+              "name": "Peter Wright",
+              "country": "GB-SCT"
             },
             {
-              "name": "Henry Coates"
+              "name": "Henry Coates",
+              "country": "GB-ENG"
             }
           ],
           "order": 3
@@ -660,10 +723,12 @@
           "players": [
             {
               "name": "Daryl Gurney",
-              "seed": 31
+              "seed": 31,
+              "country": "GB-NIR"
             },
             {
-              "name": "Andras Borbely"
+              "name": "Andras Borbely",
+              "country": "HU"
             }
           ],
           "order": 2
@@ -676,10 +741,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Mensur Suljovic"
+              "name": "Mensur Suljovic",
+              "country": "AT"
             },
             {
-              "name": "Stef Kosters"
+              "name": "Stef Kosters",
+              "country": "NL"
             }
           ],
           "order": 1
@@ -693,10 +760,12 @@
           "players": [
             {
               "name": "Danny Noppert",
-              "seed": 15
+              "seed": 15,
+              "country": "NL"
             },
             {
-              "name": "Brayden Hall"
+              "name": "Brayden Hall",
+              "country": "CA"
             }
           ],
           "order": 4
@@ -709,10 +778,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Justin Hood"
+              "name": "Justin Hood",
+              "country": "GB-ENG"
             },
             {
-              "name": "Daniel Larsson"
+              "name": "Daniel Larsson",
+              "country": "SE"
             }
           ],
           "order": 1
@@ -728,12 +799,14 @@
               "name": "Gary Anderson",
               "seed": 18,
               "sets": 3,
-              "average": 93.9
+              "average": 93.9,
+              "country": "GB-SCT"
             },
             {
               "name": "Jurjen van der Velde",
               "sets": 0,
-              "average": 77.9
+              "average": 77.9,
+              "country": "NL"
             }
           ],
           "winner": "Gary Anderson",
@@ -747,10 +820,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Michael Smith"
+              "name": "Michael Smith",
+              "country": "GB-ENG"
             },
             {
-              "name": "Brody Klinge"
+              "name": "Brody Klinge",
+              "country": "AU"
             }
           ],
           "order": 4
@@ -764,10 +839,12 @@
           "players": [
             {
               "name": "Ross Smith",
-              "seed": 7
+              "seed": 7,
+              "country": "GB-ENG"
             },
             {
-              "name": "Rusty-Jake Rodriguez"
+              "name": "Rusty-Jake Rodriguez",
+              "country": "AT"
             }
           ],
           "order": 3
@@ -780,10 +857,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Rob Owen"
+              "name": "Rob Owen",
+              "country": "GB-WLS"
             },
             {
-              "name": "David Cameron"
+              "name": "David Cameron",
+              "country": "CA"
             }
           ],
           "order": 2
@@ -799,12 +878,14 @@
               "name": "Niels Zonneveld",
               "seed": 26,
               "sets": 3,
-              "average": 97.7
+              "average": 97.7,
+              "country": "NL"
             },
             {
               "name": "Gary Mawson",
               "sets": 0,
-              "average": 86.4
+              "average": 86.4,
+              "country": "US"
             }
           ],
           "winner": "Niels Zonneveld",
@@ -820,12 +901,14 @@
             {
               "name": "Madars Razma",
               "sets": 1,
-              "average": 85.2
+              "average": 85.2,
+              "country": "LV"
             },
             {
               "name": "Paolo Nebrida",
               "sets": 3,
-              "average": 87.2
+              "average": 87.2,
+              "country": "PH"
             }
           ],
           "winner": "Paolo Nebrida",
@@ -840,10 +923,12 @@
           "players": [
             {
               "name": "Stephen Bunting",
-              "seed": 10
+              "seed": 10,
+              "country": "GB-ENG"
             },
             {
-              "name": "Motomu Sakai"
+              "name": "Motomu Sakai",
+              "country": "JP"
             }
           ],
           "order": 4
@@ -864,7 +949,8 @@
             {
               "name": "Vicky Pruim",
               "sets": 0,
-              "average": 75.3
+              "average": 75.3,
+              "country": "SE"
             }
           ],
           "winner": "Lukas Wenig",
@@ -879,10 +965,12 @@
           "players": [
             {
               "name": "Dirk van Duijvenbode",
-              "seed": 23
+              "seed": 23,
+              "country": "NL"
             },
             {
-              "name": "Rudie van Staden"
+              "name": "Rudie van Staden",
+              "country": "ZA"
             }
           ],
           "order": 3
@@ -895,10 +983,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Raymond van Barneveld"
+              "name": "Raymond van Barneveld",
+              "country": "NL"
             },
             {
-              "name": "Gemma Hayter"
+              "name": "Gemma Hayter",
+              "country": "GB-ENG"
             }
           ],
           "order": 2
@@ -912,10 +1002,12 @@
           "players": [
             {
               "name": "Gerwyn Price",
-              "seed": 3
+              "seed": 3,
+              "country": "GB-WLS"
             },
             {
-              "name": "Raymond Smith"
+              "name": "Raymond Smith",
+              "country": "AU"
             }
           ],
           "order": 3
@@ -928,10 +1020,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Alan Soutar"
+              "name": "Alan Soutar",
+              "country": "GB-SCT"
             },
             {
-              "name": "Alexander Merkx"
+              "name": "Alexander Merkx",
+              "country": "NL"
             }
           ],
           "order": 3
@@ -949,7 +1043,8 @@
               "country": "DE"
             },
             {
-              "name": "Tom Bissell"
+              "name": "Tom Bissell",
+              "country": "GB-ENG"
             }
           ],
           "order": 4
@@ -962,10 +1057,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Brendan Dolan"
+              "name": "Brendan Dolan",
+              "country": "IE"
             },
             {
-              "name": "Ryuta Arihara"
+              "name": "Ryuta Arihara",
+              "country": "JP"
             }
           ],
           "order": 1
@@ -979,10 +1076,12 @@
           "players": [
             {
               "name": "Ryan Searle",
-              "seed": 14
+              "seed": 14,
+              "country": "GB-ENG"
             },
             {
-              "name": "Tom Sykes"
+              "name": "Tom Sykes",
+              "country": "GB-ENG"
             }
           ],
           "order": 4
@@ -995,10 +1094,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Mickey Mansell"
+              "name": "Mickey Mansell",
+              "country": "IE"
             },
             {
-              "name": "Cam Crabtree"
+              "name": "Cam Crabtree",
+              "country": "GB-ENG"
             }
           ],
           "order": 1
@@ -1012,10 +1113,12 @@
           "players": [
             {
               "name": "Luke Woodhouse",
-              "seed": 19
+              "seed": 19,
+              "country": "GB-ENG"
             },
             {
-              "name": "Ben Robb"
+              "name": "Ben Robb",
+              "country": "NZ"
             }
           ],
           "order": 4
@@ -1028,10 +1131,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Richard Veenstra"
+              "name": "Richard Veenstra",
+              "country": "NL"
             },
             {
-              "name": "Man Lok Leung"
+              "name": "Man Lok Leung",
+              "country": "HK"
             }
           ],
           "order": 1
@@ -1045,10 +1150,12 @@
           "players": [
             {
               "name": "Michael van Gerwen",
-              "seed": 6
+              "seed": 6,
+              "country": "NL"
             },
             {
-              "name": "José Marques"
+              "name": "José Marques",
+              "country": "PT"
             }
           ],
           "order": 3
@@ -1061,10 +1168,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Keane Barry"
+              "name": "Keane Barry",
+              "country": "IE"
             },
             {
-              "name": "Fallon Sherrock"
+              "name": "Fallon Sherrock",
+              "country": "GB-ENG"
             }
           ],
           "order": 2
@@ -1078,7 +1187,8 @@
           "players": [
             {
               "name": "Ryan Joyce",
-              "seed": 27
+              "seed": 27,
+              "country": "GB-ENG"
             },
             {
               "name": "Leon Weber",
@@ -1095,10 +1205,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Mike De Decker"
+              "name": "Mike De Decker",
+              "country": "BE"
             },
             {
-              "name": "Nitin Kumar"
+              "name": "Nitin Kumar",
+              "country": "IN"
             }
           ],
           "order": 1
@@ -1114,12 +1226,14 @@
               "name": "Wessel Nijman",
               "seed": 11,
               "sets": 3,
-              "average": 95.6
+              "average": 95.6,
+              "country": "NL"
             },
             {
               "name": "Jamai van den Herik",
               "sets": 2,
-              "average": 93.1
+              "average": 93.1,
+              "country": "NL"
             }
           ],
           "winner": "Wessel Nijman",
@@ -1141,7 +1255,8 @@
             {
               "name": "Greg Ritchie",
               "sets": 2,
-              "average": 93.9
+              "average": 93.9,
+              "country": "GB-SCT"
             }
           ],
           "winner": "Max Hopp",
@@ -1156,10 +1271,12 @@
           "players": [
             {
               "name": "Damon Heta",
-              "seed": 22
+              "seed": 22,
+              "country": "AU"
             },
             {
-              "name": "Anton Östlund"
+              "name": "Anton Östlund",
+              "country": "SE"
             }
           ],
           "order": 4
@@ -1172,10 +1289,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Dave Chisnall"
+              "name": "Dave Chisnall",
+              "country": "GB-ENG"
             },
             {
-              "name": "Lisa Ashton"
+              "name": "Lisa Ashton",
+              "country": "GB-ENG"
             }
           ],
           "order": 2
@@ -1198,10 +1317,12 @@
           "players": [
             {
               "name": "Luke Littler",
-              "seed": 1
+              "seed": 1,
+              "country": "GB-ENG"
             },
             {
-              "name": "Adam Sevada"
+              "name": "Adam Sevada",
+              "country": "US"
             }
           ]
         },
@@ -1213,10 +1334,12 @@
           "players": [
             {
               "name": "Joe Cullen",
-              "seed": 32
+              "seed": 32,
+              "country": "GB-ENG"
             },
             {
-              "name": "Scott Williams"
+              "name": "Scott Williams",
+              "country": "GB-ENG"
             }
           ]
         },
@@ -1227,10 +1350,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Cor Dekker"
+              "name": "Cor Dekker",
+              "country": "NO"
             },
             {
-              "name": "Ian White"
+              "name": "Ian White",
+              "country": "GB-ENG"
             }
           ]
         },
@@ -1241,7 +1366,8 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Beau Greaves"
+              "name": "Beau Greaves",
+              "country": "GB-ENG"
             },
             {
               "name": "Gabriel Clemens",
@@ -1256,10 +1382,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Jack Drayton"
+              "name": "Jack Drayton",
+              "country": "GB-ENG"
             },
             {
-              "name": "Jeffrey de Graaf"
+              "name": "Jeffrey de Graaf",
+              "country": "SE"
             }
           ]
         },
@@ -1271,10 +1399,12 @@
           "players": [
             {
               "name": "Niels Zonneveld",
-              "seed": 26
+              "seed": 26,
+              "country": "NL"
             },
             {
-              "name": "Paolo Nebrida"
+              "name": "Paolo Nebrida",
+              "country": "PH"
             }
           ]
         },
@@ -1285,10 +1415,12 @@
           "status": "scheduled",
           "players": [
             {
-              "name": "Wessel Nijman"
+              "name": "Wessel Nijman",
+              "country": "NL"
             },
             {
-              "name": "Max Hopp"
+              "name": "Max Hopp",
+              "country": "DE"
             }
           ]
         }

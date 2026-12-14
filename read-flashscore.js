@@ -4,7 +4,8 @@
 // update), so final scores are readable without a browser. A match in play is
 // left out of the plain page; live set scores come from dartsscores /live.
 // One line per match: start (UTC) | home v away | status | sets home:away |
-// winner | last update (UTC) | averages home / away (finished matches only).
+// winner | last update (UTC) | averages home / away (finished matches only) |
+// countries home / away (Settings codes, see COUNTRY).
 // The averages come from the match's statistics feed, the same request
 // Flashscore's own match page makes, with the page's public feed sign
 // (owner 430 a, 12 Dec 2026). No dependencies.
@@ -14,6 +15,21 @@ const URL_PAGE = 'https://www.flashscore.com/darts/world/pdc-world-championship/
 const STATUS = { 1: 'scheduled', 2: 'live', 3: 'finished' };
 
 const FEED = 'https://global.flashscore.ninja/2/x/feed/df_stp_1_';
+
+// Flashscore's country names (fields FU home, FV away) as the codes of
+// 99darts Settings (owner 448 a, 14 Dec 2026): ISO 3166 two letters, the UK
+// home nations as GB-ENG, GB-SCT, GB-WLS, GB-NIR. A name not in this list
+// prints as "?<name>": add it here, never guess a code.
+const COUNTRY = {
+  Argentina: 'AR', Australia: 'AU', Austria: 'AT', Belgium: 'BE', Canada: 'CA', China: 'CN',
+  'Czech Republic': 'CZ', Denmark: 'DK', England: 'GB-ENG', Finland: 'FI', France: 'FR', Germany: 'DE',
+  Gibraltar: 'GI', 'Hong Kong': 'HK', Hungary: 'HU', India: 'IN', Ireland: 'IE', Italy: 'IT', Japan: 'JP',
+  Kenya: 'KE', Latvia: 'LV', Lithuania: 'LT', Macao: 'MO', Netherlands: 'NL', 'New Zealand': 'NZ',
+  'Northern Ireland': 'GB-NIR', Norway: 'NO', Philippines: 'PH', Poland: 'PL', Portugal: 'PT',
+  Scotland: 'GB-SCT', Singapore: 'SG', Slovakia: 'SK', 'South Africa': 'ZA', Spain: 'ES', Sweden: 'SE',
+  Switzerland: 'CH', Turkey: 'TR', USA: 'US', Wales: 'GB-WLS',
+};
+const countryCode = (name) => (name ? COUNTRY[name] ?? `?${name}` : '-');
 
 const get = (target, hops = 0, extra = {}) => new Promise((resolve, reject) => {
   const req = https.get(target, { headers: { 'user-agent': 'Mozilla/5.0 (pdc2027-results)', accept: 'text/html', ...extra }, timeout: 30000 }, (res) => {
@@ -69,6 +85,6 @@ get(URL_PAGE).then((html) => {
       const status = STATUS[f.AB] || `unknown (${f.AB})`;
       const sets = f.AG != null && f.AH != null ? `${f.AG}:${f.AH}` : '-';
       const winner = f.AS === '1' ? f.AE : f.AS === '2' ? f.AF : '-';
-      console.log([iso(Number(f.AD)), `${f.AE} v ${f.AF}`, status, sets, `winner ${winner}`, `updated ${iso(Number(f.AO))}`, `averages ${avgs[i]}`].join(' | '));
+      console.log([iso(Number(f.AD)), `${f.AE} v ${f.AF}`, status, sets, `winner ${winner}`, `updated ${iso(Number(f.AO))}`, `averages ${avgs[i]}`, `countries ${countryCode(f.FU)} / ${countryCode(f.FV)}`].join(' | '));
     }));
 }).catch((err) => { console.error(`failed: ${err.message}`); process.exit(1); });
