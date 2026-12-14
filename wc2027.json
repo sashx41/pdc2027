@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-14T21:46:09Z",
-  "checkedAt": "2026-12-14T21:46:09Z",
+  "updatedAt": "2026-12-14T22:11:00Z",
+  "checkedAt": "2026-12-14T22:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -845,19 +845,24 @@
           "slot": 41,
           "date": "2026-12-14",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Ross Smith",
               "seed": 7,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 3,
+              "average": 99.5
             },
             {
               "name": "Rusty-Jake Rodriguez",
-              "country": "AT"
+              "country": "AT",
+              "sets": 1,
+              "average": 90.6
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Ross Smith"
         },
         {
           "id": "r1-42",
