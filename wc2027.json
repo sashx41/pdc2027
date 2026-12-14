@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-14T22:11:00Z",
-  "checkedAt": "2026-12-14T22:11:00Z",
+  "updatedAt": "2026-12-14T22:45:00Z",
+  "checkedAt": "2026-12-14T22:45:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -827,7 +827,7 @@
           "slot": 40,
           "date": "2026-12-14",
           "session": "evening",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Michael Smith",
