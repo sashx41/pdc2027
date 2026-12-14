@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-14T22:45:00Z",
-  "checkedAt": "2026-12-14T22:45:00Z",
+  "updatedAt": "2026-12-14T23:11:00Z",
+  "checkedAt": "2026-12-14T23:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -827,18 +827,23 @@
           "slot": 40,
           "date": "2026-12-14",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Michael Smith",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 3,
+              "average": 106.0
             },
             {
               "name": "Brody Klinge",
-              "country": "AU"
+              "country": "AU",
+              "sets": 0,
+              "average": 89.3
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "Michael Smith"
         },
         {
           "id": "r1-41",
@@ -1420,6 +1425,23 @@
             {
               "name": "Haruki Muramatsu",
               "country": "JP"
+            }
+          ]
+        },
+        {
+          "id": "r2-20",
+          "slot": 20,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Gary Anderson",
+              "seed": 18,
+              "country": "GB-SCT"
+            },
+            {
+              "name": "Michael Smith",
+              "country": "GB-ENG"
             }
           ]
         },
