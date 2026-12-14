@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-14T20:11:06Z",
-  "checkedAt": "2026-12-14T20:11:06Z",
+  "updatedAt": "2026-12-14T20:45:58Z",
+  "checkedAt": "2026-12-14T20:45:58Z",
   "rounds": [
     {
       "id": "r1",
@@ -339,7 +339,7 @@
           "slot": 15,
           "date": "2026-12-14",
           "session": "evening",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Rob Cross",
