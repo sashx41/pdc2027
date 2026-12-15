@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T16:43:00Z",
-  "checkedAt": "2026-12-15T19:11:00Z",
+  "updatedAt": "2026-12-15T19:46:00Z",
+  "checkedAt": "2026-12-15T19:46:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -548,7 +548,7 @@
           "slot": 26,
           "date": "2026-12-15",
           "session": "evening",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Cristo Reyes",
