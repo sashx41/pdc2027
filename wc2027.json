@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T15:41:00Z",
-  "checkedAt": "2026-12-15T15:41:00Z",
+  "updatedAt": "2026-12-15T16:16:00Z",
+  "checkedAt": "2026-12-15T16:16:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1107,18 +1107,16 @@
           "slot": 53,
           "date": "2026-12-15",
           "session": "afternoon",
-          "status": "live",
+          "status": "ended",
           "players": [
             {
               "name": "Ryan Searle",
               "seed": 14,
-              "country": "GB-ENG",
-              "sets": 0
+              "country": "GB-ENG"
             },
             {
               "name": "Tom Sykes",
-              "country": "GB-ENG",
-              "sets": 0
+              "country": "GB-ENG"
             }
           ],
           "order": 4
