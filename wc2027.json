@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T13:17:00Z",
-  "checkedAt": "2026-12-15T13:17:00Z",
+  "updatedAt": "2026-12-15T13:41:00Z",
+  "checkedAt": "2026-12-15T13:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -785,18 +785,23 @@
           "slot": 38,
           "date": "2026-12-15",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Justin Hood",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 3,
+              "average": 93.6
             },
             {
               "name": "Daniel Larsson",
-              "country": "SE"
+              "country": "SE",
+              "sets": 1,
+              "average": 86.8
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Justin Hood"
         },
         {
           "id": "r1-39",
