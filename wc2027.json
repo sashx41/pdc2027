@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T13:41:00Z",
-  "checkedAt": "2026-12-15T14:11:00Z",
+  "updatedAt": "2026-12-15T14:41:00Z",
+  "checkedAt": "2026-12-15T14:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -729,19 +729,24 @@
           "slot": 35,
           "date": "2026-12-15",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "done",
           "players": [
             {
               "name": "Daryl Gurney",
               "seed": 31,
-              "country": "GB-NIR"
+              "country": "GB-NIR",
+              "sets": 3,
+              "average": 88.4
             },
             {
               "name": "Andras Borbely",
-              "country": "HU"
+              "country": "HU",
+              "sets": 0,
+              "average": 82.9
             }
           ],
-          "order": 2
+          "order": 2,
+          "winner": "Daryl Gurney"
         },
         {
           "id": "r1-36",
