@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T20:12:00Z",
-  "checkedAt": "2026-12-15T20:12:00Z",
+  "updatedAt": "2026-12-15T20:47:00Z",
+  "checkedAt": "2026-12-15T20:47:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -474,7 +474,7 @@
           "slot": 22,
           "date": "2026-12-15",
           "session": "evening",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "James Hurrell",
@@ -1119,7 +1119,7 @@
               "seed": 14,
               "country": "GB-ENG",
               "sets": 3,
-              "average": 96.0
+              "average": 96
             },
             {
               "name": "Tom Sykes",
