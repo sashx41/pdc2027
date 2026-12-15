@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T22:16:00Z",
-  "checkedAt": "2026-12-15T22:16:00Z",
+  "updatedAt": "2026-12-15T22:41:00Z",
+  "checkedAt": "2026-12-15T22:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -534,19 +534,24 @@
           "slot": 25,
           "date": "2026-12-15",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Jonny Clayton",
               "seed": 5,
-              "country": "GB-WLS"
+              "country": "GB-WLS",
+              "sets": 2,
+              "average": 93.6
             },
             {
               "name": "Joe Hunt",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 3,
+              "average": 87.5
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Joe Hunt"
         },
         {
           "id": "r1-26",
@@ -1438,6 +1443,22 @@
             {
               "name": "Jeffrey de Graaf",
               "country": "SE"
+            }
+          ]
+        },
+        {
+          "id": "r2-13",
+          "slot": 13,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Joe Hunt",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Archie Self",
+              "country": "GB-ENG"
             }
           ]
         },
