@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T20:47:00Z",
-  "checkedAt": "2026-12-15T21:16:00Z",
+  "updatedAt": "2026-12-15T21:41:20Z",
+  "checkedAt": "2026-12-15T21:41:20Z",
   "rounds": [
     {
       "id": "r1",
@@ -474,18 +474,23 @@
           "slot": 22,
           "date": "2026-12-15",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "James Hurrell",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 2,
+              "average": 90.5
             },
             {
               "name": "Charlie Manby",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 3,
+              "average": 90.7
             }
           ],
-          "order": 2
+          "order": 2,
+          "winner": "Charlie Manby"
         },
         {
           "id": "r1-23",
