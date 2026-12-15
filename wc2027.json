@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T14:41:00Z",
-  "checkedAt": "2026-12-15T14:41:00Z",
+  "updatedAt": "2026-12-15T15:16:00Z",
+  "checkedAt": "2026-12-15T15:16:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1047,7 +1047,7 @@
           "slot": 50,
           "date": "2026-12-15",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Alan Soutar",
