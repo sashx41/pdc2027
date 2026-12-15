@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T15:16:00Z",
-  "checkedAt": "2026-12-15T15:16:00Z",
+  "updatedAt": "2026-12-15T15:41:00Z",
+  "checkedAt": "2026-12-15T15:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1047,18 +1047,23 @@
           "slot": 50,
           "date": "2026-12-15",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Alan Soutar",
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "sets": 3,
+              "average": 96.7
             },
             {
               "name": "Alexander Merkx",
-              "country": "NL"
+              "country": "NL",
+              "sets": 0,
+              "average": 89
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Alan Soutar"
         },
         {
           "id": "r1-51",
@@ -1102,16 +1107,18 @@
           "slot": 53,
           "date": "2026-12-15",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Ryan Searle",
               "seed": 14,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Tom Sykes",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "order": 4
