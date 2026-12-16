@@ -24,6 +24,7 @@ const TEXT = {
     scheduled: 'scheduled',
     live: 'playing now',
     ended: 'finished, score to follow',
+    tbc: 'order of play to follow',
     noMatches: 'No matches yet.',
     afternoon: 'afternoon',
     evening: 'evening',
@@ -42,6 +43,7 @@ const TEXT = {
     scheduled: 'offen',
     live: 'läuft gerade',
     ended: 'beendet, Ergebnis folgt',
+    tbc: 'Spielplan folgt',
     noMatches: 'Noch keine Partien.',
     afternoon: 'nachmittags',
     evening: 'abends',
@@ -85,8 +87,11 @@ function render(lang) {
       lines.push('');
       continue;
     }
+    // A match whose day is a placeholder (dateTbc, owner 461 a) comes after
+    // the dated ones and shows "order of play to follow" instead of a day.
     const matches = [...round.matches].sort(
       (a, b) =>
+        (a.dateTbc === true) - (b.dateTbc === true) ||
         a.date.localeCompare(b.date) ||
         (a.session === 'evening') - (b.session === 'evening') ||
         (a.order || 0) - (b.order || 0) ||
@@ -96,7 +101,7 @@ function render(lang) {
     lines.push('|---|---|---|---|');
     for (const m of matches) {
       const [a, b] = m.players;
-      const when = m.session ? `${m.date} ${t[m.session]}` : m.date;
+      const when = m.dateTbc === true ? t.tbc : m.session ? `${m.date} ${t[m.session]}` : m.date;
       let result;
       if (m.status === 'done') {
         result = `**${esc(m.winner)}** ${a.sets}:${b.sets}`;

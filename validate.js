@@ -38,6 +38,11 @@ for (const round of data.rounds) {
     if (m.status === 'scheduled' && m.players.some((p) => p.sets != null || m.winner)) fail(m.id + ': a scheduled match has no sets and no winner');
     if (m.status === 'ended' && (m.winner || m.players.some((p) => p.sets != null || p.average != null))) fail(m.id + ': an ended match has no sets, no averages and no winner');
     if (!['scheduled', 'live', 'ended', 'done'].includes(m.status)) fail(m.id + ': status scheduled, live, ended or done');
+    if (m.dateTbc != null) {
+      if (m.dateTbc !== true) fail(m.id + ': dateTbc is only ever true');
+      if (m.status !== 'scheduled') fail(m.id + ': dateTbc only on a scheduled match');
+      if (m.session != null || m.order != null) fail(m.id + ': a match with dateTbc has no session and no order');
+    }
     if (m.status === 'done') {
       const [a, b] = m.players;
       if (a.sets == null || b.sets == null) fail(m.id + ': a done match needs both set counts');

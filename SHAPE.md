@@ -35,6 +35,7 @@ The 99darts World Championship pages are built against this text, not against th
 | `players` | yes | exactly two, in draw order (the seed or higher half first) |
 | `winner` | done only | the `name` of one of the two players |
 | `order` | no | integer, the match's order within its session on stage (1 first) |
+| `dateTbc` | no | `true` only (added 16 Dec 2026, owner 461 a): the `date` is a placeholder because the official order of play for that day is not out yet. Set exactly when the rule of SOURCES.md applies (Flashscore gives the whole day one start time), so such a match has no `session` and no `order`. Only on `scheduled` matches; dropped as soon as the order of play is out. `date` stays required and keeps its meaning, so a reader that does not know the field shows the planned day as before |
 
 ## Player
 
@@ -52,6 +53,7 @@ The 99darts World Championship pages are built against this text, not against th
 
 - A `done` match has both `sets`, one of them equal to `(bestOf + 1) / 2`, and a `winner` that matches the sets.
 - A `scheduled` match has no `sets`, no `winner`.
+- A match with `dateTbc` is `scheduled` and has no `session` and no `order`.
 - An `ended` match has no `sets`, no averages, no `winner`. It becomes `done` as soon as a source has the final score. A reader that does not know `ended` may show it as scheduled.
 - A player of round `n + 1` appears exactly as the `winner` string of a round `n` match, so a reader can follow a player by name.
 - Nothing in the file is ever deleted; a correction changes a value and `updatedAt`.
