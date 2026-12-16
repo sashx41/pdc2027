@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T20:10:00Z",
-  "checkedAt": "2026-12-16T20:10:00Z",
+  "updatedAt": "2026-12-16T20:46:03Z",
+  "checkedAt": "2026-12-16T20:46:03Z",
   "rounds": [
     {
       "id": "r1",
@@ -1115,7 +1115,7 @@
           "slot": 48,
           "date": "2026-12-16",
           "session": "evening",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Raymond van Barneveld",
