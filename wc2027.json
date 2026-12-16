@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T19:46:00Z",
-  "checkedAt": "2026-12-16T19:46:00Z",
+  "updatedAt": "2026-12-16T20:10:00Z",
+  "checkedAt": "2026-12-16T20:10:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -698,18 +698,25 @@
           "slot": 30,
           "date": "2026-12-16",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Karel Sedlacek",
-              "country": "CZ"
+              "country": "CZ",
+              "sets": 3,
+              "average": 80.9,
+              "oneEighties": 4
             },
             {
               "name": "David Munyua",
-              "country": "KE"
+              "country": "KE",
+              "sets": 0,
+              "average": 76.3,
+              "oneEighties": 1
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Karel Sedlacek"
         },
         {
           "id": "r1-31",
