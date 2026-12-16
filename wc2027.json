@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T12:11:39Z",
-  "checkedAt": "2026-12-16T12:41:19Z",
+  "updatedAt": "2026-12-16T13:16:33Z",
+  "checkedAt": "2026-12-16T13:16:33Z",
   "rounds": [
     {
       "id": "r1",
@@ -721,7 +721,7 @@
           "slot": 32,
           "date": "2026-12-16",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Sebastian Bialecki",
