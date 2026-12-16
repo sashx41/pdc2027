@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T14:16:17Z",
-  "checkedAt": "2026-12-16T14:16:17Z",
+  "updatedAt": "2026-12-16T14:41:13Z",
+  "checkedAt": "2026-12-16T14:41:13Z",
   "rounds": [
     {
       "id": "r1",
@@ -955,18 +955,25 @@
           "slot": 42,
           "date": "2026-12-16",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Rob Owen",
-              "country": "GB-WLS"
+              "country": "GB-WLS",
+              "sets": 3,
+              "average": 104,
+              "oneEighties": 5
             },
             {
               "name": "David Cameron",
-              "country": "CA"
+              "country": "CA",
+              "sets": 0,
+              "average": 92.5,
+              "oneEighties": 2
             }
           ],
-          "order": 2
+          "order": 2,
+          "winner": "Rob Owen"
         },
         {
           "id": "r1-43",
@@ -1578,6 +1585,24 @@
             {
               "name": "Michael Smith",
               "country": "GB-ENG"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-21",
+          "slot": 21,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ross Smith",
+              "seed": 7,
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Rob Owen",
+              "country": "GB-WLS"
             }
           ],
           "dateTbc": true
