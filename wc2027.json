@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T10:47:00Z",
-  "checkedAt": "2026-12-16T10:47:00Z",
+  "updatedAt": "2026-12-16T12:11:39Z",
+  "checkedAt": "2026-12-16T12:11:39Z",
   "rounds": [
     {
       "id": "r1",
@@ -28,13 +28,15 @@
               "seed": 1,
               "sets": 3,
               "average": 102.1,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 6
             },
             {
               "name": "Christian Kist",
               "sets": 0,
               "average": 91.8,
-              "country": "NL"
+              "country": "NL",
+              "oneEighties": 3
             }
           ],
           "winner": "Luke Littler",
@@ -51,13 +53,15 @@
               "name": "Maik Kuivenhoven",
               "sets": 2,
               "average": 83.5,
-              "country": "NL"
+              "country": "NL",
+              "oneEighties": 6
             },
             {
               "name": "Adam Sevada",
               "sets": 3,
               "average": 87.5,
-              "country": "US"
+              "country": "US",
+              "oneEighties": 6
             }
           ],
           "winner": "Adam Sevada",
@@ -75,13 +79,15 @@
               "seed": 32,
               "sets": 3,
               "average": 97,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 2
             },
             {
               "name": "Tommy Morris",
               "sets": 1,
               "average": 91.5,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 1
             }
           ],
           "winner": "Joe Cullen",
@@ -98,13 +104,15 @@
               "name": "Scott Williams",
               "sets": 3,
               "average": 93.6,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 4
             },
             {
               "name": "Jeffrey de Zwaan",
               "sets": 0,
               "average": 85.3,
-              "country": "NL"
+              "country": "NL",
+              "oneEighties": 1
             }
           ],
           "winner": "Scott Williams",
@@ -122,13 +130,15 @@
               "seed": 16,
               "sets": 2,
               "average": 93.5,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 6
             },
             {
               "name": "Cor Dekker",
               "sets": 3,
               "average": 89.1,
-              "country": "NO"
+              "country": "NO",
+              "oneEighties": 5
             }
           ],
           "winner": "Cor Dekker",
@@ -145,13 +155,15 @@
               "name": "Ian White",
               "sets": 3,
               "average": 96.4,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 5
             },
             {
               "name": "Kam Weng Cheng",
               "sets": 0,
               "average": 86,
-              "country": "MO"
+              "country": "MO",
+              "oneEighties": 1
             }
           ],
           "winner": "Ian White",
@@ -187,13 +199,15 @@
               "name": "Connor Scutt",
               "sets": 3,
               "average": 100.1,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 5
             },
             {
               "name": "Carl Wilson",
               "sets": 1,
               "average": 80.8,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 1
             }
           ],
           "winner": "Connor Scutt",
@@ -211,13 +225,15 @@
               "seed": 8,
               "sets": 0,
               "average": 83.3,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 0
             },
             {
               "name": "Beau Greaves",
               "sets": 3,
               "average": 94.8,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 6
             }
           ],
           "winner": "Beau Greaves",
@@ -234,13 +250,15 @@
               "name": "Gabriel Clemens",
               "country": "DE",
               "sets": 3,
-              "average": 89.9
+              "average": 89.9,
+              "oneEighties": 4
             },
             {
               "name": "Mal Cuming",
               "sets": 2,
               "average": 92.2,
-              "country": "AU"
+              "country": "AU",
+              "oneEighties": 4
             }
           ],
           "winner": "Gabriel Clemens",
@@ -258,13 +276,15 @@
               "seed": 25,
               "sets": 0,
               "average": 88.6,
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "oneEighties": 5
             },
             {
               "name": "Jack Drayton",
               "sets": 3,
               "average": 89.8,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 4
             }
           ],
           "winner": "Jack Drayton",
@@ -281,13 +301,15 @@
               "name": "Jeffrey de Graaf",
               "sets": 3,
               "average": 95,
-              "country": "SE"
+              "country": "SE",
+              "oneEighties": 1
             },
             {
               "name": "David Fidler",
               "sets": 0,
               "average": 86.3,
-              "country": "CZ"
+              "country": "CZ",
+              "oneEighties": 5
             }
           ],
           "winner": "Jeffrey de Graaf",
@@ -323,13 +345,15 @@
               "name": "Callan Rydz",
               "sets": 3,
               "average": 93.2,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 4
             },
             {
               "name": "Kaya Baysal",
               "sets": 0,
               "average": 92.9,
-              "country": "TR"
+              "country": "TR",
+              "oneEighties": 2
             }
           ],
           "winner": "Callan Rydz",
@@ -347,13 +371,15 @@
               "seed": 24,
               "country": "GB-ENG",
               "sets": 3,
-              "average": 97.1
+              "average": 97.1,
+              "oneEighties": 6
             },
             {
               "name": "Derek Coulson",
               "country": "GB-WLS",
               "sets": 0,
-              "average": 89.8
+              "average": 89.8,
+              "oneEighties": 4
             }
           ],
           "order": 2,
@@ -481,13 +507,15 @@
               "name": "James Hurrell",
               "country": "GB-ENG",
               "sets": 2,
-              "average": 90.5
+              "average": 90.5,
+              "oneEighties": 8
             },
             {
               "name": "Charlie Manby",
               "country": "GB-ENG",
               "sets": 3,
-              "average": 90.7
+              "average": 90.7,
+              "oneEighties": 2
             }
           ],
           "order": 2,
@@ -542,13 +570,15 @@
               "seed": 5,
               "country": "GB-WLS",
               "sets": 2,
-              "average": 93.6
+              "average": 93.6,
+              "oneEighties": 7
             },
             {
               "name": "Joe Hunt",
               "country": "GB-ENG",
               "sets": 3,
-              "average": 87.5
+              "average": 87.5,
+              "oneEighties": 1
             }
           ],
           "order": 3,
@@ -565,13 +595,15 @@
               "name": "Cristo Reyes",
               "country": "ES",
               "sets": 1,
-              "average": 86.5
+              "average": 86.5,
+              "oneEighties": 2
             },
             {
               "name": "Archie Self",
               "country": "GB-ENG",
               "sets": 3,
-              "average": 88.3
+              "average": 88.3,
+              "oneEighties": 5
             }
           ],
           "order": 1,
@@ -589,13 +621,15 @@
               "seed": 28,
               "sets": 3,
               "average": 96.6,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "oneEighties": 5
             },
             {
               "name": "Lok Yin Lee",
               "sets": 0,
               "average": 84.9,
-              "country": "HK"
+              "country": "HK",
+              "oneEighties": 0
             }
           ],
           "winner": "Andrew Gilding",
@@ -612,13 +646,15 @@
               "name": "Kim Huybrechts",
               "country": "BE",
               "sets": 0,
-              "average": 86.9
+              "average": 86.9,
+              "oneEighties": 2
             },
             {
               "name": "Haruki Muramatsu",
               "country": "JP",
               "sets": 3,
-              "average": 92.5
+              "average": 92.5,
+              "oneEighties": 2
             }
           ],
           "order": 1,
@@ -710,13 +746,15 @@
               "seed": 2,
               "sets": 3,
               "average": 101,
-              "country": "NL"
+              "country": "NL",
+              "oneEighties": 0
             },
             {
               "name": "Fred Krueger",
               "sets": 0,
               "average": 78,
-              "country": "US"
+              "country": "US",
+              "oneEighties": 0
             }
           ],
           "winner": "Gian van Veen",
@@ -752,13 +790,15 @@
               "seed": 31,
               "country": "GB-NIR",
               "sets": 3,
-              "average": 88.4
+              "average": 88.4,
+              "oneEighties": 3
             },
             {
               "name": "Andras Borbely",
               "country": "HU",
               "sets": 0,
-              "average": 82.9
+              "average": 82.9,
+              "oneEighties": 1
             }
           ],
           "order": 2,
@@ -812,13 +852,15 @@
               "name": "Justin Hood",
               "country": "GB-ENG",
               "sets": 3,
-              "average": 93.6
+              "average": 93.6,
+              "oneEighties": 6
             },
             {
               "name": "Daniel Larsson",
               "country": "SE",
               "sets": 1,
-              "average": 86.8
+              "average": 86.8,
+              "oneEighties": 0
             }
           ],
           "order": 1,
@@ -836,13 +878,15 @@
               "seed": 18,
               "sets": 3,
               "average": 93.9,
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "oneEighties": 5
             },
             {
               "name": "Jurjen van der Velde",
               "sets": 0,
               "average": 77.9,
-              "country": "NL"
+              "country": "NL",
+              "oneEighties": 0
             }
           ],
           "winner": "Gary Anderson",
@@ -859,13 +903,15 @@
               "name": "Michael Smith",
               "country": "GB-ENG",
               "sets": 3,
-              "average": 106
+              "average": 106,
+              "oneEighties": 7
             },
             {
               "name": "Brody Klinge",
               "country": "AU",
               "sets": 0,
-              "average": 89.3
+              "average": 89.3,
+              "oneEighties": 2
             }
           ],
           "order": 4,
@@ -883,13 +929,15 @@
               "seed": 7,
               "country": "GB-ENG",
               "sets": 3,
-              "average": 99.5
+              "average": 99.5,
+              "oneEighties": 5
             },
             {
               "name": "Rusty-Jake Rodriguez",
               "country": "AT",
               "sets": 1,
-              "average": 90.6
+              "average": 90.6,
+              "oneEighties": 5
             }
           ],
           "order": 3,
@@ -925,13 +973,15 @@
               "seed": 26,
               "sets": 3,
               "average": 97.7,
-              "country": "NL"
+              "country": "NL",
+              "oneEighties": 7
             },
             {
               "name": "Gary Mawson",
               "sets": 0,
               "average": 86.4,
-              "country": "US"
+              "country": "US",
+              "oneEighties": 2
             }
           ],
           "winner": "Niels Zonneveld",
@@ -948,13 +998,15 @@
               "name": "Madars Razma",
               "sets": 1,
               "average": 85.2,
-              "country": "LV"
+              "country": "LV",
+              "oneEighties": 1
             },
             {
               "name": "Paolo Nebrida",
               "sets": 3,
               "average": 87.2,
-              "country": "PH"
+              "country": "PH",
+              "oneEighties": 2
             }
           ],
           "winner": "Paolo Nebrida",
@@ -990,13 +1042,15 @@
               "name": "Lukas Wenig",
               "country": "DE",
               "sets": 3,
-              "average": 82.4
+              "average": 82.4,
+              "oneEighties": 2
             },
             {
               "name": "Vicky Pruim",
               "sets": 0,
               "average": 75.3,
-              "country": "SE"
+              "country": "SE",
+              "oneEighties": 4
             }
           ],
           "winner": "Lukas Wenig",
@@ -1069,13 +1123,15 @@
               "name": "Alan Soutar",
               "country": "GB-SCT",
               "sets": 3,
-              "average": 96.7
+              "average": 96.7,
+              "oneEighties": 7
             },
             {
               "name": "Alexander Merkx",
               "country": "NL",
               "sets": 0,
-              "average": 89
+              "average": 89,
+              "oneEighties": 4
             }
           ],
           "order": 3,
@@ -1130,13 +1186,15 @@
               "seed": 14,
               "country": "GB-ENG",
               "sets": 3,
-              "average": 96
+              "average": 96,
+              "oneEighties": 9
             },
             {
               "name": "Tom Sykes",
               "country": "GB-ENG",
               "sets": 2,
-              "average": 100.3
+              "average": 100.3,
+              "oneEighties": 12
             }
           ],
           "order": 4,
@@ -1283,13 +1341,15 @@
               "seed": 11,
               "sets": 3,
               "average": 95.6,
-              "country": "NL"
+              "country": "NL",
+              "oneEighties": 5
             },
             {
               "name": "Jamai van den Herik",
               "sets": 2,
               "average": 93.1,
-              "country": "NL"
+              "country": "NL",
+              "oneEighties": 9
             }
           ],
           "winner": "Wessel Nijman",
@@ -1306,13 +1366,15 @@
               "name": "Max Hopp",
               "country": "DE",
               "sets": 3,
-              "average": 97.7
+              "average": 97.7,
+              "oneEighties": 7
             },
             {
               "name": "Greg Ritchie",
               "sets": 2,
               "average": 93.9,
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "oneEighties": 8
             }
           ],
           "winner": "Max Hopp",
@@ -1330,13 +1392,15 @@
               "seed": 22,
               "country": "AU",
               "sets": 3,
-              "average": 92.1
+              "average": 92.1,
+              "oneEighties": 4
             },
             {
               "name": "Anton Östlund",
               "country": "SE",
               "sets": 2,
-              "average": 86.9
+              "average": 86.9,
+              "oneEighties": 3
             }
           ],
           "order": 4,
