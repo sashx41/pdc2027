@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T16:16:00Z",
-  "checkedAt": "2026-12-16T16:16:00Z",
+  "updatedAt": "2026-12-16T16:41:05Z",
+  "checkedAt": "2026-12-16T16:41:05Z",
   "rounds": [
     {
       "id": "r1",
@@ -489,19 +489,26 @@
           "slot": 21,
           "date": "2026-12-16",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Josh Rock",
               "seed": 13,
-              "country": "GB-NIR"
+              "country": "GB-NIR",
+              "sets": 1,
+              "average": 87,
+              "oneEighties": 3
             },
             {
               "name": "Adam Gawlas",
-              "country": "CZ"
+              "country": "CZ",
+              "sets": 3,
+              "average": 89.9,
+              "oneEighties": 6
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "Adam Gawlas"
         },
         {
           "id": "r1-22",
@@ -1557,6 +1564,23 @@
             {
               "name": "Jeffrey de Graaf",
               "country": "SE"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-11",
+          "slot": 11,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Adam Gawlas",
+              "country": "CZ"
+            },
+            {
+              "name": "Charlie Manby",
+              "country": "GB-ENG"
             }
           ],
           "dateTbc": true
