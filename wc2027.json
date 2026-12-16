@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T21:42:00Z",
-  "checkedAt": "2026-12-16T21:42:00Z",
+  "updatedAt": "2026-12-16T22:16:00Z",
+  "checkedAt": "2026-12-16T22:16:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1191,7 +1191,7 @@
           "slot": 51,
           "date": "2026-12-16",
           "session": "evening",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Niko Springer",
