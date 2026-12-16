@@ -14,7 +14,13 @@ if (data.checkedAt != null) {
 if (!Array.isArray(data.sources) || !data.sources.every((s) => typeof s === 'string' && s.startsWith('https://'))) fail('sources must be https URLs');
 if (!Array.isArray(data.rounds) || data.rounds.map((r) => r.id).join() !== ROUND_IDS.join()) fail('rounds must be ' + ROUND_IDS.join(', '));
 const ids = new Set();
+let previousStart = null;
 for (const round of data.rounds) {
+  if (round.starts != null) {
+    if (!isDate(round.starts)) fail(round.id + ': starts YYYY-MM-DD');
+    if (previousStart && round.starts < previousStart) fail(round.id + ': starts before the round before');
+    previousStart = round.starts;
+  }
   if (!round.name || !round.name.en || !round.name.de) fail(round.id + ': name.en and name.de');
   if (!Number.isInteger(round.bestOf) || round.bestOf % 2 === 0) fail(round.id + ': bestOf must be odd');
   const toWin = (round.bestOf + 1) / 2;

@@ -25,6 +25,7 @@ const TEXT = {
     live: 'playing now',
     ended: 'finished, score to follow',
     tbc: 'order of play to follow',
+    starts: 'Starts %d.',
     noMatches: 'No matches yet.',
     afternoon: 'afternoon',
     evening: 'evening',
@@ -44,6 +45,7 @@ const TEXT = {
     live: 'läuft gerade',
     ended: 'beendet, Ergebnis folgt',
     tbc: 'Spielplan folgt',
+    starts: 'Beginnt am %d.',
     noMatches: 'Noch keine Partien.',
     afternoon: 'nachmittags',
     evening: 'abends',
@@ -82,6 +84,11 @@ function render(lang) {
   for (const round of data.rounds) {
     lines.push(`## ${esc(round.name[lang])} (Best of ${round.bestOf})`);
     lines.push('');
+    // When the round starts (owner 462), while none of its matches has started.
+    if (round.starts && !round.matches.some((m) => m.status !== 'scheduled')) {
+      lines.push(t.starts.replace('%d', round.starts));
+      lines.push('');
+    }
     if (!round.matches.length) {
       lines.push(t.noMatches);
       lines.push('');

@@ -21,6 +21,7 @@ The 99darts World Championship pages are built against this text, not against th
 | `id` | `r1`, `r2`, `r3`, `r4`, `qf`, `sf`, `f` |
 | `name.en`, `name.de` | round name per language |
 | `bestOf` | sets; a match is won with `(bestOf + 1) / 2` sets |
+| `starts` | optional, `YYYY-MM-DD`, local London date: the first day the round is played (added 16 Dec 2026, owner 462). Never earlier than the round before (a round may start on the same day as the one before, r3 and r4 both on 29 Dec). A reader that does not know it shows nothing |
 | `matches` | match[]; a round with no played or scheduled match has `[]` |
 
 ## Match
