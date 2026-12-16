@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T15:41:00Z",
-  "checkedAt": "2026-12-16T15:41:00Z",
+  "updatedAt": "2026-12-16T16:16:00Z",
+  "checkedAt": "2026-12-16T16:16:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -489,18 +489,16 @@
           "slot": 21,
           "date": "2026-12-16",
           "session": "afternoon",
-          "status": "live",
+          "status": "ended",
           "players": [
             {
               "name": "Josh Rock",
               "seed": 13,
-              "country": "GB-NIR",
-              "sets": 0
+              "country": "GB-NIR"
             },
             {
               "name": "Adam Gawlas",
-              "country": "CZ",
-              "sets": 0
+              "country": "CZ"
             }
           ],
           "order": 4
