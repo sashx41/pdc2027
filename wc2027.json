@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T16:41:05Z",
-  "checkedAt": "2026-12-16T19:11:00Z",
+  "updatedAt": "2026-12-16T19:46:00Z",
+  "checkedAt": "2026-12-16T19:46:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -698,7 +698,7 @@
           "slot": 30,
           "date": "2026-12-16",
           "session": "evening",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Karel Sedlacek",
