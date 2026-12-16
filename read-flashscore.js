@@ -5,7 +5,8 @@
 // left out of the plain page; live set scores come from dartsscores /live.
 // One line per match: start (UTC) | home v away | status | sets home:away |
 // winner | last update (UTC) | averages home / away (finished matches only) |
-// countries home / away (Settings codes, see COUNTRY).
+// countries home / away (Settings codes, see COUNTRY) | 180s home / away
+// (finished matches only, for the field oneEighties; owner 454 a, 16 Dec 2026).
 // The averages come from the match's statistics feed, the same request
 // Flashscore's own match page makes, with the page's public feed sign
 // (owner 430 a, 12 Dec 2026). No dependencies.
@@ -48,17 +49,22 @@ const get = (target, hops = 0, extra = {}) => new Promise((resolve, reject) => {
   req.on('error', reject);
 });
 
-// The statistics feed: rows "sN" (name), "sH" (home), "sA" (away). Returns
-// "88.57 / 89.84" or "-" when the feed has no average yet.
-const averages = (id, sign) => get(FEED + id, 0, { 'x-fsign': sign, referer: 'https://www.flashscore.com/' })
-  .then((feed) => {
-    const row = feed.split('TS÷RW¬').find((r) => /PV÷Average/.test(r));
-    if (!row) return '-';
-    const value = (side) => { const m = row.match(new RegExp('ID÷' + side + '¬PT÷VA¬PV÷([0-9.]+)')); return m ? m[1] : null; };
-    const home = value('sH'); const away = value('sA');
-    return home && away ? `${home} / ${away}` : '-';
-  })
-  .catch((err) => `failed (${err.message})`);
+// The statistics feed: rows "sN" (name), "sH" (home), "sA" (away), one row
+// per statistic ("Average (3 darts)", "180 thrown"). Returns the two values
+// as "home / away", or "-" when the feed has no such row yet.
+const statPair = (feed, label) => {
+  const row = feed.split('TS÷RW¬').find((r) => r.includes(`PV÷${label}¬`));
+  if (!row) return '-';
+  const value = (side) => { const m = row.match(new RegExp('ID÷' + side + '¬PT÷VA¬PV÷([0-9.]+)')); return m ? m[1] : null; };
+  const home = value('sH'); const away = value('sA');
+  return home && away ? `${home} / ${away}` : '-';
+};
+
+const stats = (id, sign) => get(FEED + id, 0, { 'x-fsign': sign, referer: 'https://www.flashscore.com/' })
+  .then((feed) => ({ averages: statPair(feed, 'Average (3 darts)'), oneEighties: statPair(feed, '180 thrown') }))
+  .catch((err) => ({ averages: `failed (${err.message})`, oneEighties: `failed (${err.message})` }));
+
+const NO_STATS = { averages: '-', oneEighties: '-' };
 
 const iso = (seconds) => (Number.isFinite(seconds) && seconds > 0 ? new Date(seconds * 1000).toISOString().replace('.000Z', 'Z') : '-');
 
@@ -78,13 +84,13 @@ get(URL_PAGE).then((html) => {
   });
   if (records.length === 0) throw new Error('no match data in the page (layout changed?)');
   const sign = (html.match(/"feed_sign":"([^"]+)"/) || [])[1];
-  console.log(`# ${URL_PAGE} read ${new Date().toISOString()}, ${records.length} matches${sign ? '' : ', no feed sign in the page: no averages'}`);
+  console.log(`# ${URL_PAGE} read ${new Date().toISOString()}, ${records.length} matches${sign ? '' : ', no feed sign in the page: no averages, no 180s'}`);
   records.sort((a, b) => Number(a.AD) - Number(b.AD));
-  return Promise.all(records.map((f) => (f.AB === '3' && sign ? averages(f.AA, sign) : Promise.resolve('-'))))
-    .then((avgs) => records.forEach((f, i) => {
+  return Promise.all(records.map((f) => (f.AB === '3' && sign ? stats(f.AA, sign) : Promise.resolve(NO_STATS))))
+    .then((all) => records.forEach((f, i) => {
       const status = STATUS[f.AB] || `unknown (${f.AB})`;
       const sets = f.AG != null && f.AH != null ? `${f.AG}:${f.AH}` : '-';
       const winner = f.AS === '1' ? f.AE : f.AS === '2' ? f.AF : '-';
-      console.log([iso(Number(f.AD)), `${f.AE} v ${f.AF}`, status, sets, `winner ${winner}`, `updated ${iso(Number(f.AO))}`, `averages ${avgs[i]}`, `countries ${countryCode(f.FU)} / ${countryCode(f.FV)}`].join(' | '));
+      console.log([iso(Number(f.AD)), `${f.AE} v ${f.AF}`, status, sets, `winner ${winner}`, `updated ${iso(Number(f.AO))}`, `averages ${all[i].averages}`, `countries ${countryCode(f.FU)} / ${countryCode(f.FV)}`, `180s ${all[i].oneEighties}`].join(' | '));
     }));
 }).catch((err) => { console.error(`failed: ${err.message}`); process.exit(1); });
