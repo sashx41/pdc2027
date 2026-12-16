@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T07:11:01Z",
-  "checkedAt": "2026-12-16T07:11:01Z",
+  "updatedAt": "2026-12-16T10:47:00Z",
+  "checkedAt": "2026-12-16T10:47:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -14,6 +14,7 @@
         "de": "1. Runde"
       },
       "bestOf": 5,
+      "starts": "2026-12-11",
       "matches": [
         {
           "id": "r1-01",
@@ -1368,6 +1369,7 @@
         "de": "2. Runde"
       },
       "bestOf": 5,
+      "starts": "2026-12-20",
       "matches": [
         {
           "id": "r2-01",
@@ -1384,7 +1386,8 @@
               "name": "Adam Sevada",
               "country": "US"
             }
-          ]
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-02",
@@ -1401,7 +1404,8 @@
               "name": "Scott Williams",
               "country": "GB-ENG"
             }
-          ]
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-03",
@@ -1417,7 +1421,8 @@
               "name": "Ian White",
               "country": "GB-ENG"
             }
-          ]
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-05",
@@ -1433,7 +1438,8 @@
               "name": "Gabriel Clemens",
               "country": "DE"
             }
-          ]
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-06",
@@ -1449,7 +1455,8 @@
               "name": "Jeffrey de Graaf",
               "country": "SE"
             }
-          ]
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-13",
@@ -1465,7 +1472,8 @@
               "name": "Archie Self",
               "country": "GB-ENG"
             }
-          ]
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-14",
@@ -1482,7 +1490,8 @@
               "name": "Haruki Muramatsu",
               "country": "JP"
             }
-          ]
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-20",
@@ -1499,7 +1508,8 @@
               "name": "Michael Smith",
               "country": "GB-ENG"
             }
-          ]
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-22",
@@ -1516,7 +1526,8 @@
               "name": "Paolo Nebrida",
               "country": "PH"
             }
-          ]
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-31",
@@ -1532,7 +1543,8 @@
               "name": "Max Hopp",
               "country": "DE"
             }
-          ]
+          ],
+          "dateTbc": true
         }
       ]
     },
@@ -1543,6 +1555,7 @@
         "de": "3. Runde"
       },
       "bestOf": 7,
+      "starts": "2026-12-27",
       "matches": []
     },
     {
@@ -1552,6 +1565,7 @@
         "de": "Achtelfinale"
       },
       "bestOf": 7,
+      "starts": "2026-12-29",
       "matches": []
     },
     {
@@ -1561,6 +1575,7 @@
         "de": "Viertelfinale"
       },
       "bestOf": 9,
+      "starts": "2027-01-01",
       "matches": []
     },
     {
@@ -1570,6 +1585,7 @@
         "de": "Halbfinale"
       },
       "bestOf": 11,
+      "starts": "2027-01-02",
       "matches": []
     },
     {
@@ -1579,6 +1595,7 @@
         "de": "Finale"
       },
       "bestOf": 13,
+      "starts": "2027-01-03",
       "matches": []
     }
   ],
