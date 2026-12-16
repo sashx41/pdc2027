@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T15:16:22Z",
-  "checkedAt": "2026-12-16T15:16:22Z",
+  "updatedAt": "2026-12-16T15:41:00Z",
+  "checkedAt": "2026-12-16T15:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -174,19 +174,26 @@
           "slot": 7,
           "date": "2026-12-16",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Kevin Doets",
               "seed": 17,
-              "country": "NL"
+              "country": "NL",
+              "sets": 3,
+              "average": 84.5,
+              "oneEighties": 4
             },
             {
               "name": "Dawid Herberg",
-              "country": "PL"
+              "country": "PL",
+              "sets": 0,
+              "average": 74.1,
+              "oneEighties": 1
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Kevin Doets"
         },
         {
           "id": "r1-08",
@@ -482,16 +489,18 @@
           "slot": 21,
           "date": "2026-12-16",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Josh Rock",
               "seed": 13,
-              "country": "GB-NIR"
+              "country": "GB-NIR",
+              "sets": 0
             },
             {
               "name": "Adam Gawlas",
-              "country": "CZ"
+              "country": "CZ",
+              "sets": 0
             }
           ],
           "order": 4
@@ -1497,6 +1506,24 @@
             },
             {
               "name": "Ian White",
+              "country": "GB-ENG"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-04",
+          "slot": 4,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Kevin Doets",
+              "seed": 17,
+              "country": "NL"
+            },
+            {
+              "name": "Connor Scutt",
               "country": "GB-ENG"
             }
           ],
