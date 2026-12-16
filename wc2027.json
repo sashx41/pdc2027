@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T13:16:33Z",
-  "checkedAt": "2026-12-16T13:46:19Z",
+  "updatedAt": "2026-12-16T14:16:17Z",
+  "checkedAt": "2026-12-16T14:16:17Z",
   "rounds": [
     {
       "id": "r1",
@@ -721,18 +721,25 @@
           "slot": 32,
           "date": "2026-12-16",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Sebastian Bialecki",
-              "country": "PL"
+              "country": "PL",
+              "sets": 1,
+              "average": 89.7,
+              "oneEighties": 2
             },
             {
               "name": "Christian Perez",
-              "country": "PH"
+              "country": "PH",
+              "sets": 3,
+              "average": 93.1,
+              "oneEighties": 2
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Christian Perez"
         },
         {
           "id": "r1-33",
@@ -948,7 +955,7 @@
           "slot": 42,
           "date": "2026-12-16",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Rob Owen",
