@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T20:46:03Z",
-  "checkedAt": "2026-12-16T20:46:03Z",
+  "updatedAt": "2026-12-16T21:10:59Z",
+  "checkedAt": "2026-12-16T21:10:59Z",
   "rounds": [
     {
       "id": "r1",
@@ -1115,18 +1115,25 @@
           "slot": 48,
           "date": "2026-12-16",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Raymond van Barneveld",
-              "country": "NL"
+              "country": "NL",
+              "sets": 3,
+              "average": 84.7,
+              "oneEighties": 1
             },
             {
               "name": "Gemma Hayter",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1,
+              "average": 72.8,
+              "oneEighties": 0
             }
           ],
-          "order": 2
+          "order": 2,
+          "winner": "Raymond van Barneveld"
         },
         {
           "id": "r1-49",
