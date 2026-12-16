@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T22:16:00Z",
-  "checkedAt": "2026-12-16T22:46:00Z",
+  "updatedAt": "2026-12-16T23:11:00Z",
+  "checkedAt": "2026-12-16T23:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1191,19 +1191,26 @@
           "slot": 51,
           "date": "2026-12-16",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Niko Springer",
               "seed": 30,
-              "country": "DE"
+              "country": "DE",
+              "sets": 3,
+              "average": 91.3,
+              "oneEighties": 4
             },
             {
               "name": "Tom Bissell",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 2,
+              "average": 84.6,
+              "oneEighties": 2
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "Niko Springer"
         },
         {
           "id": "r1-52",
