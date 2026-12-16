@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-15T23:16:00Z",
-  "checkedAt": "2026-12-15T23:16:00Z",
+  "updatedAt": "2026-12-16T07:11:01Z",
+  "checkedAt": "2026-12-16T07:11:01Z",
   "rounds": [
     {
       "id": "r1",
@@ -1322,19 +1322,24 @@
           "slot": 63,
           "date": "2026-12-15",
           "session": "evening",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Damon Heta",
               "seed": 22,
-              "country": "AU"
+              "country": "AU",
+              "sets": 3,
+              "average": 92.1
             },
             {
               "name": "Anton Östlund",
-              "country": "SE"
+              "country": "SE",
+              "sets": 2,
+              "average": 86.9
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "Damon Heta"
         },
         {
           "id": "r1-64",
