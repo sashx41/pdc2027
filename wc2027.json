@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T21:10:59Z",
-  "checkedAt": "2026-12-16T21:10:59Z",
+  "updatedAt": "2026-12-16T21:42:00Z",
+  "checkedAt": "2026-12-16T21:42:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -415,19 +415,26 @@
           "slot": 17,
           "date": "2026-12-16",
           "session": "evening",
-          "status": "scheduled",
+          "status": "done",
           "players": [
             {
               "name": "Luke Humphries",
               "seed": 4,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 3,
+              "average": 96.8,
+              "oneEighties": 1
             },
             {
               "name": "Owen Bates",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0,
+              "average": 91.8,
+              "oneEighties": 4
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Luke Humphries"
         },
         {
           "id": "r1-18",
