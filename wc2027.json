@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T16:11:15Z",
-  "checkedAt": "2026-12-17T16:11:15Z",
+  "updatedAt": "2026-12-17T16:41:18Z",
+  "checkedAt": "2026-12-17T16:41:18Z",
   "rounds": [
     {
       "id": "r1",
@@ -1073,21 +1073,26 @@
           "slot": 45,
           "date": "2026-12-17",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Stephen Bunting",
               "seed": 10,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 86.2,
+              "oneEighties": 7
             },
             {
               "name": "Motomu Sakai",
               "country": "JP",
-              "sets": 0
+              "sets": 0,
+              "average": 82.9,
+              "oneEighties": 1
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "Stephen Bunting"
         },
         {
           "id": "r1-46",
@@ -1739,6 +1744,24 @@
             {
               "name": "Paolo Nebrida",
               "country": "PH"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-23",
+          "slot": 23,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Stephen Bunting",
+              "country": "GB-ENG",
+              "seed": 10
+            },
+            {
+              "name": "Lukas Wenig",
+              "country": "DE"
             }
           ],
           "dateTbc": true
