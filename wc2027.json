@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T22:41:00Z",
-  "checkedAt": "2026-12-17T22:41:00Z",
+  "updatedAt": "2026-12-17T23:11:00Z",
+  "checkedAt": "2026-12-17T23:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -592,7 +592,7 @@
             {
               "name": "Ricky Evans",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 2
             },
             {
               "name": "Darryl Pilgrim",
