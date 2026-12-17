@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-16T23:11:00Z",
-  "checkedAt": "2026-12-17T12:41:00Z",
+  "updatedAt": "2026-12-17T13:11:21Z",
+  "checkedAt": "2026-12-17T13:11:21Z",
   "rounds": [
     {
       "id": "r1",
@@ -844,15 +844,17 @@
           "slot": 36,
           "date": "2026-12-17",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Mensur Suljovic",
-              "country": "AT"
+              "country": "AT",
+              "sets": 0
             },
             {
               "name": "Stef Kosters",
-              "country": "NL"
+              "country": "NL",
+              "sets": 0
             }
           ],
           "order": 1
