@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T13:11:21Z",
-  "checkedAt": "2026-12-17T13:11:21Z",
+  "updatedAt": "2026-12-17T13:42:30Z",
+  "checkedAt": "2026-12-17T13:42:30Z",
   "rounds": [
     {
       "id": "r1",
@@ -844,20 +844,25 @@
           "slot": 36,
           "date": "2026-12-17",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Mensur Suljovic",
               "country": "AT",
-              "sets": 0
+              "sets": 3,
+              "average": 88.2,
+              "oneEighties": 1
             },
             {
               "name": "Stef Kosters",
               "country": "NL",
-              "sets": 0
+              "sets": 0,
+              "average": 81.7,
+              "oneEighties": 1
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Mensur Suljovic"
         },
         {
           "id": "r1-37",
@@ -1646,6 +1651,24 @@
             {
               "name": "Haruki Muramatsu",
               "country": "JP"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-18",
+          "slot": 18,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Daryl Gurney",
+              "seed": 31,
+              "country": "GB-NIR"
+            },
+            {
+              "name": "Mensur Suljovic",
+              "country": "AT"
             }
           ],
           "dateTbc": true
