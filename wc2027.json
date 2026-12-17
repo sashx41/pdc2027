@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T13:42:30Z",
-  "checkedAt": "2026-12-17T13:42:30Z",
+  "updatedAt": "2026-12-17T14:16:21Z",
+  "checkedAt": "2026-12-17T14:16:21Z",
   "rounds": [
     {
       "id": "r1",
@@ -478,7 +478,7 @@
           "slot": 20,
           "date": "2026-12-17",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "ended",
           "players": [
             {
               "name": "Ritchie Edhouse",
