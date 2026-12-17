@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T20:11:00Z",
-  "checkedAt": "2026-12-17T20:11:00Z",
+  "updatedAt": "2026-12-17T20:41:03Z",
+  "checkedAt": "2026-12-17T20:41:03Z",
   "rounds": [
     {
       "id": "r1",
@@ -441,20 +441,25 @@
           "slot": 18,
           "date": "2026-12-17",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Bradley Brooks",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3,
+              "average": 82.7,
+              "oneEighties": 6
             },
             {
               "name": "Paul Krohne",
               "country": "DE",
-              "sets": 2
+              "sets": 2,
+              "average": 83.1,
+              "oneEighties": 2
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Bradley Brooks"
         },
         {
           "id": "r1-19",
@@ -556,16 +561,18 @@
           "slot": 23,
           "date": "2026-12-17",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Jermaine Wattimena",
               "seed": 20,
-              "country": "NL"
+              "country": "NL",
+              "sets": 1
             },
             {
               "name": "Jesus Salate",
-              "country": "AR"
+              "country": "AR",
+              "sets": 0
             }
           ],
           "order": 2
