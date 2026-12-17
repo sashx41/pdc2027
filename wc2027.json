@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T16:41:18Z",
-  "checkedAt": "2026-12-17T19:11:00Z",
+  "updatedAt": "2026-12-17T19:41:00Z",
+  "checkedAt": "2026-12-17T19:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -441,15 +441,17 @@
           "slot": 18,
           "date": "2026-12-17",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Bradley Brooks",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Paul Krohne",
-              "country": "DE"
+              "country": "DE",
+              "sets": 1
             }
           ],
           "order": 1
