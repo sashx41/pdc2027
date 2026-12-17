@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T14:16:21Z",
-  "checkedAt": "2026-12-17T14:16:21Z",
+  "updatedAt": "2026-12-17T14:42:00Z",
+  "checkedAt": "2026-12-17T14:42:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -478,18 +478,25 @@
           "slot": 20,
           "date": "2026-12-17",
           "session": "afternoon",
-          "status": "ended",
+          "status": "done",
           "players": [
             {
               "name": "Ritchie Edhouse",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 3,
+              "average": 92.3,
+              "oneEighties": 3
             },
             {
               "name": "Darius Labanauskas",
-              "country": "LT"
+              "country": "LT",
+              "sets": 1,
+              "average": 88.4,
+              "oneEighties": 1
             }
           ],
-          "order": 2
+          "order": 2,
+          "winner": "Ritchie Edhouse"
         },
         {
           "id": "r1-21",
