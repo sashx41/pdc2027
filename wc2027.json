@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T14:42:00Z",
-  "checkedAt": "2026-12-17T14:42:00Z",
+  "updatedAt": "2026-12-17T15:13:00Z",
+  "checkedAt": "2026-12-17T15:13:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1117,16 +1117,18 @@
           "slot": 47,
           "date": "2026-12-17",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Dirk van Duijvenbode",
               "seed": 23,
-              "country": "NL"
+              "country": "NL",
+              "sets": 1
             },
             {
               "name": "Rudie van Staden",
-              "country": "ZA"
+              "country": "ZA",
+              "sets": 1
             }
           ],
           "order": 3
