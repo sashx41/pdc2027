@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T21:11:07Z",
-  "checkedAt": "2026-12-17T21:11:07Z",
+  "updatedAt": "2026-12-17T21:40:00Z",
+  "checkedAt": "2026-12-17T21:40:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1189,16 +1189,18 @@
           "slot": 49,
           "date": "2026-12-17",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Gerwyn Price",
               "seed": 3,
-              "country": "GB-WLS"
+              "country": "GB-WLS",
+              "sets": 1
             },
             {
               "name": "Raymond Smith",
-              "country": "AU"
+              "country": "AU",
+              "sets": 1
             }
           ],
           "order": 3
