@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T22:11:00Z",
-  "checkedAt": "2026-12-17T22:11:00Z",
+  "updatedAt": "2026-12-17T22:41:00Z",
+  "checkedAt": "2026-12-17T22:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -587,15 +587,17 @@
           "slot": 24,
           "date": "2026-12-17",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Ricky Evans",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Darryl Pilgrim",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "order": 4
@@ -1189,21 +1191,26 @@
           "slot": 49,
           "date": "2026-12-17",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Gerwyn Price",
               "seed": 3,
               "country": "GB-WLS",
-              "sets": 2
+              "sets": 2,
+              "average": 90.1,
+              "oneEighties": 3
             },
             {
               "name": "Raymond Smith",
               "country": "AU",
-              "sets": 2
+              "sets": 3,
+              "average": 92.5,
+              "oneEighties": 8
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Raymond Smith"
         },
         {
           "id": "r1-50",
@@ -1814,6 +1821,23 @@
             {
               "name": "Raymond van Barneveld",
               "country": "NL"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-25",
+          "slot": 25,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Raymond Smith",
+              "country": "AU"
+            },
+            {
+              "name": "Alan Soutar",
+              "country": "GB-SCT"
             }
           ],
           "dateTbc": true
