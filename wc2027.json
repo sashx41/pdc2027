@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T15:13:00Z",
-  "checkedAt": "2026-12-17T15:13:00Z",
+  "updatedAt": "2026-12-17T15:41:00Z",
+  "checkedAt": "2026-12-17T15:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1117,21 +1117,26 @@
           "slot": 47,
           "date": "2026-12-17",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Dirk van Duijvenbode",
               "seed": 23,
               "country": "NL",
-              "sets": 1
+              "sets": 3,
+              "average": 88.9,
+              "oneEighties": 4
             },
             {
               "name": "Rudie van Staden",
               "country": "ZA",
-              "sets": 1
+              "sets": 1,
+              "average": 88.8,
+              "oneEighties": 4
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Dirk van Duijvenbode"
         },
         {
           "id": "r1-48",
@@ -1732,6 +1737,24 @@
             {
               "name": "Paolo Nebrida",
               "country": "PH"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-24",
+          "slot": 24,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Dirk van Duijvenbode",
+              "seed": 23,
+              "country": "NL"
+            },
+            {
+              "name": "Raymond van Barneveld",
+              "country": "NL"
             }
           ],
           "dateTbc": true
