@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-17T23:11:00Z",
-  "checkedAt": "2026-12-17T23:11:00Z",
+  "updatedAt": "2026-12-18T00:23:00Z",
+  "checkedAt": "2026-12-18T00:23:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -587,20 +587,25 @@
           "slot": 24,
           "date": "2026-12-17",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Ricky Evans",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3,
+              "average": 88.3,
+              "oneEighties": 0
             },
             {
               "name": "Darryl Pilgrim",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 0,
+              "average": 86.1,
+              "oneEighties": 6
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "Ricky Evans"
         },
         {
           "id": "r1-25",
@@ -1677,6 +1682,23 @@
             },
             {
               "name": "Charlie Manby",
+              "country": "GB-ENG"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-12",
+          "slot": 12,
+          "date": "2026-12-20",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Jermaine Wattimena",
+              "country": "NL"
+            },
+            {
+              "name": "Ricky Evans",
               "country": "GB-ENG"
             }
           ],
