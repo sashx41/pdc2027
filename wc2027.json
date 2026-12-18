@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T16:41:00Z",
-  "checkedAt": "2026-12-18T16:41:00Z",
+  "updatedAt": "2026-12-18T17:11:00Z",
+  "checkedAt": "2026-12-18T17:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -720,12 +720,12 @@
               "name": "Martin Schindler",
               "seed": 12,
               "country": "DE",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Mario Vandenbogaerde",
               "country": "BE",
-              "sets": 0
+              "sets": 1
             }
           ],
           "order": 4
