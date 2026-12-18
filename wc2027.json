@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T22:41:00Z",
-  "checkedAt": "2026-12-18T22:41:00Z",
+  "updatedAt": "2026-12-18T23:13:00Z",
+  "checkedAt": "2026-12-18T23:13:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -466,21 +466,26 @@
           "slot": 19,
           "date": "2026-12-18",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "William O'Connor",
               "seed": 29,
               "country": "IE",
-              "sets": 2
+              "sets": 3,
+              "average": 95.5,
+              "oneEighties": 5
             },
             {
               "name": "Lihao Wen",
               "country": "CN",
-              "sets": 0
+              "sets": 0,
+              "average": 85.2,
+              "oneEighties": 0
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "William O'Connor"
         },
         {
           "id": "r1-20",
@@ -1722,6 +1727,24 @@
             },
             {
               "name": "Bradley Brooks",
+              "country": "GB-ENG"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-10",
+          "slot": 10,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "William O'Connor",
+              "seed": 29,
+              "country": "IE"
+            },
+            {
+              "name": "Ritchie Edhouse",
               "country": "GB-ENG"
             }
           ],
