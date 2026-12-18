@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T17:45:00Z",
-  "checkedAt": "2026-12-18T19:11:00Z",
+  "updatedAt": "2026-12-18T19:41:00Z",
+  "checkedAt": "2026-12-18T19:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1338,15 +1338,17 @@
           "slot": 54,
           "date": "2026-12-18",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Mickey Mansell",
-              "country": "IE"
+              "country": "IE",
+              "sets": 0
             },
             {
               "name": "Cam Crabtree",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             }
           ],
           "order": 1
