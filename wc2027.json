@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T16:11:07Z",
-  "checkedAt": "2026-12-18T16:11:07Z",
+  "updatedAt": "2026-12-18T16:41:00Z",
+  "checkedAt": "2026-12-18T16:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -714,16 +714,18 @@
           "slot": 29,
           "date": "2026-12-18",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Martin Schindler",
               "seed": 12,
-              "country": "DE"
+              "country": "DE",
+              "sets": 0
             },
             {
               "name": "Mario Vandenbogaerde",
-              "country": "BE"
+              "country": "BE",
+              "sets": 0
             }
           ],
           "order": 4
@@ -828,20 +830,25 @@
           "slot": 34,
           "date": "2026-12-18",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Peter Wright",
               "country": "GB-SCT",
-              "sets": 0
+              "sets": 1,
+              "average": 89.0,
+              "oneEighties": 1
             },
             {
               "name": "Henry Coates",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3,
+              "average": 99.2,
+              "oneEighties": 4
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Henry Coates"
         },
         {
           "id": "r1-35",
@@ -1762,6 +1769,24 @@
           ],
           "session": "afternoon",
           "order": 2
+        },
+        {
+          "id": "r2-17",
+          "slot": 17,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Gian van Veen",
+              "country": "NL",
+              "seed": 2
+            },
+            {
+              "name": "Henry Coates",
+              "country": "GB-ENG"
+            }
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-18",
