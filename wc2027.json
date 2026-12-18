@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T19:41:00Z",
-  "checkedAt": "2026-12-18T19:41:00Z",
+  "updatedAt": "2026-12-18T20:12:02Z",
+  "checkedAt": "2026-12-18T20:12:02Z",
   "rounds": [
     {
       "id": "r1",
@@ -721,7 +721,7 @@
               "seed": 12,
               "country": "DE",
               "sets": 3,
-              "average": 96.0,
+              "average": 96,
               "oneEighties": 6
             },
             {
@@ -841,7 +841,7 @@
               "name": "Peter Wright",
               "country": "GB-SCT",
               "sets": 1,
-              "average": 89.0,
+              "average": 89,
               "oneEighties": 1
             },
             {
@@ -1338,20 +1338,25 @@
           "slot": 54,
           "date": "2026-12-18",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Mickey Mansell",
               "country": "IE",
-              "sets": 0
+              "sets": 0,
+              "average": 84.3,
+              "oneEighties": 1
             },
             {
               "name": "Cam Crabtree",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 86.8,
+              "oneEighties": 2
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Cam Crabtree"
         },
         {
           "id": "r1-55",
@@ -1952,6 +1957,24 @@
             {
               "name": "Ryuta Arihara",
               "country": "JP"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-27",
+          "slot": 27,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ryan Searle",
+              "seed": 14,
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Cam Crabtree",
+              "country": "GB-ENG"
             }
           ],
           "dateTbc": true
