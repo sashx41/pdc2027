@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T13:42:00Z",
-  "checkedAt": "2026-12-18T13:42:00Z",
+  "updatedAt": "2026-12-18T14:12:00Z",
+  "checkedAt": "2026-12-18T14:12:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1278,7 +1278,7 @@
             {
               "name": "Brendan Dolan",
               "country": "IE",
-              "sets": 1
+              "sets": 2
             },
             {
               "name": "Ryuta Arihara",
