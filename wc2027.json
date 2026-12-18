@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T15:11:00Z",
-  "checkedAt": "2026-12-18T15:11:00Z",
+  "updatedAt": "2026-12-18T15:41:15Z",
+  "checkedAt": "2026-12-18T15:41:15Z",
   "rounds": [
     {
       "id": "r1",
@@ -1416,21 +1416,26 @@
           "slot": 59,
           "date": "2026-12-18",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Ryan Joyce",
               "seed": 27,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 89.5,
+              "oneEighties": 2
             },
             {
               "name": "Leon Weber",
               "country": "DE",
-              "sets": 2
+              "sets": 2,
+              "average": 81.9,
+              "oneEighties": 3
             }
           ],
-          "order": 2
+          "order": 2,
+          "winner": "Ryan Joyce"
         },
         {
           "id": "r1-60",
