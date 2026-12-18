@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T00:23:00Z",
-  "checkedAt": "2026-12-18T12:41:00Z",
+  "updatedAt": "2026-12-18T13:11:00Z",
+  "checkedAt": "2026-12-18T13:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1273,15 +1273,17 @@
           "slot": 52,
           "date": "2026-12-18",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Brendan Dolan",
-              "country": "IE"
+              "country": "IE",
+              "sets": 1
             },
             {
               "name": "Ryuta Arihara",
-              "country": "JP"
+              "country": "JP",
+              "sets": 0
             }
           ],
           "order": 1
