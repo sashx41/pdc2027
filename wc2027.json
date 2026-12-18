@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T15:41:15Z",
-  "checkedAt": "2026-12-18T15:41:15Z",
+  "updatedAt": "2026-12-18T16:11:07Z",
+  "checkedAt": "2026-12-18T16:11:07Z",
   "rounds": [
     {
       "id": "r1",
@@ -828,15 +828,17 @@
           "slot": 34,
           "date": "2026-12-18",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Peter Wright",
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "sets": 0
             },
             {
               "name": "Henry Coates",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 2
             }
           ],
           "order": 3
