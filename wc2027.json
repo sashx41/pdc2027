@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T14:12:00Z",
-  "checkedAt": "2026-12-18T14:12:00Z",
+  "updatedAt": "2026-12-18T14:41:00Z",
+  "checkedAt": "2026-12-18T14:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1273,20 +1273,25 @@
           "slot": 52,
           "date": "2026-12-18",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Brendan Dolan",
               "country": "IE",
-              "sets": 2
+              "sets": 2,
+              "average": 91.3,
+              "oneEighties": 2
             },
             {
               "name": "Ryuta Arihara",
               "country": "JP",
-              "sets": 2
+              "sets": 3,
+              "average": 91,
+              "oneEighties": 2
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Ryuta Arihara"
         },
         {
           "id": "r1-53",
@@ -1411,16 +1416,18 @@
           "slot": 59,
           "date": "2026-12-18",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Ryan Joyce",
               "seed": 27,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Leon Weber",
-              "country": "DE"
+              "country": "DE",
+              "sets": 0
             }
           ],
           "order": 2
@@ -1565,7 +1572,8 @@
               "country": "US"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 3
         },
         {
           "id": "r2-02",
@@ -1583,7 +1591,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 4
         },
         {
           "id": "r2-03",
@@ -1600,7 +1609,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 1
         },
         {
           "id": "r2-04",
@@ -1618,7 +1628,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 1
         },
         {
           "id": "r2-05",
@@ -1635,7 +1646,8 @@
               "country": "DE"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 2
         },
         {
           "id": "r2-06",
@@ -1652,12 +1664,13 @@
               "country": "SE"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 3
         },
         {
           "id": "r2-09",
           "slot": 9,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1675,7 +1688,7 @@
         {
           "id": "r2-11",
           "slot": 11,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1704,12 +1717,13 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 4
         },
         {
           "id": "r2-13",
           "slot": 13,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1739,12 +1753,13 @@
               "country": "JP"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 2
         },
         {
           "id": "r2-18",
           "slot": 18,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1762,7 +1777,7 @@
         {
           "id": "r2-20",
           "slot": 20,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1780,7 +1795,7 @@
         {
           "id": "r2-21",
           "slot": 21,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1798,7 +1813,7 @@
         {
           "id": "r2-22",
           "slot": 22,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1816,7 +1831,7 @@
         {
           "id": "r2-23",
           "slot": 23,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1834,7 +1849,7 @@
         {
           "id": "r2-24",
           "slot": 24,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1852,7 +1867,7 @@
         {
           "id": "r2-25",
           "slot": 25,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
@@ -1867,9 +1882,27 @@
           "dateTbc": true
         },
         {
+          "id": "r2-26",
+          "slot": 26,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Niko Springer",
+              "seed": 30,
+              "country": "DE"
+            },
+            {
+              "name": "Ryuta Arihara",
+              "country": "JP"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
           "id": "r2-31",
           "slot": 31,
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "status": "scheduled",
           "players": [
             {
