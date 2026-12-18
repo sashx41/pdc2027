@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T17:11:00Z",
-  "checkedAt": "2026-12-18T17:11:00Z",
+  "updatedAt": "2026-12-18T17:45:00Z",
+  "checkedAt": "2026-12-18T17:45:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -714,21 +714,26 @@
           "slot": 29,
           "date": "2026-12-18",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Martin Schindler",
               "seed": 12,
               "country": "DE",
-              "sets": 1
+              "sets": 3,
+              "average": 96.0,
+              "oneEighties": 6
             },
             {
               "name": "Mario Vandenbogaerde",
               "country": "BE",
-              "sets": 1
+              "sets": 1,
+              "average": 86.4,
+              "oneEighties": 1
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "Martin Schindler"
         },
         {
           "id": "r1-30",
@@ -1769,6 +1774,24 @@
           ],
           "session": "afternoon",
           "order": 2
+        },
+        {
+          "id": "r2-15",
+          "slot": 15,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Martin Schindler",
+              "seed": 12,
+              "country": "DE"
+            },
+            {
+              "name": "Karel Sedlacek",
+              "country": "CZ"
+            }
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-17",
