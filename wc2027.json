@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T21:13:00Z",
-  "checkedAt": "2026-12-18T21:13:00Z",
+  "updatedAt": "2026-12-18T21:41:00Z",
+  "checkedAt": "2026-12-18T21:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1400,16 +1400,18 @@
           "slot": 57,
           "date": "2026-12-18",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Michael van Gerwen",
               "seed": 6,
-              "country": "NL"
+              "country": "NL",
+              "sets": 2
             },
             {
               "name": "José Marques",
-              "country": "PT"
+              "country": "PT",
+              "sets": 0
             }
           ],
           "order": 3
