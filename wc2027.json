@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T21:41:00Z",
-  "checkedAt": "2026-12-18T21:41:00Z",
+  "updatedAt": "2026-12-18T22:11:32Z",
+  "checkedAt": "2026-12-18T22:11:32Z",
   "rounds": [
     {
       "id": "r1",
@@ -466,16 +466,18 @@
           "slot": 19,
           "date": "2026-12-18",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "William O'Connor",
               "seed": 29,
-              "country": "IE"
+              "country": "IE",
+              "sets": 0
             },
             {
               "name": "Lihao Wen",
-              "country": "CN"
+              "country": "CN",
+              "sets": 0
             }
           ],
           "order": 4
@@ -1400,21 +1402,26 @@
           "slot": 57,
           "date": "2026-12-18",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Michael van Gerwen",
               "seed": 6,
               "country": "NL",
-              "sets": 2
+              "sets": 3,
+              "average": 96.2,
+              "oneEighties": 1
             },
             {
               "name": "José Marques",
               "country": "PT",
-              "sets": 0
+              "sets": 0,
+              "average": 94,
+              "oneEighties": 3
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Michael van Gerwen"
         },
         {
           "id": "r1-58",
@@ -1987,6 +1994,24 @@
             }
           ],
           "dateTbc": true
+        },
+        {
+          "id": "r2-29",
+          "slot": 29,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Michael van Gerwen",
+              "seed": 6,
+              "country": "NL"
+            },
+            {
+              "name": "Keane Barry",
+              "country": "IE"
+            }
+          ]
         },
         {
           "id": "r2-31",
