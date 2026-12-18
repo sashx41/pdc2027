@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T20:12:02Z",
-  "checkedAt": "2026-12-18T20:12:02Z",
+  "updatedAt": "2026-12-18T20:41:12Z",
+  "checkedAt": "2026-12-18T20:41:12Z",
   "rounds": [
     {
       "id": "r1",
@@ -1419,15 +1419,17 @@
           "slot": 58,
           "date": "2026-12-18",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Keane Barry",
-              "country": "IE"
+              "country": "IE",
+              "sets": 2
             },
             {
               "name": "Fallon Sherrock",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "order": 2
