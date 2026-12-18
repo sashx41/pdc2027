@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T14:41:00Z",
-  "checkedAt": "2026-12-18T14:41:00Z",
+  "updatedAt": "2026-12-18T15:11:00Z",
+  "checkedAt": "2026-12-18T15:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1422,12 +1422,12 @@
               "name": "Ryan Joyce",
               "seed": 27,
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Leon Weber",
               "country": "DE",
-              "sets": 0
+              "sets": 2
             }
           ],
           "order": 2
