@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T22:11:32Z",
-  "checkedAt": "2026-12-18T22:11:32Z",
+  "updatedAt": "2026-12-18T22:41:00Z",
+  "checkedAt": "2026-12-18T22:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -472,7 +472,7 @@
               "name": "William O'Connor",
               "seed": 29,
               "country": "IE",
-              "sets": 0
+              "sets": 2
             },
             {
               "name": "Lihao Wen",
