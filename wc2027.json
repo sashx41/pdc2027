@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T22:41:16Z",
-  "checkedAt": "2026-12-19T22:41:16Z",
+  "updatedAt": "2026-12-19T23:11:00Z",
+  "checkedAt": "2026-12-19T23:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1404,7 +1404,7 @@
               "name": "Luke Woodhouse",
               "seed": 19,
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Ben Robb",
