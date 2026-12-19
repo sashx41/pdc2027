@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T19:42:00Z",
-  "checkedAt": "2026-12-19T19:42:00Z",
+  "updatedAt": "2026-12-19T20:11:14Z",
+  "checkedAt": "2026-12-19T20:11:14Z",
   "rounds": [
     {
       "id": "r1",
@@ -1515,7 +1515,7 @@
             {
               "name": "Nitin Kumar",
               "country": "IN",
-              "sets": 0
+              "sets": 2
             }
           ],
           "order": 1
