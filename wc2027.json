@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T22:12:00Z",
-  "checkedAt": "2026-12-19T22:12:00Z",
+  "updatedAt": "2026-12-19T22:41:16Z",
+  "checkedAt": "2026-12-19T22:41:16Z",
   "rounds": [
     {
       "id": "r1",
@@ -327,21 +327,26 @@
           "slot": 13,
           "date": "2026-12-19",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Nathan Aspinall",
               "seed": 9,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 104.6,
+              "oneEighties": 8
             },
             {
               "name": "Jimmy van Schie",
               "country": "NL",
-              "sets": 1
+              "sets": 1,
+              "average": 95,
+              "oneEighties": 2
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Nathan Aspinall"
         },
         {
           "id": "r1-14",
@@ -1393,16 +1398,18 @@
           "slot": 55,
           "date": "2026-12-19",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Luke Woodhouse",
               "seed": 19,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Ben Robb",
-              "country": "NZ"
+              "country": "NZ",
+              "sets": 0
             }
           ],
           "order": 4
@@ -1757,6 +1764,24 @@
           ],
           "session": "afternoon",
           "order": 3
+        },
+        {
+          "id": "r2-07",
+          "slot": 7,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Nathan Aspinall",
+              "seed": 9,
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Callan Rydz",
+              "country": "GB-ENG"
+            }
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-08",
