@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T20:41:13Z",
-  "checkedAt": "2026-12-19T20:41:13Z",
+  "updatedAt": "2026-12-19T21:11:07Z",
+  "checkedAt": "2026-12-19T21:11:07Z",
   "rounds": [
     {
       "id": "r1",
@@ -402,7 +402,7 @@
             {
               "name": "Ricardo Pietreczko",
               "country": "DE",
-              "sets": 0
+              "sets": 2
             },
             {
               "name": "Daniel Klose",
