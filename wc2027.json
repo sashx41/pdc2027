@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T13:41:20Z",
-  "checkedAt": "2026-12-19T13:41:20Z",
+  "updatedAt": "2026-12-19T14:11:00Z",
+  "checkedAt": "2026-12-19T14:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1591,7 +1591,7 @@
             {
               "name": "Dave Chisnall",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 2
             },
             {
               "name": "Lisa Ashton",
