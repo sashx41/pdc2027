@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T21:41:22Z",
-  "checkedAt": "2026-12-19T21:41:22Z",
+  "updatedAt": "2026-12-19T22:12:00Z",
+  "checkedAt": "2026-12-19T22:12:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -333,12 +333,12 @@
               "name": "Nathan Aspinall",
               "seed": 9,
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Jimmy van Schie",
               "country": "NL",
-              "sets": 0
+              "sets": 1
             }
           ],
           "order": 3
