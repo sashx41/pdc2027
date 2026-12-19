@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T13:11:03Z",
-  "checkedAt": "2026-12-19T13:11:03Z",
+  "updatedAt": "2026-12-19T13:41:20Z",
+  "checkedAt": "2026-12-19T13:41:20Z",
   "rounds": [
     {
       "id": "r1",
@@ -1389,20 +1389,25 @@
           "slot": 56,
           "date": "2026-12-19",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Richard Veenstra",
               "country": "NL",
-              "sets": 0
+              "sets": 0,
+              "average": 86.5,
+              "oneEighties": 0
             },
             {
               "name": "Man Lok Leung",
               "country": "HK",
-              "sets": 2
+              "sets": 3,
+              "average": 90.2,
+              "oneEighties": 2
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Man Lok Leung"
         },
         {
           "id": "r1-57",
@@ -1581,15 +1586,17 @@
           "slot": 64,
           "date": "2026-12-19",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Dave Chisnall",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Lisa Ashton",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "order": 2
