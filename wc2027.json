@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T20:11:14Z",
-  "checkedAt": "2026-12-19T20:11:14Z",
+  "updatedAt": "2026-12-19T20:41:13Z",
+  "checkedAt": "2026-12-19T20:41:13Z",
   "rounds": [
     {
       "id": "r1",
@@ -397,15 +397,17 @@
           "slot": 16,
           "date": "2026-12-19",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Ricardo Pietreczko",
-              "country": "DE"
+              "country": "DE",
+              "sets": 0
             },
             {
               "name": "Daniel Klose",
-              "country": "DE"
+              "country": "DE",
+              "sets": 0
             }
           ],
           "order": 2
@@ -1505,20 +1507,25 @@
           "slot": 60,
           "date": "2026-12-19",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Mike De Decker",
               "country": "BE",
-              "sets": 1
+              "sets": 2,
+              "average": 84.5,
+              "oneEighties": 4
             },
             {
               "name": "Nitin Kumar",
               "country": "IN",
-              "sets": 2
+              "sets": 3,
+              "average": 85.9,
+              "oneEighties": 2
             }
           ],
-          "order": 1
+          "order": 1,
+          "winner": "Nitin Kumar"
         },
         {
           "id": "r1-61",
@@ -2101,6 +2108,23 @@
               "country": "IE"
             }
           ]
+        },
+        {
+          "id": "r2-30",
+          "slot": 30,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ryan Joyce",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Nitin Kumar",
+              "country": "IN"
+            }
+          ],
+          "dateTbc": true
         },
         {
           "id": "r2-31",
