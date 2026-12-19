@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T14:11:00Z",
-  "checkedAt": "2026-12-19T14:11:00Z",
+  "updatedAt": "2026-12-19T14:41:00Z",
+  "checkedAt": "2026-12-19T14:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -772,16 +772,18 @@
           "slot": 31,
           "date": "2026-12-19",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Krzysztof Ratajski",
               "seed": 21,
-              "country": "PL"
+              "country": "PL",
+              "sets": 1
             },
             {
               "name": "Jim Long",
-              "country": "CA"
+              "country": "CA",
+              "sets": 0
             }
           ],
           "order": 3
@@ -1586,20 +1588,25 @@
           "slot": 64,
           "date": "2026-12-19",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Dave Chisnall",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3,
+              "average": 88.3,
+              "oneEighties": 3
             },
             {
               "name": "Lisa Ashton",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 0,
+              "average": 80.4,
+              "oneEighties": 3
             }
           ],
-          "order": 2
+          "order": 2,
+          "winner": "Dave Chisnall"
         }
       ]
     },
@@ -2058,6 +2065,24 @@
             {
               "name": "Max Hopp",
               "country": "DE"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-32",
+          "slot": 32,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Damon Heta",
+              "seed": 22,
+              "country": "AU"
+            },
+            {
+              "name": "Dave Chisnall",
+              "country": "GB-ENG"
             }
           ],
           "dateTbc": true
