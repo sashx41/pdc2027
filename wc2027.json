@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-18T23:13:00Z",
-  "checkedAt": "2026-12-19T12:41:05Z",
+  "updatedAt": "2026-12-19T13:11:03Z",
+  "checkedAt": "2026-12-19T13:11:03Z",
   "rounds": [
     {
       "id": "r1",
@@ -1389,15 +1389,17 @@
           "slot": 56,
           "date": "2026-12-19",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Richard Veenstra",
-              "country": "NL"
+              "country": "NL",
+              "sets": 0
             },
             {
               "name": "Man Lok Leung",
-              "country": "HK"
+              "country": "HK",
+              "sets": 2
             }
           ],
           "order": 1
