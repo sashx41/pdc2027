@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T14:41:00Z",
-  "checkedAt": "2026-12-19T14:41:00Z",
+  "updatedAt": "2026-12-19T15:11:00Z",
+  "checkedAt": "2026-12-19T15:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -772,13 +772,13 @@
           "slot": 31,
           "date": "2026-12-19",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Krzysztof Ratajski",
               "seed": 21,
               "country": "PL",
-              "sets": 1
+              "sets": 3
             },
             {
               "name": "Jim Long",
@@ -786,7 +786,8 @@
               "sets": 0
             }
           ],
-          "order": 3
+          "order": 3,
+          "winner": "Krzysztof Ratajski"
         },
         {
           "id": "r1-32",
