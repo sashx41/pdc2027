@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T15:11:00Z",
-  "checkedAt": "2026-12-19T15:11:00Z",
+  "updatedAt": "2026-12-19T15:41:09Z",
+  "checkedAt": "2026-12-19T15:41:09Z",
   "rounds": [
     {
       "id": "r1",
@@ -778,12 +778,16 @@
               "name": "Krzysztof Ratajski",
               "seed": 21,
               "country": "PL",
-              "sets": 3
+              "sets": 3,
+              "average": 97.5,
+              "oneEighties": 1
             },
             {
               "name": "Jim Long",
               "country": "CA",
-              "sets": 0
+              "sets": 0,
+              "average": 88.3,
+              "oneEighties": 1
             }
           ],
           "order": 3,
@@ -921,16 +925,18 @@
           "slot": 37,
           "date": "2026-12-19",
           "session": "afternoon",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Danny Noppert",
               "seed": 15,
-              "country": "NL"
+              "country": "NL",
+              "sets": 1
             },
             {
               "name": "Brayden Hall",
-              "country": "CA"
+              "country": "CA",
+              "sets": 0
             }
           ],
           "order": 4
@@ -1852,6 +1858,24 @@
             {
               "name": "Karel Sedlacek",
               "country": "CZ"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-16",
+          "slot": 16,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Krzysztof Ratajski",
+              "seed": 21,
+              "country": "PL"
+            },
+            {
+              "name": "Christian Perez",
+              "country": "PH"
             }
           ],
           "dateTbc": true
