@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T16:44:00Z",
-  "checkedAt": "2026-12-19T19:11:00Z",
+  "updatedAt": "2026-12-19T19:42:00Z",
+  "checkedAt": "2026-12-19T19:42:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1505,15 +1505,17 @@
           "slot": 60,
           "date": "2026-12-19",
           "session": "evening",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Mike De Decker",
-              "country": "BE"
+              "country": "BE",
+              "sets": 1
             },
             {
               "name": "Nitin Kumar",
-              "country": "IN"
+              "country": "IN",
+              "sets": 0
             }
           ],
           "order": 1
