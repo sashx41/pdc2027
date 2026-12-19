@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T16:11:00Z",
-  "checkedAt": "2026-12-19T16:11:00Z",
+  "updatedAt": "2026-12-19T16:44:00Z",
+  "checkedAt": "2026-12-19T16:44:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -925,21 +925,26 @@
           "slot": 37,
           "date": "2026-12-19",
           "session": "afternoon",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Danny Noppert",
               "seed": 15,
               "country": "NL",
-              "sets": 2
+              "sets": 3,
+              "average": 93.2,
+              "oneEighties": 5
             },
             {
               "name": "Brayden Hall",
               "country": "CA",
-              "sets": 2
+              "sets": 2,
+              "average": 83.6,
+              "oneEighties": 1
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "Danny Noppert"
         },
         {
           "id": "r1-38",
@@ -1912,6 +1917,24 @@
             {
               "name": "Mensur Suljovic",
               "country": "AT"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
+          "id": "r2-19",
+          "slot": 19,
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Danny Noppert",
+              "seed": 15,
+              "country": "NL"
+            },
+            {
+              "name": "Justin Hood",
+              "country": "GB-ENG"
             }
           ],
           "dateTbc": true
