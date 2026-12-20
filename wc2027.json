@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T13:41:10Z",
-  "checkedAt": "2026-12-20T13:41:10Z",
+  "updatedAt": "2026-12-20T14:15:00Z",
+  "checkedAt": "2026-12-20T14:15:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1701,21 +1701,26 @@
           "id": "r2-03",
           "slot": 3,
           "date": "2026-12-20",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Cor Dekker",
               "country": "NO",
-              "sets": 2
+              "sets": 3,
+              "average": 88.1,
+              "oneEighties": 3
             },
             {
               "name": "Ian White",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 1,
+              "average": 88.8,
+              "oneEighties": 4
             }
           ],
           "session": "afternoon",
-          "order": 1
+          "order": 1,
+          "winner": "Cor Dekker"
         },
         {
           "id": "r2-04",
@@ -1906,16 +1911,18 @@
           "id": "r2-14",
           "slot": 14,
           "date": "2026-12-20",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Andrew Gilding",
               "seed": 28,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             },
             {
               "name": "Haruki Muramatsu",
-              "country": "JP"
+              "country": "JP",
+              "sets": 0
             }
           ],
           "session": "afternoon",
