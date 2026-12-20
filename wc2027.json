@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T14:15:00Z",
-  "checkedAt": "2026-12-20T14:15:00Z",
+  "updatedAt": "2026-12-20T14:41:00Z",
+  "checkedAt": "2026-12-20T14:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1917,12 +1917,12 @@
               "name": "Andrew Gilding",
               "seed": 28,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 2
             },
             {
               "name": "Haruki Muramatsu",
               "country": "JP",
-              "sets": 0
+              "sets": 1
             }
           ],
           "session": "afternoon",
