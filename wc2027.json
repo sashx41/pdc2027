@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T20:11:00Z",
-  "checkedAt": "2026-12-20T20:11:00Z",
+  "updatedAt": "2026-12-20T20:41:00Z",
+  "checkedAt": "2026-12-20T20:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1759,15 +1759,17 @@
           "id": "r2-05",
           "slot": 5,
           "date": "2026-12-20",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Beau Greaves",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Gabriel Clemens",
-              "country": "DE"
+              "country": "DE",
+              "sets": 2
             }
           ],
           "session": "evening",
