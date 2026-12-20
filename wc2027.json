@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T21:41:09Z",
-  "checkedAt": "2026-12-20T21:41:09Z",
+  "updatedAt": "2026-12-20T22:11:23Z",
+  "checkedAt": "2026-12-20T22:11:23Z",
   "rounds": [
     {
       "id": "r1",
@@ -1663,22 +1663,27 @@
           "id": "r2-01",
           "slot": 1,
           "date": "2026-12-20",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Luke Littler",
               "seed": 1,
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3,
+              "average": 96.1,
+              "oneEighties": 8
             },
             {
               "name": "Adam Sevada",
               "country": "US",
-              "sets": 0
+              "sets": 0,
+              "average": 87.8,
+              "oneEighties": 3
             }
           ],
           "session": "evening",
-          "order": 3
+          "order": 3,
+          "winner": "Luke Littler"
         },
         {
           "id": "r2-02",
@@ -1749,7 +1754,7 @@
               "name": "Connor Scutt",
               "country": "GB-ENG",
               "sets": 1,
-              "average": 94.0,
+              "average": 94,
               "oneEighties": 5
             }
           ],
@@ -1905,15 +1910,17 @@
           "id": "r2-12",
           "slot": 12,
           "date": "2026-12-20",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Jermaine Wattimena",
-              "country": "NL"
+              "country": "NL",
+              "sets": 0
             },
             {
               "name": "Ricky Evans",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "evening",
@@ -2305,6 +2312,24 @@
       "bestOf": 7,
       "starts": "2026-12-27",
       "matches": [
+        {
+          "id": "r3-01",
+          "slot": 1,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Luke Littler",
+              "seed": 1,
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Scott Williams",
+              "country": "GB-ENG"
+            }
+          ]
+        },
         {
           "id": "r3-02",
           "slot": 2,
