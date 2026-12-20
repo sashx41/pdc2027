@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T13:11:00Z",
-  "checkedAt": "2026-12-20T13:11:00Z",
+  "updatedAt": "2026-12-20T13:41:10Z",
+  "checkedAt": "2026-12-20T13:41:10Z",
   "rounds": [
     {
       "id": "r1",
@@ -1706,12 +1706,12 @@
             {
               "name": "Cor Dekker",
               "country": "NO",
-              "sets": 1
+              "sets": 2
             },
             {
               "name": "Ian White",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 1
             }
           ],
           "session": "afternoon",
