@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T22:11:23Z",
-  "checkedAt": "2026-12-20T22:11:23Z",
+  "updatedAt": "2026-12-20T22:41:31Z",
+  "checkedAt": "2026-12-20T22:41:31Z",
   "rounds": [
     {
       "id": "r1",
@@ -1910,12 +1910,12 @@
           "id": "r2-12",
           "slot": 12,
           "date": "2026-12-20",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Jermaine Wattimena",
               "country": "NL",
-              "sets": 0
+              "sets": 3
             },
             {
               "name": "Ricky Evans",
@@ -1924,7 +1924,8 @@
             }
           ],
           "session": "evening",
-          "order": 4
+          "order": 4,
+          "winner": "Jermaine Wattimena"
         },
         {
           "id": "r2-13",
@@ -2175,7 +2176,8 @@
               "country": "GB-SCT"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 3
         },
         {
           "id": "r2-26",
@@ -2193,7 +2195,8 @@
               "country": "JP"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 1
         },
         {
           "id": "r2-27",
@@ -2211,14 +2214,14 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 2
         },
         {
           "id": "r2-28",
           "slot": 28,
           "date": "2026-12-23",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Luke Woodhouse",
@@ -2229,14 +2232,15 @@
               "name": "Man Lok Leung",
               "country": "HK"
             }
-          ]
+          ],
+          "session": "afternoon",
+          "order": 4
         },
         {
           "id": "r2-29",
           "slot": 29,
           "date": "2026-12-23",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Michael van Gerwen",
@@ -2247,7 +2251,9 @@
               "name": "Keane Barry",
               "country": "IE"
             }
-          ]
+          ],
+          "session": "evening",
+          "order": 3
         },
         {
           "id": "r2-30",
@@ -2264,7 +2270,8 @@
               "country": "IN"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 2
         },
         {
           "id": "r2-31",
@@ -2281,7 +2288,8 @@
               "country": "DE"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 1
         },
         {
           "id": "r2-32",
@@ -2299,7 +2307,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 4
         }
       ]
     },
