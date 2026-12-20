@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T16:11:16Z",
-  "checkedAt": "2026-12-20T16:11:16Z",
+  "updatedAt": "2026-12-20T16:40:56Z",
+  "checkedAt": "2026-12-20T16:40:56Z",
   "rounds": [
     {
       "id": "r1",
@@ -1682,22 +1682,27 @@
           "id": "r2-02",
           "slot": 2,
           "date": "2026-12-20",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Joe Cullen",
               "seed": 32,
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 0,
+              "average": 96.3,
+              "oneEighties": 4
             },
             {
               "name": "Scott Williams",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 93.9,
+              "oneEighties": 6
             }
           ],
           "session": "afternoon",
-          "order": 4
+          "order": 4,
+          "winner": "Scott Williams"
         },
         {
           "id": "r2-03",
