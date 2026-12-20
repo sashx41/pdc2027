@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T21:11:18Z",
-  "checkedAt": "2026-12-20T21:11:18Z",
+  "updatedAt": "2026-12-20T21:41:09Z",
+  "checkedAt": "2026-12-20T21:41:09Z",
   "rounds": [
     {
       "id": "r1",
@@ -1663,16 +1663,18 @@
           "id": "r2-01",
           "slot": 1,
           "date": "2026-12-20",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Luke Littler",
               "seed": 1,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 2
             },
             {
               "name": "Adam Sevada",
-              "country": "US"
+              "country": "US",
+              "sets": 0
             }
           ],
           "session": "evening",
