@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T22:41:31Z",
-  "checkedAt": "2026-12-20T22:41:31Z",
+  "updatedAt": "2026-12-20T23:11:15Z",
+  "checkedAt": "2026-12-20T23:11:15Z",
   "rounds": [
     {
       "id": "r1",
@@ -1915,12 +1915,16 @@
             {
               "name": "Jermaine Wattimena",
               "country": "NL",
-              "sets": 3
+              "sets": 3,
+              "average": 89.6,
+              "oneEighties": 1
             },
             {
               "name": "Ricky Evans",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 0,
+              "average": 88.2,
+              "oneEighties": 4
             }
           ],
           "session": "evening",
