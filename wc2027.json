@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T15:11:00Z",
-  "checkedAt": "2026-12-20T15:11:00Z",
+  "updatedAt": "2026-12-20T15:41:05Z",
+  "checkedAt": "2026-12-20T15:41:05Z",
   "rounds": [
     {
       "id": "r1",
@@ -1768,12 +1768,12 @@
             {
               "name": "Jack Drayton",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Jeffrey de Graaf",
               "country": "SE",
-              "sets": 1
+              "sets": 2
             }
           ],
           "session": "afternoon",
