@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T20:41:00Z",
-  "checkedAt": "2026-12-20T20:41:00Z",
+  "updatedAt": "2026-12-20T21:11:18Z",
+  "checkedAt": "2026-12-20T21:11:18Z",
   "rounds": [
     {
       "id": "r1",
@@ -1759,21 +1759,26 @@
           "id": "r2-05",
           "slot": 5,
           "date": "2026-12-20",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Beau Greaves",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 3,
+              "average": 97.9,
+              "oneEighties": 6
             },
             {
               "name": "Gabriel Clemens",
               "country": "DE",
-              "sets": 2
+              "sets": 2,
+              "average": 89.6,
+              "oneEighties": 4
             }
           ],
           "session": "evening",
-          "order": 2
+          "order": 2,
+          "winner": "Beau Greaves"
         },
         {
           "id": "r2-06",
@@ -2313,6 +2318,23 @@
               "name": "Kevin Doets",
               "seed": 17,
               "country": "NL"
+            }
+          ]
+        },
+        {
+          "id": "r3-03",
+          "slot": 3,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Beau Greaves",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Jack Drayton",
+              "country": "GB-ENG"
             }
           ]
         }
