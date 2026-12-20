@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T14:41:00Z",
-  "checkedAt": "2026-12-20T14:41:00Z",
+  "updatedAt": "2026-12-20T15:11:00Z",
+  "checkedAt": "2026-12-20T15:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1763,15 +1763,17 @@
           "id": "r2-06",
           "slot": 6,
           "date": "2026-12-20",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Jack Drayton",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Jeffrey de Graaf",
-              "country": "SE"
+              "country": "SE",
+              "sets": 1
             }
           ],
           "session": "afternoon",
@@ -1911,22 +1913,27 @@
           "id": "r2-14",
           "slot": 14,
           "date": "2026-12-20",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Andrew Gilding",
               "seed": 28,
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3,
+              "average": 92.6,
+              "oneEighties": 3
             },
             {
               "name": "Haruki Muramatsu",
               "country": "JP",
-              "sets": 1
+              "sets": 1,
+              "average": 90.1,
+              "oneEighties": 2
             }
           ],
           "session": "afternoon",
-          "order": 2
+          "order": 2,
+          "winner": "Andrew Gilding"
         },
         {
           "id": "r2-15",
