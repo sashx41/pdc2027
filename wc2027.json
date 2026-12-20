@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-19T23:11:00Z",
-  "checkedAt": "2026-12-19T23:11:00Z",
+  "updatedAt": "2026-12-20T07:11:37Z",
+  "checkedAt": "2026-12-20T07:11:37Z",
   "rounds": [
     {
       "id": "r1",
@@ -1398,21 +1398,26 @@
           "slot": 55,
           "date": "2026-12-19",
           "session": "evening",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Luke Woodhouse",
               "seed": 19,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 97.5,
+              "oneEighties": 7
             },
             {
               "name": "Ben Robb",
               "country": "NZ",
-              "sets": 0
+              "sets": 1,
+              "average": 86,
+              "oneEighties": 3
             }
           ],
-          "order": 4
+          "order": 4,
+          "winner": "Luke Woodhouse"
         },
         {
           "id": "r1-56",
@@ -1781,7 +1786,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 4
         },
         {
           "id": "r2-08",
@@ -1799,7 +1805,8 @@
               "country": "DE"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 4
         },
         {
           "id": "r2-09",
@@ -1817,7 +1824,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 3
         },
         {
           "id": "r2-10",
@@ -1835,7 +1843,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 1
         },
         {
           "id": "r2-11",
@@ -1852,7 +1861,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 3
         },
         {
           "id": "r2-12",
@@ -1887,7 +1897,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 2
         },
         {
           "id": "r2-14",
@@ -1924,7 +1935,8 @@
               "country": "CZ"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 1
         },
         {
           "id": "r2-16",
@@ -1942,12 +1954,13 @@
               "country": "PH"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 2
         },
         {
           "id": "r2-17",
           "slot": 17,
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "status": "scheduled",
           "players": [
             {
@@ -1960,12 +1973,13 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 3
         },
         {
           "id": "r2-18",
           "slot": 18,
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "status": "scheduled",
           "players": [
             {
@@ -1978,12 +1992,13 @@
               "country": "AT"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 1
         },
         {
           "id": "r2-19",
           "slot": 19,
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "status": "scheduled",
           "players": [
             {
@@ -1996,12 +2011,13 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 3
         },
         {
           "id": "r2-20",
           "slot": 20,
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "status": "scheduled",
           "players": [
             {
@@ -2014,12 +2030,13 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 2
         },
         {
           "id": "r2-21",
           "slot": 21,
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "status": "scheduled",
           "players": [
             {
@@ -2032,12 +2049,13 @@
               "country": "GB-WLS"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 4
         },
         {
           "id": "r2-22",
           "slot": 22,
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "status": "scheduled",
           "players": [
             {
@@ -2050,12 +2068,13 @@
               "country": "PH"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 2
         },
         {
           "id": "r2-23",
           "slot": 23,
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "status": "scheduled",
           "players": [
             {
@@ -2068,12 +2087,13 @@
               "country": "DE"
             }
           ],
-          "dateTbc": true
+          "session": "afternoon",
+          "order": 4
         },
         {
           "id": "r2-24",
           "slot": 24,
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "status": "scheduled",
           "players": [
             {
@@ -2086,12 +2106,13 @@
               "country": "NL"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 1
         },
         {
           "id": "r2-25",
           "slot": 25,
-          "date": "2026-12-21",
+          "date": "2026-12-23",
           "status": "scheduled",
           "players": [
             {
@@ -2108,7 +2129,7 @@
         {
           "id": "r2-26",
           "slot": 26,
-          "date": "2026-12-21",
+          "date": "2026-12-23",
           "status": "scheduled",
           "players": [
             {
@@ -2126,7 +2147,7 @@
         {
           "id": "r2-27",
           "slot": 27,
-          "date": "2026-12-21",
+          "date": "2026-12-23",
           "status": "scheduled",
           "players": [
             {
@@ -2142,9 +2163,27 @@
           "dateTbc": true
         },
         {
+          "id": "r2-28",
+          "slot": 28,
+          "date": "2026-12-23",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Luke Woodhouse",
+              "seed": 19,
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Man Lok Leung",
+              "country": "HK"
+            }
+          ]
+        },
+        {
           "id": "r2-29",
           "slot": 29,
-          "date": "2026-12-21",
+          "date": "2026-12-23",
           "status": "scheduled",
           "dateTbc": true,
           "players": [
@@ -2162,7 +2201,7 @@
         {
           "id": "r2-30",
           "slot": 30,
-          "date": "2026-12-21",
+          "date": "2026-12-23",
           "status": "scheduled",
           "players": [
             {
@@ -2179,7 +2218,7 @@
         {
           "id": "r2-31",
           "slot": 31,
-          "date": "2026-12-21",
+          "date": "2026-12-23",
           "status": "scheduled",
           "players": [
             {
@@ -2196,7 +2235,7 @@
         {
           "id": "r2-32",
           "slot": 32,
-          "date": "2026-12-21",
+          "date": "2026-12-23",
           "status": "scheduled",
           "players": [
             {
