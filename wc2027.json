@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T19:41:02Z",
-  "checkedAt": "2026-12-20T19:41:02Z",
+  "updatedAt": "2026-12-20T20:11:00Z",
+  "checkedAt": "2026-12-20T20:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1733,22 +1733,27 @@
           "id": "r2-04",
           "slot": 4,
           "date": "2026-12-20",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Kevin Doets",
               "seed": 17,
               "country": "NL",
-              "sets": 1
+              "sets": 3,
+              "average": 100.3,
+              "oneEighties": 13
             },
             {
               "name": "Connor Scutt",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 1,
+              "average": 94.0,
+              "oneEighties": 5
             }
           ],
           "session": "evening",
-          "order": 1
+          "order": 1,
+          "winner": "Kevin Doets"
         },
         {
           "id": "r2-05",
@@ -2290,7 +2295,26 @@
       },
       "bestOf": 7,
       "starts": "2026-12-27",
-      "matches": []
+      "matches": [
+        {
+          "id": "r3-02",
+          "slot": 2,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Cor Dekker",
+              "country": "NO"
+            },
+            {
+              "name": "Kevin Doets",
+              "seed": 17,
+              "country": "NL"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "r4",
