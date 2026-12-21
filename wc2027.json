@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T13:40:53Z",
-  "checkedAt": "2026-12-21T13:40:53Z",
+  "updatedAt": "2026-12-21T14:11:14Z",
+  "checkedAt": "2026-12-21T14:11:14Z",
   "rounds": [
     {
       "id": "r1",
@@ -1873,21 +1873,26 @@
           "id": "r2-10",
           "slot": 10,
           "date": "2026-12-21",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "William O'Connor",
               "seed": 29,
+              "sets": 2,
+              "average": 95.2,
               "country": "IE",
-              "sets": 2
+              "oneEighties": 6
             },
             {
               "name": "Ritchie Edhouse",
+              "sets": 3,
+              "average": 95.5,
               "country": "GB-ENG",
-              "sets": 2
+              "oneEighties": 3
             }
           ],
           "session": "afternoon",
+          "winner": "Ritchie Edhouse",
           "order": 1
         },
         {
@@ -2000,15 +2005,17 @@
           "id": "r2-16",
           "slot": 16,
           "date": "2026-12-21",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Krzysztof Ratajski",
               "seed": 21,
+              "sets": 1,
               "country": "PL"
             },
             {
               "name": "Christian Perez",
+              "sets": 0,
               "country": "PH"
             }
           ],
