@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T20:10:57Z",
-  "checkedAt": "2026-12-21T20:10:57Z",
+  "updatedAt": "2026-12-21T20:46:03Z",
+  "checkedAt": "2026-12-21T20:46:03Z",
   "rounds": [
     {
       "id": "r1",
@@ -1956,15 +1956,17 @@
           "id": "r2-13",
           "slot": 13,
           "date": "2026-12-21",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Joe Hunt",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             },
             {
               "name": "Archie Self",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             }
           ],
           "session": "evening",
