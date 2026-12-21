@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-20T23:11:15Z",
-  "checkedAt": "2026-12-21T12:46:13Z",
+  "updatedAt": "2026-12-21T13:16:42Z",
+  "checkedAt": "2026-12-21T13:16:42Z",
   "rounds": [
     {
       "id": "r1",
@@ -1873,16 +1873,18 @@
           "id": "r2-10",
           "slot": 10,
           "date": "2026-12-21",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "William O'Connor",
               "seed": 29,
-              "country": "IE"
+              "country": "IE",
+              "sets": 1
             },
             {
               "name": "Ritchie Edhouse",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             }
           ],
           "session": "afternoon",
