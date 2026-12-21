@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T14:40:56Z",
-  "checkedAt": "2026-12-21T14:40:56Z",
+  "updatedAt": "2026-12-21T15:11:39Z",
+  "checkedAt": "2026-12-21T15:11:39Z",
   "rounds": [
     {
       "id": "r1",
@@ -1899,15 +1899,17 @@
           "id": "r2-11",
           "slot": 11,
           "date": "2026-12-21",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Adam Gawlas",
-              "country": "CZ"
+              "country": "CZ",
+              "sets": 0
             },
             {
               "name": "Charlie Manby",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "afternoon",
@@ -2005,22 +2007,27 @@
           "id": "r2-16",
           "slot": 16,
           "date": "2026-12-21",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Krzysztof Ratajski",
               "seed": 21,
-              "sets": 2,
-              "country": "PL"
+              "sets": 3,
+              "country": "PL",
+              "average": 93.8,
+              "oneEighties": 4
             },
             {
               "name": "Christian Perez",
               "sets": 1,
-              "country": "PH"
+              "country": "PH",
+              "average": 84.3,
+              "oneEighties": 3
             }
           ],
           "session": "afternoon",
-          "order": 2
+          "order": 2,
+          "winner": "Krzysztof Ratajski"
         },
         {
           "id": "r2-17",
