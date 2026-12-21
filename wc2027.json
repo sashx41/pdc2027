@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T15:41:32Z",
-  "checkedAt": "2026-12-21T15:41:32Z",
+  "updatedAt": "2026-12-21T16:16:27Z",
+  "checkedAt": "2026-12-21T16:16:27Z",
   "rounds": [
     {
       "id": "r1",
@@ -1835,16 +1835,18 @@
           "id": "r2-08",
           "slot": 8,
           "date": "2026-12-21",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Rob Cross",
               "seed": 24,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Ricardo Pietreczko",
-              "country": "DE"
+              "country": "DE",
+              "sets": 0
             }
           ],
           "session": "afternoon",
@@ -1899,21 +1901,26 @@
           "id": "r2-11",
           "slot": 11,
           "date": "2026-12-21",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Adam Gawlas",
               "country": "CZ",
-              "sets": 1
+              "sets": 3,
+              "average": 95,
+              "oneEighties": 4
             },
             {
               "name": "Charlie Manby",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 1,
+              "average": 94.4,
+              "oneEighties": 3
             }
           ],
           "session": "afternoon",
-          "order": 3
+          "order": 3,
+          "winner": "Adam Gawlas"
         },
         {
           "id": "r2-12",
@@ -2391,6 +2398,23 @@
             {
               "name": "Jack Drayton",
               "country": "GB-ENG"
+            }
+          ]
+        },
+        {
+          "id": "r3-06",
+          "slot": 6,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Adam Gawlas",
+              "country": "CZ"
+            },
+            {
+              "name": "Jermaine Wattimena",
+              "country": "NL"
             }
           ]
         }
