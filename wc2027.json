@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T19:40:57Z",
-  "checkedAt": "2026-12-21T19:40:57Z",
+  "updatedAt": "2026-12-21T20:10:57Z",
+  "checkedAt": "2026-12-21T20:10:57Z",
   "rounds": [
     {
       "id": "r1",
@@ -2000,22 +2000,27 @@
           "id": "r2-15",
           "slot": 15,
           "date": "2026-12-21",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Martin Schindler",
               "seed": 12,
               "country": "DE",
-              "sets": 1
+              "sets": 3,
+              "average": 94.9,
+              "oneEighties": 4
             },
             {
               "name": "Karel Sedlacek",
               "country": "CZ",
-              "sets": 0
+              "sets": 0,
+              "average": 94.9,
+              "oneEighties": 1
             }
           ],
           "session": "evening",
-          "order": 1
+          "order": 1,
+          "winner": "Martin Schindler"
         },
         {
           "id": "r2-16",
@@ -2422,6 +2427,25 @@
             {
               "name": "Jermaine Wattimena",
               "country": "NL"
+            }
+          ]
+        },
+        {
+          "id": "r3-08",
+          "slot": 8,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Martin Schindler",
+              "seed": 12,
+              "country": "DE"
+            },
+            {
+              "name": "Krzysztof Ratajski",
+              "seed": 21,
+              "country": "PL"
             }
           ]
         }
