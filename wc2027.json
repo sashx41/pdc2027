@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T15:11:39Z",
-  "checkedAt": "2026-12-21T15:11:39Z",
+  "updatedAt": "2026-12-21T15:41:32Z",
+  "checkedAt": "2026-12-21T15:41:32Z",
   "rounds": [
     {
       "id": "r1",
@@ -1904,12 +1904,12 @@
             {
               "name": "Adam Gawlas",
               "country": "CZ",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Charlie Manby",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 1
             }
           ],
           "session": "afternoon",
