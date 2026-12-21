@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T21:16:22Z",
-  "checkedAt": "2026-12-21T21:16:22Z",
+  "updatedAt": "2026-12-21T21:44:00Z",
+  "checkedAt": "2026-12-21T21:44:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1861,16 +1861,18 @@
           "id": "r2-09",
           "slot": 9,
           "date": "2026-12-21",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Luke Humphries",
               "seed": 4,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             },
             {
               "name": "Bradley Brooks",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "evening",
@@ -1961,12 +1963,16 @@
             {
               "name": "Joe Hunt",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 2,
+              "average": 96.1,
+              "oneEighties": 3
             },
             {
               "name": "Archie Self",
               "country": "GB-ENG",
-              "sets": 3
+              "sets": 3,
+              "average": 96.0,
+              "oneEighties": 6
             }
           ],
           "session": "evening",
@@ -2430,6 +2436,24 @@
             {
               "name": "Jermaine Wattimena",
               "country": "NL"
+            }
+          ]
+        },
+        {
+          "id": "r3-07",
+          "slot": 7,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Archie Self",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Andrew Gilding",
+              "seed": 28,
+              "country": "GB-ENG"
             }
           ]
         },
