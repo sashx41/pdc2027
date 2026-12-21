@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T16:16:27Z",
-  "checkedAt": "2026-12-21T16:16:27Z",
+  "updatedAt": "2026-12-21T16:41:27Z",
+  "checkedAt": "2026-12-21T16:41:27Z",
   "rounds": [
     {
       "id": "r1",
@@ -1841,7 +1841,7 @@
               "name": "Rob Cross",
               "seed": 24,
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 2
             },
             {
               "name": "Ricardo Pietreczko",
