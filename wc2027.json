@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T22:15:00Z",
-  "checkedAt": "2026-12-21T22:15:00Z",
+  "updatedAt": "2026-12-21T22:41:00Z",
+  "checkedAt": "2026-12-21T22:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1816,16 +1816,18 @@
           "id": "r2-07",
           "slot": 7,
           "date": "2026-12-21",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Nathan Aspinall",
               "seed": 9,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Callan Rydz",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 2
             }
           ],
           "session": "evening",
