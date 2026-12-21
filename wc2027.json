@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T22:41:00Z",
-  "checkedAt": "2026-12-21T22:41:00Z",
+  "updatedAt": "2026-12-21T23:11:00Z",
+  "checkedAt": "2026-12-21T23:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1816,22 +1816,27 @@
           "id": "r2-07",
           "slot": 7,
           "date": "2026-12-21",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Nathan Aspinall",
               "seed": 9,
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 1,
+              "average": 97.1,
+              "oneEighties": 5
             },
             {
               "name": "Callan Rydz",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3,
+              "average": 91.0,
+              "oneEighties": 5
             }
           ],
           "session": "evening",
-          "order": 4
+          "order": 4,
+          "winner": "Callan Rydz"
         },
         {
           "id": "r2-08",
@@ -2425,6 +2430,24 @@
             },
             {
               "name": "Jack Drayton",
+              "country": "GB-ENG"
+            }
+          ]
+        },
+        {
+          "id": "r3-04",
+          "slot": 4,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Callan Rydz",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Rob Cross",
+              "seed": 24,
               "country": "GB-ENG"
             }
           ]
