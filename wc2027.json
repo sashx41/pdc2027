@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T16:41:27Z",
-  "checkedAt": "2026-12-21T16:41:27Z",
+  "updatedAt": "2026-12-21T17:11:04Z",
+  "checkedAt": "2026-12-21T17:11:04Z",
   "rounds": [
     {
       "id": "r1",
@@ -1835,22 +1835,27 @@
           "id": "r2-08",
           "slot": 8,
           "date": "2026-12-21",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Rob Cross",
               "seed": 24,
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3,
+              "average": 98.4,
+              "oneEighties": 5
             },
             {
               "name": "Ricardo Pietreczko",
               "country": "DE",
-              "sets": 0
+              "sets": 0,
+              "average": 88.5,
+              "oneEighties": 1
             }
           ],
           "session": "afternoon",
-          "order": 4
+          "order": 4,
+          "winner": "Rob Cross"
         },
         {
           "id": "r2-09",
