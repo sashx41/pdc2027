@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-21T17:11:04Z",
-  "checkedAt": "2026-12-21T19:16:30Z",
+  "updatedAt": "2026-12-21T19:40:57Z",
+  "checkedAt": "2026-12-21T19:40:57Z",
   "rounds": [
     {
       "id": "r1",
@@ -2000,16 +2000,18 @@
           "id": "r2-15",
           "slot": 15,
           "date": "2026-12-21",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Martin Schindler",
               "seed": 12,
-              "country": "DE"
+              "country": "DE",
+              "sets": 1
             },
             {
               "name": "Karel Sedlacek",
-              "country": "CZ"
+              "country": "CZ",
+              "sets": 0
             }
           ],
           "session": "evening",
