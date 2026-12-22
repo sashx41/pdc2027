@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T15:10:59Z",
-  "checkedAt": "2026-12-22T15:10:59Z",
+  "updatedAt": "2026-12-22T15:41:17Z",
+  "checkedAt": "2026-12-22T15:41:17Z",
   "rounds": [
     {
       "id": "r1",
@@ -2118,16 +2118,18 @@
           "id": "r2-19",
           "slot": 19,
           "date": "2026-12-22",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Danny Noppert",
               "seed": 15,
-              "country": "NL"
+              "country": "NL",
+              "sets": 0
             },
             {
               "name": "Justin Hood",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "afternoon",
@@ -2175,22 +2177,27 @@
           "id": "r2-22",
           "slot": 22,
           "date": "2026-12-22",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Niels Zonneveld",
               "seed": 26,
               "country": "NL",
-              "sets": 2
+              "sets": 3,
+              "average": 88.2,
+              "oneEighties": 6
             },
             {
               "name": "Paolo Nebrida",
               "country": "PH",
-              "sets": 1
+              "sets": 2,
+              "average": 86.6,
+              "oneEighties": 1
             }
           ],
           "session": "afternoon",
-          "order": 2
+          "order": 2,
+          "winner": "Niels Zonneveld"
         },
         {
           "id": "r2-23",
