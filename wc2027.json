@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T14:11:00Z",
-  "checkedAt": "2026-12-22T14:11:00Z",
+  "updatedAt": "2026-12-22T14:41:00Z",
+  "checkedAt": "2026-12-22T14:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2175,16 +2175,18 @@
           "id": "r2-22",
           "slot": 22,
           "date": "2026-12-22",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Niels Zonneveld",
               "seed": 26,
-              "country": "NL"
+              "country": "NL",
+              "sets": 1
             },
             {
               "name": "Paolo Nebrida",
-              "country": "PH"
+              "country": "PH",
+              "sets": 1
             }
           ],
           "session": "afternoon",
