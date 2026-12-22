@@ -742,7 +742,7 @@
               "seed": 12,
               "country": "DE",
               "sets": 3,
-              "average": 96.0,
+              "average": 96,
               "oneEighties": 6
             },
             {
@@ -1335,7 +1335,7 @@
               "name": "Ryuta Arihara",
               "country": "JP",
               "sets": 3,
-              "average": 91.0,
+              "average": 91,
               "oneEighties": 2
             }
           ],
@@ -1354,7 +1354,7 @@
               "seed": 14,
               "country": "GB-ENG",
               "sets": 3,
-              "average": 96.0,
+              "average": 96,
               "oneEighties": 9
             },
             {
