@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T16:11:18Z",
-  "checkedAt": "2026-12-22T16:11:18Z",
+  "updatedAt": "2026-12-22T16:51:31Z",
+  "checkedAt": "2026-12-22T16:51:31Z",
   "rounds": [
     {
       "id": "r1",
@@ -2118,22 +2118,27 @@
           "id": "r2-19",
           "slot": 19,
           "date": "2026-12-22",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Danny Noppert",
               "seed": 15,
               "country": "NL",
-              "sets": 1
+              "sets": 1,
+              "average": 94.4,
+              "oneEighties": 5
             },
             {
               "name": "Justin Hood",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 97.2,
+              "oneEighties": 3
             }
           ],
           "session": "afternoon",
-          "order": 3
+          "order": 3,
+          "winner": "Justin Hood"
         },
         {
           "id": "r2-20",
@@ -2203,16 +2208,18 @@
           "id": "r2-23",
           "slot": 23,
           "date": "2026-12-22",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Stephen Bunting",
               "country": "GB-ENG",
-              "seed": 10
+              "seed": 10,
+              "sets": 1
             },
             {
               "name": "Lukas Wenig",
-              "country": "DE"
+              "country": "DE",
+              "sets": 0
             }
           ],
           "session": "afternoon",
