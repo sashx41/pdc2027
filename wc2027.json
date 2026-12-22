@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T22:11:00Z",
-  "checkedAt": "2026-12-22T22:11:00Z",
+  "updatedAt": "2026-12-22T22:41:00Z",
+  "checkedAt": "2026-12-22T22:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2183,12 +2183,12 @@
               "name": "Ross Smith",
               "seed": 7,
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Rob Owen",
               "country": "GB-WLS",
-              "sets": 0
+              "sets": 1
             }
           ],
           "session": "evening",
