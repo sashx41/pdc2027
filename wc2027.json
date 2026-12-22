@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T16:51:31Z",
-  "checkedAt": "2026-12-22T16:51:31Z",
+  "updatedAt": "2026-12-22T17:11:02Z",
+  "checkedAt": "2026-12-22T17:11:02Z",
   "rounds": [
     {
       "id": "r1",
@@ -2214,7 +2214,7 @@
               "name": "Stephen Bunting",
               "country": "GB-ENG",
               "seed": 10,
-              "sets": 1
+              "sets": 2
             },
             {
               "name": "Lukas Wenig",
