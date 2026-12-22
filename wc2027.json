@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T17:11:02Z",
-  "checkedAt": "2026-12-22T17:11:02Z",
+  "updatedAt": "2026-12-22T17:41:11Z",
+  "checkedAt": "2026-12-22T17:41:11Z",
   "rounds": [
     {
       "id": "r1",
@@ -2208,22 +2208,27 @@
           "id": "r2-23",
           "slot": 23,
           "date": "2026-12-22",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Stephen Bunting",
               "country": "GB-ENG",
               "seed": 10,
-              "sets": 2
+              "sets": 3,
+              "average": 93.2,
+              "oneEighties": 4
             },
             {
               "name": "Lukas Wenig",
               "country": "DE",
-              "sets": 0
+              "sets": 0,
+              "average": 83.8,
+              "oneEighties": 0
             }
           ],
           "session": "afternoon",
-          "order": 4
+          "order": 4,
+          "winner": "Stephen Bunting"
         },
         {
           "id": "r2-24",
