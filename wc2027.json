@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T21:10:59Z",
-  "checkedAt": "2026-12-22T21:10:59Z",
+  "updatedAt": "2026-12-22T21:41:00Z",
+  "checkedAt": "2026-12-22T21:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2073,16 +2073,18 @@
           "id": "r2-17",
           "slot": 17,
           "date": "2026-12-22",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Gian van Veen",
               "country": "NL",
-              "seed": 2
+              "seed": 2,
+              "sets": 2
             },
             {
               "name": "Henry Coates",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "evening",
