@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T22:41:00Z",
-  "checkedAt": "2026-12-22T22:41:00Z",
+  "updatedAt": "2026-12-22T23:11:00Z",
+  "checkedAt": "2026-12-22T23:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2177,22 +2177,27 @@
           "id": "r2-21",
           "slot": 21,
           "date": "2026-12-22",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Ross Smith",
               "seed": 7,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 102.0,
+              "oneEighties": 10
             },
             {
               "name": "Rob Owen",
               "country": "GB-WLS",
-              "sets": 1
+              "sets": 1,
+              "average": 92.4,
+              "oneEighties": 7
             }
           ],
           "session": "evening",
-          "order": 4
+          "order": 4,
+          "winner": "Ross Smith"
         },
         {
           "id": "r2-22",
@@ -2609,6 +2614,25 @@
               "name": "Gary Anderson",
               "seed": 18,
               "country": "GB-SCT"
+            }
+          ]
+        },
+        {
+          "id": "r3-11",
+          "slot": 11,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Ross Smith",
+              "seed": 7,
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Niels Zonneveld",
+              "seed": 26,
+              "country": "NL"
             }
           ]
         },
