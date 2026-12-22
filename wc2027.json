@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T13:41:16Z",
-  "checkedAt": "2026-12-22T13:41:16Z",
+  "updatedAt": "2026-12-22T14:11:00Z",
+  "checkedAt": "2026-12-22T14:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2092,22 +2092,27 @@
           "id": "r2-18",
           "slot": 18,
           "date": "2026-12-22",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Daryl Gurney",
               "seed": 31,
               "country": "GB-NIR",
-              "sets": 1
+              "sets": 3,
+              "average": 96.4,
+              "oneEighties": 2
             },
             {
               "name": "Mensur Suljovic",
               "country": "AT",
-              "sets": 2
+              "sets": 2,
+              "average": 96.3,
+              "oneEighties": 2
             }
           ],
           "session": "afternoon",
-          "order": 1
+          "order": 1,
+          "winner": "Daryl Gurney"
         },
         {
           "id": "r2-19",
