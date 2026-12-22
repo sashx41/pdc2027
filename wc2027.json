@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T17:41:11Z",
-  "checkedAt": "2026-12-22T19:11:00Z",
+  "updatedAt": "2026-12-22T19:40:49Z",
+  "checkedAt": "2026-12-22T19:40:49Z",
   "rounds": [
     {
       "id": "r1",
@@ -2234,16 +2234,18 @@
           "id": "r2-24",
           "slot": 24,
           "date": "2026-12-22",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Dirk van Duijvenbode",
               "seed": 23,
-              "country": "NL"
+              "country": "NL",
+              "sets": 0
             },
             {
               "name": "Raymond van Barneveld",
-              "country": "NL"
+              "country": "NL",
+              "sets": 1
             }
           ],
           "session": "evening",
