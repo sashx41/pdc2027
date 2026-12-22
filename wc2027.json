@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T20:40:56Z",
-  "checkedAt": "2026-12-22T20:40:56Z",
+  "updatedAt": "2026-12-22T21:10:59Z",
+  "checkedAt": "2026-12-22T21:10:59Z",
   "rounds": [
     {
       "id": "r1",
@@ -2144,22 +2144,27 @@
           "id": "r2-20",
           "slot": 20,
           "date": "2026-12-22",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Gary Anderson",
               "seed": 18,
               "country": "GB-SCT",
-              "sets": 1
+              "sets": 3,
+              "average": 98.2,
+              "oneEighties": 2
             },
             {
               "name": "Michael Smith",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 0,
+              "average": 89.3,
+              "oneEighties": 2
             }
           ],
           "session": "evening",
-          "order": 2
+          "order": 2,
+          "winner": "Gary Anderson"
         },
         {
           "id": "r2-21",
@@ -2558,6 +2563,24 @@
               "name": "Krzysztof Ratajski",
               "seed": 21,
               "country": "PL"
+            }
+          ]
+        },
+        {
+          "id": "r3-10",
+          "slot": 10,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Justin Hood",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Gary Anderson",
+              "seed": 18,
+              "country": "GB-SCT"
             }
           ]
         },
