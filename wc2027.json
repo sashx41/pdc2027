@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T14:41:00Z",
-  "checkedAt": "2026-12-22T14:41:00Z",
+  "updatedAt": "2026-12-22T15:10:59Z",
+  "checkedAt": "2026-12-22T15:10:59Z",
   "rounds": [
     {
       "id": "r1",
@@ -1830,7 +1830,7 @@
               "name": "Callan Rydz",
               "country": "GB-ENG",
               "sets": 3,
-              "average": 91.0,
+              "average": 91,
               "oneEighties": 5
             }
           ],
@@ -1983,7 +1983,7 @@
               "name": "Archie Self",
               "country": "GB-ENG",
               "sets": 3,
-              "average": 96.0,
+              "average": 96,
               "oneEighties": 6
             }
           ],
@@ -2181,7 +2181,7 @@
               "name": "Niels Zonneveld",
               "seed": 26,
               "country": "NL",
-              "sets": 1
+              "sets": 2
             },
             {
               "name": "Paolo Nebrida",
