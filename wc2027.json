@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-22T19:40:49Z",
-  "checkedAt": "2026-12-22T19:40:49Z",
+  "updatedAt": "2026-12-22T20:11:35Z",
+  "checkedAt": "2026-12-22T20:11:35Z",
   "rounds": [
     {
       "id": "r1",
@@ -2234,22 +2234,27 @@
           "id": "r2-24",
           "slot": 24,
           "date": "2026-12-22",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Dirk van Duijvenbode",
               "seed": 23,
               "country": "NL",
-              "sets": 0
+              "sets": 1,
+              "average": 93.5,
+              "oneEighties": 10
             },
             {
               "name": "Raymond van Barneveld",
               "country": "NL",
-              "sets": 1
+              "sets": 3,
+              "average": 93.3,
+              "oneEighties": 1
             }
           ],
           "session": "evening",
-          "order": 1
+          "order": 1,
+          "winner": "Raymond van Barneveld"
         },
         {
           "id": "r2-25",
@@ -2551,6 +2556,24 @@
               "name": "Krzysztof Ratajski",
               "seed": 21,
               "country": "PL"
+            }
+          ]
+        },
+        {
+          "id": "r3-12",
+          "slot": 12,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Stephen Bunting",
+              "seed": 10,
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Raymond van Barneveld",
+              "country": "NL"
             }
           ]
         }
