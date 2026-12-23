@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-23T13:41:04Z",
-  "checkedAt": "2026-12-23T13:41:04Z",
+  "updatedAt": "2026-12-23T14:11:00Z",
+  "checkedAt": "2026-12-23T14:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2305,12 +2305,16 @@
               "name": "Niko Springer",
               "seed": 30,
               "country": "DE",
-              "sets": 3
+              "sets": 3,
+              "average": 93.0,
+              "oneEighties": 1
             },
             {
               "name": "Ryuta Arihara",
               "country": "JP",
-              "sets": 1
+              "sets": 1,
+              "average": 88.8,
+              "oneEighties": 4
             }
           ],
           "session": "afternoon",
@@ -2378,15 +2382,17 @@
           "id": "r2-30",
           "slot": 30,
           "date": "2026-12-23",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Ryan Joyce",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             },
             {
               "name": "Nitin Kumar",
-              "country": "IN"
+              "country": "IN",
+              "sets": 0
             }
           ],
           "session": "afternoon",
