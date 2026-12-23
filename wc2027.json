@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-23T21:11:00Z",
-  "checkedAt": "2026-12-23T21:11:00Z",
+  "updatedAt": "2026-12-23T21:41:07Z",
+  "checkedAt": "2026-12-23T21:41:07Z",
   "rounds": [
     {
       "id": "r1",
@@ -2384,22 +2384,27 @@
           "id": "r2-29",
           "slot": 29,
           "date": "2026-12-23",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Michael van Gerwen",
               "seed": 6,
               "country": "NL",
-              "sets": 1
+              "sets": 3,
+              "average": 97.6,
+              "oneEighties": 6
             },
             {
               "name": "Keane Barry",
               "country": "IE",
-              "sets": 0
+              "sets": 1,
+              "average": 99.7,
+              "oneEighties": 4
             }
           ],
           "session": "evening",
-          "order": 3
+          "order": 3,
+          "winner": "Michael van Gerwen"
         },
         {
           "id": "r2-30",
@@ -2730,6 +2735,24 @@
             {
               "name": "Man Lok Leung",
               "country": "HK"
+            }
+          ]
+        },
+        {
+          "id": "r3-15",
+          "slot": 15,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Michael van Gerwen",
+              "seed": 6,
+              "country": "NL"
+            },
+            {
+              "name": "Ryan Joyce",
+              "country": "GB-ENG"
             }
           ]
         }
