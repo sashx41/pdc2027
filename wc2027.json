@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-23T16:41:00Z",
-  "checkedAt": "2026-12-23T16:41:00Z",
+  "updatedAt": "2026-12-23T17:14:00Z",
+  "checkedAt": "2026-12-23T17:14:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2351,22 +2351,27 @@
           "id": "r2-28",
           "slot": 28,
           "date": "2026-12-23",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Luke Woodhouse",
               "seed": 19,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 2,
+              "average": 93.4,
+              "oneEighties": 7
             },
             {
               "name": "Man Lok Leung",
               "country": "HK",
-              "sets": 2
+              "sets": 3,
+              "average": 92.8,
+              "oneEighties": 4
             }
           ],
           "session": "afternoon",
-          "order": 4
+          "order": 4,
+          "winner": "Man Lok Leung"
         },
         {
           "id": "r2-29",
