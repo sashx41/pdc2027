@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-23T21:41:07Z",
-  "checkedAt": "2026-12-23T21:41:07Z",
+  "updatedAt": "2026-12-23T22:11:00Z",
+  "checkedAt": "2026-12-23T22:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2460,16 +2460,18 @@
           "id": "r2-32",
           "slot": 32,
           "date": "2026-12-23",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Damon Heta",
               "seed": 22,
-              "country": "AU"
+              "country": "AU",
+              "sets": 1
             },
             {
               "name": "Dave Chisnall",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "evening",
