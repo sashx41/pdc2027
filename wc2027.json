@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-23T15:11:07Z",
-  "checkedAt": "2026-12-23T15:11:07Z",
+  "updatedAt": "2026-12-23T15:41:00Z",
+  "checkedAt": "2026-12-23T15:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2286,12 +2286,12 @@
             {
               "name": "Raymond Smith",
               "country": "AU",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Alan Soutar",
               "country": "GB-SCT",
-              "sets": 1
+              "sets": 2
             }
           ],
           "session": "afternoon",
