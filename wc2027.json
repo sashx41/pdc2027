@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-23T15:41:00Z",
-  "checkedAt": "2026-12-23T15:41:00Z",
+  "updatedAt": "2026-12-23T16:11:20Z",
+  "checkedAt": "2026-12-23T16:11:20Z",
   "rounds": [
     {
       "id": "r1",
@@ -2281,21 +2281,26 @@
           "id": "r2-25",
           "slot": 25,
           "date": "2026-12-23",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Raymond Smith",
               "country": "AU",
-              "sets": 1
+              "sets": 2,
+              "average": 88.7,
+              "oneEighties": 7
             },
             {
               "name": "Alan Soutar",
               "country": "GB-SCT",
-              "sets": 2
+              "sets": 3,
+              "average": 89.4,
+              "oneEighties": 7
             }
           ],
           "session": "afternoon",
-          "order": 3
+          "order": 3,
+          "winner": "Alan Soutar"
         },
         {
           "id": "r2-26",
@@ -2346,16 +2351,18 @@
           "id": "r2-28",
           "slot": 28,
           "date": "2026-12-23",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Luke Woodhouse",
               "seed": 19,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Man Lok Leung",
-              "country": "HK"
+              "country": "HK",
+              "sets": 1
             }
           ],
           "session": "afternoon",
@@ -2667,6 +2674,24 @@
             {
               "name": "Raymond van Barneveld",
               "country": "NL"
+            }
+          ]
+        },
+        {
+          "id": "r3-13",
+          "slot": 13,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Alan Soutar",
+              "country": "GB-SCT"
+            },
+            {
+              "name": "Niko Springer",
+              "seed": 30,
+              "country": "DE"
             }
           ]
         }
