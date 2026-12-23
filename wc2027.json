@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-23T14:11:00Z",
-  "checkedAt": "2026-12-23T14:11:00Z",
+  "updatedAt": "2026-12-23T14:41:08Z",
+  "checkedAt": "2026-12-23T14:41:08Z",
   "rounds": [
     {
       "id": "r1",
@@ -2306,7 +2306,7 @@
               "seed": 30,
               "country": "DE",
               "sets": 3,
-              "average": 93.0,
+              "average": 93,
               "oneEighties": 1
             },
             {
@@ -2382,21 +2382,26 @@
           "id": "r2-30",
           "slot": 30,
           "date": "2026-12-23",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Ryan Joyce",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 88.8,
+              "oneEighties": 1
             },
             {
               "name": "Nitin Kumar",
               "country": "IN",
-              "sets": 0
+              "sets": 0,
+              "average": 78.8,
+              "oneEighties": 2
             }
           ],
           "session": "afternoon",
-          "order": 2
+          "order": 2,
+          "winner": "Ryan Joyce"
         },
         {
           "id": "r2-31",
