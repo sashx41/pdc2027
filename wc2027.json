@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-23T20:40:58Z",
-  "checkedAt": "2026-12-23T20:40:58Z",
+  "updatedAt": "2026-12-23T21:11:00Z",
+  "checkedAt": "2026-12-23T21:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2332,22 +2332,27 @@
           "id": "r2-27",
           "slot": 27,
           "date": "2026-12-23",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Ryan Searle",
               "seed": 14,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 1,
+              "average": 93.9,
+              "oneEighties": 2
             },
             {
               "name": "Cam Crabtree",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3,
+              "average": 91.2,
+              "oneEighties": 3
             }
           ],
           "session": "evening",
-          "order": 2
+          "order": 2,
+          "winner": "Cam Crabtree"
         },
         {
           "id": "r2-28",
@@ -2379,16 +2384,18 @@
           "id": "r2-29",
           "slot": 29,
           "date": "2026-12-23",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Michael van Gerwen",
               "seed": 6,
-              "country": "NL"
+              "country": "NL",
+              "sets": 1
             },
             {
               "name": "Keane Barry",
-              "country": "IE"
+              "country": "IE",
+              "sets": 0
             }
           ],
           "session": "evening",
@@ -2706,6 +2713,23 @@
               "name": "Niko Springer",
               "seed": 30,
               "country": "DE"
+            }
+          ]
+        },
+        {
+          "id": "r3-14",
+          "slot": 14,
+          "date": "2026-12-27",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Cam Crabtree",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Man Lok Leung",
+              "country": "HK"
             }
           ]
         }
