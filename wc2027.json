@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-23T17:14:00Z",
-  "checkedAt": "2026-12-23T19:11:00Z",
+  "updatedAt": "2026-12-23T19:40:00Z",
+  "checkedAt": "2026-12-23T19:40:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2421,15 +2421,17 @@
           "id": "r2-31",
           "slot": 31,
           "date": "2026-12-23",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Wessel Nijman",
-              "country": "NL"
+              "country": "NL",
+              "sets": 0
             },
             {
               "name": "Max Hopp",
-              "country": "DE"
+              "country": "DE",
+              "sets": 1
             }
           ],
           "session": "evening",
