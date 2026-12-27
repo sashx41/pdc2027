@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-27T16:11:00Z",
-  "checkedAt": "2026-12-27T16:11:00Z",
+  "updatedAt": "2026-12-27T16:41:07Z",
+  "checkedAt": "2026-12-27T16:41:07Z",
   "rounds": [
     {
       "id": "r1",
@@ -2560,22 +2560,27 @@
           "id": "r3-04",
           "slot": 4,
           "date": "2026-12-27",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Callan Rydz",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 0,
+              "average": 101,
+              "oneEighties": 7
             },
             {
               "name": "Rob Cross",
               "seed": 24,
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 4,
+              "average": 102.2,
+              "oneEighties": 6
             }
           ],
           "session": "afternoon",
-          "order": 3
+          "order": 3,
+          "winner": "Rob Cross"
         },
         {
           "id": "r3-05",
