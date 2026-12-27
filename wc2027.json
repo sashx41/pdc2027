@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-27T16:41:07Z",
-  "checkedAt": "2026-12-27T19:11:17Z",
+  "updatedAt": "2026-12-27T19:42:00Z",
+  "checkedAt": "2026-12-27T19:42:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2649,17 +2649,19 @@
           "id": "r3-08",
           "slot": 8,
           "date": "2026-12-27",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Martin Schindler",
               "seed": 12,
-              "country": "DE"
+              "country": "DE",
+              "sets": 0
             },
             {
               "name": "Krzysztof Ratajski",
               "seed": 21,
-              "country": "PL"
+              "country": "PL",
+              "sets": 1
             }
           ],
           "session": "evening",
