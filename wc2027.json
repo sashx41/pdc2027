@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-27T22:41:00Z",
-  "checkedAt": "2026-12-27T22:41:00Z",
+  "updatedAt": "2026-12-27T23:12:00Z",
+  "checkedAt": "2026-12-27T23:12:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2503,7 +2503,7 @@
               "name": "Luke Littler",
               "seed": 1,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3
             },
             {
               "name": "Scott Williams",
