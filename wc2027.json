@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-27T15:11:00Z",
-  "checkedAt": "2026-12-27T15:11:00Z",
+  "updatedAt": "2026-12-27T15:41:00Z",
+  "checkedAt": "2026-12-27T15:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2516,22 +2516,27 @@
           "id": "r3-02",
           "slot": 2,
           "date": "2026-12-27",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Cor Dekker",
               "country": "NO",
-              "sets": 2
+              "sets": 4,
+              "average": 97.3,
+              "oneEighties": 4
             },
             {
               "name": "Kevin Doets",
               "seed": 17,
               "country": "NL",
-              "sets": 1
+              "sets": 1,
+              "average": 96.6,
+              "oneEighties": 10
             }
           ],
           "session": "afternoon",
-          "order": 2
+          "order": 2,
+          "winner": "Cor Dekker"
         },
         {
           "id": "r3-03",
