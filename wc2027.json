@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-27T21:40:00Z",
-  "checkedAt": "2026-12-27T21:40:00Z",
+  "updatedAt": "2026-12-27T22:11:10Z",
+  "checkedAt": "2026-12-27T22:11:10Z",
   "rounds": [
     {
       "id": "r1",
@@ -2542,21 +2542,26 @@
           "id": "r3-03",
           "slot": 3,
           "date": "2026-12-27",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Beau Greaves",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 4,
+              "average": 99,
+              "oneEighties": 10
             },
             {
               "name": "Jack Drayton",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 2,
+              "average": 95.9,
+              "oneEighties": 7
             }
           ],
           "session": "evening",
-          "order": 2
+          "order": 2,
+          "winner": "Beau Greaves"
         },
         {
           "id": "r3-04",
@@ -2836,7 +2841,26 @@
       },
       "bestOf": 7,
       "starts": "2026-12-29",
-      "matches": []
+      "matches": [
+        {
+          "id": "r4-02",
+          "slot": 2,
+          "date": "2026-12-30",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Beau Greaves",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Rob Cross",
+              "seed": 24,
+              "country": "GB-ENG"
+            }
+          ],
+          "dateTbc": true
+        }
+      ]
     },
     {
       "id": "qf",
