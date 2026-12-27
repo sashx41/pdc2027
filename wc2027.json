@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-27T14:41:00Z",
-  "checkedAt": "2026-12-27T14:41:00Z",
+  "updatedAt": "2026-12-27T15:11:00Z",
+  "checkedAt": "2026-12-27T15:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2521,13 +2521,13 @@
             {
               "name": "Cor Dekker",
               "country": "NO",
-              "sets": 1
+              "sets": 2
             },
             {
               "name": "Kevin Doets",
               "seed": 17,
               "country": "NL",
-              "sets": 0
+              "sets": 1
             }
           ],
           "session": "afternoon",
