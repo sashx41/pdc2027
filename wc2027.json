@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-27T21:11:00Z",
-  "checkedAt": "2026-12-27T21:11:00Z",
+  "updatedAt": "2026-12-27T21:40:00Z",
+  "checkedAt": "2026-12-27T21:40:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2547,12 +2547,12 @@
             {
               "name": "Beau Greaves",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 2
             },
             {
               "name": "Jack Drayton",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 2
             }
           ],
           "session": "evening",
@@ -2658,7 +2658,7 @@
               "seed": 12,
               "country": "DE",
               "sets": 4,
-              "average": 99.0,
+              "average": 99,
               "oneEighties": 9
             },
             {
@@ -2666,7 +2666,7 @@
               "seed": 21,
               "country": "PL",
               "sets": 2,
-              "average": 102.0,
+              "average": 102,
               "oneEighties": 5
             }
           ],
