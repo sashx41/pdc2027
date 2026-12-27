@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-24T08:30:00Z",
-  "checkedAt": "2026-12-27T12:41:00Z",
+  "updatedAt": "2026-12-27T13:11:19Z",
+  "checkedAt": "2026-12-27T13:11:19Z",
   "rounds": [
     {
       "id": "r1",
@@ -2591,15 +2591,17 @@
           "id": "r3-06",
           "slot": 6,
           "date": "2026-12-27",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Adam Gawlas",
-              "country": "CZ"
+              "country": "CZ",
+              "sets": 0
             },
             {
               "name": "Jermaine Wattimena",
-              "country": "NL"
+              "country": "NL",
+              "sets": 1
             }
           ],
           "session": "afternoon",
