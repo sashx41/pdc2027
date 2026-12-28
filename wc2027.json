@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T20:41:00Z",
-  "checkedAt": "2026-12-28T20:41:00Z",
+  "updatedAt": "2026-12-28T21:11:00Z",
+  "checkedAt": "2026-12-28T21:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2606,7 +2606,7 @@
               "name": "Luke Humphries",
               "seed": 4,
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 3
             },
             {
               "name": "Ritchie Edhouse",
