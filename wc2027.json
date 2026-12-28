@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T15:41:00Z",
-  "checkedAt": "2026-12-28T15:41:00Z",
+  "updatedAt": "2026-12-28T16:11:13Z",
+  "checkedAt": "2026-12-28T16:11:13Z",
   "rounds": [
     {
       "id": "r1",
@@ -2717,22 +2717,27 @@
           "id": "r3-10",
           "slot": 10,
           "date": "2026-12-28",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Justin Hood",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 1,
+              "average": 93.4,
+              "oneEighties": 6
             },
             {
               "name": "Gary Anderson",
               "seed": 18,
               "country": "GB-SCT",
-              "sets": 0
+              "sets": 4,
+              "average": 104.1,
+              "oneEighties": 6
             }
           ],
           "session": "afternoon",
-          "order": 3
+          "order": 3,
+          "winner": "Gary Anderson"
         },
         {
           "id": "r3-11",
