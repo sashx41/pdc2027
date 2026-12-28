@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T07:11:00Z",
-  "checkedAt": "2026-12-28T12:41:17Z",
+  "updatedAt": "2026-12-28T13:11:00Z",
+  "checkedAt": "2026-12-28T13:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2768,16 +2768,18 @@
           "id": "r3-13",
           "slot": 13,
           "date": "2026-12-28",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Alan Soutar",
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "sets": 1
             },
             {
               "name": "Niko Springer",
               "seed": 30,
-              "country": "DE"
+              "country": "DE",
+              "sets": 1
             }
           ],
           "session": "afternoon",
