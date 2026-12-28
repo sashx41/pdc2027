@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T13:43:00Z",
-  "checkedAt": "2026-12-28T13:43:00Z",
+  "updatedAt": "2026-12-28T14:11:11Z",
+  "checkedAt": "2026-12-28T14:11:11Z",
   "rounds": [
     {
       "id": "r1",
@@ -2644,16 +2644,18 @@
           "id": "r3-07",
           "slot": 7,
           "date": "2026-12-28",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Archie Self",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             },
             {
               "name": "Andrew Gilding",
               "seed": 28,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "afternoon",
@@ -2768,22 +2770,27 @@
           "id": "r3-13",
           "slot": 13,
           "date": "2026-12-28",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Alan Soutar",
               "country": "GB-SCT",
-              "sets": 3
+              "sets": 4,
+              "average": 99.4,
+              "oneEighties": 6
             },
             {
               "name": "Niko Springer",
               "seed": 30,
               "country": "DE",
-              "sets": 1
+              "sets": 1,
+              "average": 87.5,
+              "oneEighties": 4
             }
           ],
           "session": "afternoon",
-          "order": 1
+          "order": 1,
+          "winner": "Alan Soutar"
         },
         {
           "id": "r3-14",
