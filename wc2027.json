@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-27T23:12:00Z",
-  "checkedAt": "2026-12-27T23:12:00Z",
+  "updatedAt": "2026-12-28T07:11:00Z",
+  "checkedAt": "2026-12-28T07:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2497,22 +2497,27 @@
           "id": "r3-01",
           "slot": 1,
           "date": "2026-12-27",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Luke Littler",
               "seed": 1,
               "country": "GB-ENG",
-              "sets": 3
+              "sets": 4,
+              "average": 102.1,
+              "oneEighties": 14
             },
             {
               "name": "Scott Williams",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 2,
+              "average": 99.2,
+              "oneEighties": 7
             }
           ],
           "session": "evening",
-          "order": 3
+          "order": 3,
+          "winner": "Luke Littler"
         },
         {
           "id": "r3-02",
@@ -2845,9 +2850,27 @@
       "starts": "2026-12-29",
       "matches": [
         {
+          "id": "r4-01",
+          "slot": 1,
+          "date": "2026-12-29",
+          "session": "evening",
+          "order": 3,
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Luke Littler",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Cor Dekker",
+              "country": "NO"
+            }
+          ]
+        },
+        {
           "id": "r4-02",
           "slot": 2,
-          "date": "2026-12-30",
+          "date": "2026-12-29",
           "status": "scheduled",
           "players": [
             {
@@ -2860,7 +2883,8 @@
               "country": "GB-ENG"
             }
           ],
-          "dateTbc": true
+          "session": "evening",
+          "order": 2
         }
       ]
     },
