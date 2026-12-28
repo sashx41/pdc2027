@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T15:11:10Z",
-  "checkedAt": "2026-12-28T15:11:10Z",
+  "updatedAt": "2026-12-28T15:41:00Z",
+  "checkedAt": "2026-12-28T15:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2649,13 +2649,17 @@
             {
               "name": "Archie Self",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 2,
+              "average": 92.2,
+              "oneEighties": 7
             },
             {
               "name": "Andrew Gilding",
               "seed": 28,
               "country": "GB-ENG",
-              "sets": 4
+              "sets": 4,
+              "average": 96.6,
+              "oneEighties": 10
             }
           ],
           "session": "afternoon",
@@ -2713,16 +2717,18 @@
           "id": "r3-10",
           "slot": 10,
           "date": "2026-12-28",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Justin Hood",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             },
             {
               "name": "Gary Anderson",
               "seed": 18,
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "sets": 0
             }
           ],
           "session": "afternoon",
@@ -2895,6 +2901,25 @@
           ],
           "session": "evening",
           "order": 2
+        },
+        {
+          "id": "r4-04",
+          "slot": 4,
+          "date": "2026-12-30",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Andrew Gilding",
+              "seed": 28,
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Martin Schindler",
+              "seed": 12,
+              "country": "DE"
+            }
+          ]
         }
       ]
     },
