@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T16:11:13Z",
-  "checkedAt": "2026-12-28T16:11:13Z",
+  "updatedAt": "2026-12-28T16:41:15Z",
+  "checkedAt": "2026-12-28T16:41:15Z",
   "rounds": [
     {
       "id": "r1",
@@ -2731,7 +2731,7 @@
               "seed": 18,
               "country": "GB-SCT",
               "sets": 4,
-              "average": 104.1,
+              "average": 103.2,
               "oneEighties": 6
             }
           ],
