@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T14:11:11Z",
-  "checkedAt": "2026-12-28T14:11:11Z",
+  "updatedAt": "2026-12-28T14:41:00Z",
+  "checkedAt": "2026-12-28T14:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2655,7 +2655,7 @@
               "name": "Andrew Gilding",
               "seed": 28,
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 2
             }
           ],
           "session": "afternoon",
