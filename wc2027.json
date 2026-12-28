@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T16:41:15Z",
-  "checkedAt": "2026-12-28T19:11:00Z",
+  "updatedAt": "2026-12-28T19:41:00Z",
+  "checkedAt": "2026-12-28T19:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2743,17 +2743,19 @@
           "id": "r3-11",
           "slot": 11,
           "date": "2026-12-28",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Ross Smith",
               "seed": 7,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Niels Zonneveld",
               "seed": 26,
-              "country": "NL"
+              "country": "NL",
+              "sets": 1
             }
           ],
           "session": "evening",
