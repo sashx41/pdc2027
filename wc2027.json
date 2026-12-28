@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T14:41:00Z",
-  "checkedAt": "2026-12-28T14:41:00Z",
+  "updatedAt": "2026-12-28T15:11:10Z",
+  "checkedAt": "2026-12-28T15:11:10Z",
   "rounds": [
     {
       "id": "r1",
@@ -2644,22 +2644,23 @@
           "id": "r3-07",
           "slot": 7,
           "date": "2026-12-28",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Archie Self",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 2
             },
             {
               "name": "Andrew Gilding",
               "seed": 28,
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 4
             }
           ],
           "session": "afternoon",
-          "order": 2
+          "order": 2,
+          "winner": "Andrew Gilding"
         },
         {
           "id": "r3-08",
