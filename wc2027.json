@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-28T23:11:00Z",
-  "checkedAt": "2026-12-29T12:41:00Z",
+  "updatedAt": "2026-12-29T13:11:06Z",
+  "checkedAt": "2026-12-29T13:11:06Z",
   "rounds": [
     {
       "id": "r1",
@@ -2829,15 +2829,17 @@
           "id": "r3-14",
           "slot": 14,
           "date": "2026-12-29",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Cam Crabtree",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             },
             {
               "name": "Man Lok Leung",
-              "country": "HK"
+              "country": "HK",
+              "sets": 1
             }
           ],
           "session": "afternoon",
