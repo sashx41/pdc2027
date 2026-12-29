@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T19:41:00Z",
-  "checkedAt": "2026-12-29T19:41:00Z",
+  "updatedAt": "2026-12-29T20:12:00Z",
+  "checkedAt": "2026-12-29T20:12:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2867,12 +2867,12 @@
               "name": "Michael van Gerwen",
               "seed": 6,
               "country": "NL",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Ryan Joyce",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3
             }
           ],
           "session": "evening",
@@ -2956,7 +2956,6 @@
           "slot": 3,
           "date": "2026-12-30",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Luke Humphries",
@@ -2966,14 +2965,15 @@
               "name": "Jermaine Wattimena",
               "country": "NL"
             }
-          ]
+          ],
+          "session": "afternoon",
+          "order": 1
         },
         {
           "id": "r4-04",
           "slot": 4,
           "date": "2026-12-30",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Andrew Gilding",
@@ -2985,14 +2985,15 @@
               "seed": 12,
               "country": "DE"
             }
-          ]
+          ],
+          "session": "evening",
+          "order": 2
         },
         {
           "id": "r4-05",
           "slot": 5,
           "date": "2026-12-30",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Daryl Gurney",
@@ -3002,14 +3003,15 @@
               "name": "Gary Anderson",
               "country": "GB-SCT"
             }
-          ]
+          ],
+          "session": "evening",
+          "order": 3
         },
         {
           "id": "r4-06",
           "slot": 6,
           "date": "2026-12-30",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Ross Smith",
@@ -3019,14 +3021,15 @@
               "name": "Stephen Bunting",
               "country": "GB-ENG"
             }
-          ]
+          ],
+          "session": "afternoon",
+          "order": 2
         },
         {
           "id": "r4-07",
           "slot": 7,
           "date": "2026-12-30",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Alan Soutar",
@@ -3036,7 +3039,9 @@
               "name": "Cam Crabtree",
               "country": "GB-ENG"
             }
-          ]
+          ],
+          "session": "evening",
+          "order": 1
         }
       ]
     },
