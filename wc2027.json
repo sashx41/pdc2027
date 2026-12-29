@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T22:13:00Z",
-  "checkedAt": "2026-12-29T22:13:00Z",
+  "updatedAt": "2026-12-29T22:41:17Z",
+  "checkedAt": "2026-12-29T22:41:17Z",
   "rounds": [
     {
       "id": "r1",
@@ -2930,12 +2930,12 @@
             {
               "name": "Luke Littler",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 2
             },
             {
               "name": "Cor Dekker",
               "country": "NO",
-              "sets": 0
+              "sets": 1
             }
           ]
         },
@@ -2949,7 +2949,7 @@
               "name": "Beau Greaves",
               "country": "GB-ENG",
               "sets": 2,
-              "average": 91.0,
+              "average": 91,
               "oneEighties": 3
             },
             {
