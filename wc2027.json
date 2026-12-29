@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T21:41:00Z",
-  "checkedAt": "2026-12-29T21:41:00Z",
+  "updatedAt": "2026-12-29T22:13:00Z",
+  "checkedAt": "2026-12-29T22:13:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2925,15 +2925,17 @@
           "date": "2026-12-29",
           "session": "evening",
           "order": 3,
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Luke Littler",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Cor Dekker",
-              "country": "NO"
+              "country": "NO",
+              "sets": 0
             }
           ]
         },
@@ -2941,22 +2943,27 @@
           "id": "r4-02",
           "slot": 2,
           "date": "2026-12-29",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Beau Greaves",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 2,
+              "average": 91.0,
+              "oneEighties": 3
             },
             {
               "name": "Rob Cross",
               "seed": 24,
               "country": "GB-ENG",
-              "sets": 3
+              "sets": 4,
+              "average": 103.5,
+              "oneEighties": 6
             }
           ],
           "session": "evening",
-          "order": 2
+          "order": 2,
+          "winner": "Rob Cross"
         },
         {
           "id": "r4-03",
