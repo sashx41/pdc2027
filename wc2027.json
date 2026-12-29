@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T15:11:00Z",
-  "checkedAt": "2026-12-29T15:11:00Z",
+  "updatedAt": "2026-12-29T15:41:00Z",
+  "checkedAt": "2026-12-29T15:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1460,7 +1460,7 @@
               "oneEighties": 1
             },
             {
-              "name": "Jos\u00e9 Marques",
+              "name": "José Marques",
               "country": "PT",
               "sets": 0,
               "average": 94,
@@ -1613,7 +1613,7 @@
               "oneEighties": 4
             },
             {
-              "name": "Anton \u00d6stlund",
+              "name": "Anton Östlund",
               "country": "SE",
               "sets": 2,
               "average": 86.9,
@@ -2873,21 +2873,26 @@
           "id": "r3-16",
           "slot": 16,
           "date": "2026-12-29",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Max Hopp",
               "country": "DE",
-              "sets": 2
+              "sets": 2,
+              "average": 88.2,
+              "oneEighties": 6
             },
             {
               "name": "Dave Chisnall",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 4,
+              "average": 93.5,
+              "oneEighties": 6
             }
           ],
           "session": "afternoon",
-          "order": 2
+          "order": 2,
+          "winner": "Dave Chisnall"
         }
       ]
     },
