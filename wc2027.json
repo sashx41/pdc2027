@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T13:40:59Z",
-  "checkedAt": "2026-12-29T13:40:59Z",
+  "updatedAt": "2026-12-29T14:11:16Z",
+  "checkedAt": "2026-12-29T14:11:16Z",
   "rounds": [
     {
       "id": "r1",
@@ -2829,21 +2829,26 @@
           "id": "r3-14",
           "slot": 14,
           "date": "2026-12-29",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Cam Crabtree",
               "country": "GB-ENG",
-              "sets": 3
+              "sets": 4,
+              "average": 93.6,
+              "oneEighties": 7
             },
             {
               "name": "Man Lok Leung",
               "country": "HK",
-              "sets": 1
+              "sets": 2,
+              "average": 88.5,
+              "oneEighties": 8
             }
           ],
           "session": "afternoon",
-          "order": 1
+          "order": 1,
+          "winner": "Cam Crabtree"
         },
         {
           "id": "r3-15",
@@ -2980,6 +2985,23 @@
             {
               "name": "Gary Anderson",
               "country": "GB-SCT"
+            }
+          ]
+        },
+        {
+          "id": "r4-07",
+          "slot": 7,
+          "date": "2026-12-30",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Alan Soutar",
+              "country": "GB-SCT"
+            },
+            {
+              "name": "Cam Crabtree",
+              "country": "GB-ENG"
             }
           ]
         }
