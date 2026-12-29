@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T14:11:16Z",
-  "checkedAt": "2026-12-29T14:11:16Z",
+  "updatedAt": "2026-12-29T14:41:05Z",
+  "checkedAt": "2026-12-29T14:41:05Z",
   "rounds": [
     {
       "id": "r1",
@@ -2873,15 +2873,17 @@
           "id": "r3-16",
           "slot": 16,
           "date": "2026-12-29",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Max Hopp",
-              "country": "DE"
+              "country": "DE",
+              "sets": 1
             },
             {
               "name": "Dave Chisnall",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             }
           ],
           "session": "afternoon",
