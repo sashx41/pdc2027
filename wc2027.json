@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T20:12:00Z",
-  "checkedAt": "2026-12-29T20:12:00Z",
+  "updatedAt": "2026-12-29T20:41:00Z",
+  "checkedAt": "2026-12-29T20:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2861,22 +2861,27 @@
           "id": "r3-15",
           "slot": 15,
           "date": "2026-12-29",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Michael van Gerwen",
               "seed": 6,
               "country": "NL",
-              "sets": 1
+              "sets": 2,
+              "average": 90,
+              "oneEighties": 10
             },
             {
               "name": "Ryan Joyce",
               "country": "GB-ENG",
-              "sets": 3
+              "sets": 4,
+              "average": 92.3,
+              "oneEighties": 4
             }
           ],
           "session": "evening",
-          "order": 1
+          "order": 1,
+          "winner": "Ryan Joyce"
         },
         {
           "id": "r3-16",
@@ -3042,6 +3047,24 @@
           ],
           "session": "evening",
           "order": 1
+        },
+        {
+          "id": "r4-08",
+          "slot": 8,
+          "date": "2026-12-30",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ryan Joyce",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Dave Chisnall",
+              "country": "GB-ENG"
+            }
+          ],
+          "session": "afternoon",
+          "order": 3
         }
       ]
     },
