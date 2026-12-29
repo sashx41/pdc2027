@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T16:11:00Z",
-  "checkedAt": "2026-12-29T16:11:00Z",
+  "updatedAt": "2026-12-29T16:41:00Z",
+  "checkedAt": "2026-12-29T16:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2790,12 +2790,12 @@
               "name": "Stephen Bunting",
               "seed": 10,
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3
             },
             {
               "name": "Raymond van Barneveld",
               "country": "NL",
-              "sets": 0
+              "sets": 1
             }
           ],
           "session": "afternoon",
