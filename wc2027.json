@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T22:41:17Z",
-  "checkedAt": "2026-12-29T22:41:17Z",
+  "updatedAt": "2026-12-29T23:11:15Z",
+  "checkedAt": "2026-12-29T23:11:15Z",
   "rounds": [
     {
       "id": "r1",
@@ -2925,19 +2925,24 @@
           "date": "2026-12-29",
           "session": "evening",
           "order": 3,
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Luke Littler",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 4,
+              "average": 103.5,
+              "oneEighties": 9
             },
             {
               "name": "Cor Dekker",
               "country": "NO",
-              "sets": 1
+              "sets": 1,
+              "average": 90.8,
+              "oneEighties": 1
             }
-          ]
+          ],
+          "winner": "Luke Littler"
         },
         {
           "id": "r4-02",
@@ -2980,8 +2985,8 @@
               "country": "NL"
             }
           ],
-          "session": "afternoon",
-          "order": 1
+          "session": "evening",
+          "order": 2
         },
         {
           "id": "r4-04",
@@ -3000,7 +3005,7 @@
               "country": "DE"
             }
           ],
-          "session": "evening",
+          "session": "afternoon",
           "order": 2
         },
         {
@@ -3018,7 +3023,7 @@
               "country": "GB-SCT"
             }
           ],
-          "session": "evening",
+          "session": "afternoon",
           "order": 3
         },
         {
@@ -3036,8 +3041,8 @@
               "country": "GB-ENG"
             }
           ],
-          "session": "afternoon",
-          "order": 2
+          "session": "evening",
+          "order": 1
         },
         {
           "id": "r4-07",
@@ -3054,7 +3059,7 @@
               "country": "GB-ENG"
             }
           ],
-          "session": "evening",
+          "session": "afternoon",
           "order": 1
         },
         {
@@ -3072,7 +3077,7 @@
               "country": "GB-ENG"
             }
           ],
-          "session": "afternoon",
+          "session": "evening",
           "order": 3
         }
       ]
@@ -3085,7 +3090,26 @@
       },
       "bestOf": 9,
       "starts": "2027-01-01",
-      "matches": []
+      "matches": [
+        {
+          "id": "qf-1",
+          "slot": 1,
+          "date": "2027-01-01",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Luke Littler",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Rob Cross",
+              "seed": 24,
+              "country": "GB-ENG"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sf",
