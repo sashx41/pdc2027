@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T16:41:00Z",
-  "checkedAt": "2026-12-29T16:41:00Z",
+  "updatedAt": "2026-12-29T17:13:00Z",
+  "checkedAt": "2026-12-29T17:13:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2784,22 +2784,27 @@
           "id": "r3-12",
           "slot": 12,
           "date": "2026-12-29",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Stephen Bunting",
               "seed": 10,
               "country": "GB-ENG",
-              "sets": 3
+              "sets": 4,
+              "average": 98.3,
+              "oneEighties": 8
             },
             {
               "name": "Raymond van Barneveld",
               "country": "NL",
-              "sets": 1
+              "sets": 1,
+              "average": 92.8,
+              "oneEighties": 5
             }
           ],
           "session": "afternoon",
-          "order": 3
+          "order": 3,
+          "winner": "Stephen Bunting"
         },
         {
           "id": "r3-13",
@@ -2994,6 +2999,23 @@
             {
               "name": "Gary Anderson",
               "country": "GB-SCT"
+            }
+          ]
+        },
+        {
+          "id": "r4-06",
+          "slot": 6,
+          "date": "2026-12-30",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Ross Smith",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Stephen Bunting",
+              "country": "GB-ENG"
             }
           ]
         },
