@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-30T14:11:37Z",
-  "checkedAt": "2026-12-30T14:11:37Z",
+  "updatedAt": "2026-12-30T14:40:00Z",
+  "checkedAt": "2026-12-30T14:40:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2992,17 +2992,19 @@
           "id": "r4-04",
           "slot": 4,
           "date": "2026-12-30",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Andrew Gilding",
               "seed": 28,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             },
             {
               "name": "Martin Schindler",
               "seed": 12,
-              "country": "DE"
+              "country": "DE",
+              "sets": 1
             }
           ],
           "session": "afternoon",
