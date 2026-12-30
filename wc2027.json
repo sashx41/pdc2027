@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-30T13:11:00Z",
-  "checkedAt": "2026-12-30T13:11:00Z",
+  "updatedAt": "2026-12-30T13:41:00Z",
+  "checkedAt": "2026-12-30T13:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3053,12 +3053,12 @@
             {
               "name": "Alan Soutar",
               "country": "GB-SCT",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Cam Crabtree",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 3
             }
           ],
           "session": "afternoon",
