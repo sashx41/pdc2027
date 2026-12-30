@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-30T16:11:14Z",
-  "checkedAt": "2026-12-30T16:11:14Z",
+  "updatedAt": "2026-12-30T16:41:16Z",
+  "checkedAt": "2026-12-30T16:41:16Z",
   "rounds": [
     {
       "id": "r1",
@@ -3019,21 +3019,26 @@
           "id": "r4-05",
           "slot": 5,
           "date": "2026-12-30",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Daryl Gurney",
               "country": "GB-NIR",
-              "sets": 0
+              "sets": 0,
+              "average": 94.0,
+              "oneEighties": 2
             },
             {
               "name": "Gary Anderson",
               "country": "GB-SCT",
-              "sets": 1
+              "sets": 4,
+              "average": 100.8,
+              "oneEighties": 8
             }
           ],
           "session": "afternoon",
-          "order": 3
+          "order": 3,
+          "winner": "Gary Anderson"
         },
         {
           "id": "r4-06",
