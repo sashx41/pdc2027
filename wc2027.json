@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-30T21:42:00Z",
-  "checkedAt": "2026-12-30T21:42:00Z",
+  "updatedAt": "2026-12-30T22:11:00Z",
+  "checkedAt": "2026-12-30T22:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2979,12 +2979,16 @@
             {
               "name": "Luke Humphries",
               "country": "GB-ENG",
-              "sets": 4
+              "sets": 4,
+              "average": 100.9,
+              "oneEighties": 7
             },
             {
               "name": "Jermaine Wattimena",
               "country": "NL",
-              "sets": 1
+              "sets": 1,
+              "average": 91.5,
+              "oneEighties": 3
             }
           ],
           "session": "evening",
@@ -3097,15 +3101,17 @@
           "id": "r4-08",
           "slot": 8,
           "date": "2026-12-30",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Ryan Joyce",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Dave Chisnall",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "evening",
