@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-30T16:41:16Z",
-  "checkedAt": "2026-12-30T19:11:00Z",
+  "updatedAt": "2026-12-30T19:41:00Z",
+  "checkedAt": "2026-12-30T19:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3044,15 +3044,17 @@
           "id": "r4-06",
           "slot": 6,
           "date": "2026-12-30",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Ross Smith",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Stephen Bunting",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             }
           ],
           "session": "evening",
