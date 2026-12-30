@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-29T23:11:15Z",
-  "checkedAt": "2026-12-30T12:41:21Z",
+  "updatedAt": "2026-12-30T13:11:00Z",
+  "checkedAt": "2026-12-30T13:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3048,15 +3048,17 @@
           "id": "r4-07",
           "slot": 7,
           "date": "2026-12-30",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Alan Soutar",
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "sets": 0
             },
             {
               "name": "Cam Crabtree",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             }
           ],
           "session": "afternoon",
