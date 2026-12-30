@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-30T15:41:02Z",
-  "checkedAt": "2026-12-30T15:41:02Z",
+  "updatedAt": "2026-12-30T16:11:14Z",
+  "checkedAt": "2026-12-30T16:11:14Z",
   "rounds": [
     {
       "id": "r1",
@@ -2992,37 +2992,44 @@
           "id": "r4-04",
           "slot": 4,
           "date": "2026-12-30",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Andrew Gilding",
               "seed": 28,
               "country": "GB-ENG",
-              "sets": 3
+              "sets": 4,
+              "average": 92.9,
+              "oneEighties": 6
             },
             {
               "name": "Martin Schindler",
               "seed": 12,
               "country": "DE",
-              "sets": 3
+              "sets": 3,
+              "average": 94.8,
+              "oneEighties": 7
             }
           ],
           "session": "afternoon",
-          "order": 2
+          "order": 2,
+          "winner": "Andrew Gilding"
         },
         {
           "id": "r4-05",
           "slot": 5,
           "date": "2026-12-30",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Daryl Gurney",
-              "country": "GB-NIR"
+              "country": "GB-NIR",
+              "sets": 0
             },
             {
               "name": "Gary Anderson",
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "sets": 1
             }
           ],
           "session": "afternoon",
