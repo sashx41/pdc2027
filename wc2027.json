@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-30T21:11:00Z",
-  "checkedAt": "2026-12-30T21:11:00Z",
+  "updatedAt": "2026-12-30T21:42:00Z",
+  "checkedAt": "2026-12-30T21:42:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -2974,12 +2974,12 @@
           "id": "r4-03",
           "slot": 3,
           "date": "2026-12-30",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Luke Humphries",
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 4
             },
             {
               "name": "Jermaine Wattimena",
@@ -2988,7 +2988,8 @@
             }
           ],
           "session": "evening",
-          "order": 2
+          "order": 2,
+          "winner": "Luke Humphries"
         },
         {
           "id": "r4-04",
@@ -3135,6 +3136,24 @@
             {
               "name": "Rob Cross",
               "seed": 24,
+              "country": "GB-ENG"
+            }
+          ]
+        },
+        {
+          "id": "qf-2",
+          "slot": 2,
+          "date": "2027-01-01",
+          "status": "scheduled",
+          "dateTbc": true,
+          "players": [
+            {
+              "name": "Luke Humphries",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Andrew Gilding",
+              "seed": 28,
               "country": "GB-ENG"
             }
           ]
