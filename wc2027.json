@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-30T22:41:00Z",
-  "checkedAt": "2026-12-30T22:41:00Z",
+  "updatedAt": "2026-12-31T23:11:00Z",
+  "checkedAt": "2026-12-31T23:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3101,21 +3101,26 @@
           "id": "r4-08",
           "slot": 8,
           "date": "2026-12-30",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Ryan Joyce",
               "country": "GB-ENG",
-              "sets": 3
+              "sets": 4,
+              "average": 94.7,
+              "oneEighties": 6
             },
             {
               "name": "Dave Chisnall",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 3,
+              "average": 92.2,
+              "oneEighties": 10
             }
           ],
           "session": "evening",
-          "order": 3
+          "order": 3,
+          "winner": "Ryan Joyce"
         }
       ]
     },
@@ -3133,7 +3138,6 @@
           "slot": 1,
           "date": "2027-01-01",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Luke Littler",
@@ -3144,14 +3148,15 @@
               "seed": 24,
               "country": "GB-ENG"
             }
-          ]
+          ],
+          "session": "evening",
+          "order": 2
         },
         {
           "id": "qf-2",
           "slot": 2,
           "date": "2027-01-01",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Luke Humphries",
@@ -3162,14 +3167,15 @@
               "seed": 28,
               "country": "GB-ENG"
             }
-          ]
+          ],
+          "session": "evening",
+          "order": 1
         },
         {
           "id": "qf-3",
           "slot": 3,
           "date": "2027-01-01",
           "status": "scheduled",
-          "dateTbc": true,
           "players": [
             {
               "name": "Gary Anderson",
@@ -3179,7 +3185,28 @@
               "name": "Ross Smith",
               "country": "GB-ENG"
             }
-          ]
+          ],
+          "session": "afternoon",
+          "order": 2
+        },
+        {
+          "id": "qf-4",
+          "slot": 4,
+          "date": "2027-01-01",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Alan Soutar",
+              "country": "GB-SCT"
+            },
+            {
+              "name": "Ryan Joyce",
+              "country": "GB-ENG",
+              "seed": 27
+            }
+          ],
+          "session": "afternoon",
+          "order": 1
         }
       ]
     },
