@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2027-01-01T15:41:00Z",
-  "checkedAt": "2027-01-01T15:41:00Z",
+  "updatedAt": "2027-01-01T16:11:00Z",
+  "checkedAt": "2027-01-01T16:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3175,21 +3175,26 @@
           "id": "qf-3",
           "slot": 3,
           "date": "2027-01-01",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Gary Anderson",
               "country": "GB-SCT",
-              "sets": 2
+              "sets": 2,
+              "average": 99.7,
+              "oneEighties": 14
             },
             {
               "name": "Ross Smith",
               "country": "GB-ENG",
-              "sets": 4
+              "sets": 5,
+              "average": 102.5,
+              "oneEighties": 10
             }
           ],
           "session": "afternoon",
-          "order": 2
+          "order": 2,
+          "winner": "Ross Smith"
         },
         {
           "id": "qf-4",
@@ -3227,7 +3232,27 @@
       },
       "bestOf": 11,
       "starts": "2027-01-02",
-      "matches": []
+      "matches": [
+        {
+          "id": "sf-2",
+          "slot": 2,
+          "date": "2027-01-02",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Ross Smith",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Ryan Joyce",
+              "seed": 27,
+              "country": "GB-ENG"
+            }
+          ],
+          "session": "evening",
+          "order": 1
+        }
+      ]
     },
     {
       "id": "f",
