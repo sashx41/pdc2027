@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2027-01-01T15:11:00Z",
-  "checkedAt": "2027-01-01T15:11:00Z",
+  "updatedAt": "2027-01-01T15:41:00Z",
+  "checkedAt": "2027-01-01T15:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3180,12 +3180,12 @@
             {
               "name": "Gary Anderson",
               "country": "GB-SCT",
-              "sets": 1
+              "sets": 2
             },
             {
               "name": "Ross Smith",
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 4
             }
           ],
           "session": "afternoon",
