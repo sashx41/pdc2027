@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2027-01-01T14:16:00Z",
-  "checkedAt": "2027-01-01T14:16:00Z",
+  "updatedAt": "2027-01-01T14:45:00Z",
+  "checkedAt": "2027-01-01T14:45:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3175,15 +3175,17 @@
           "id": "qf-3",
           "slot": 3,
           "date": "2027-01-01",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Gary Anderson",
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "sets": 0
             },
             {
               "name": "Ross Smith",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "afternoon",
@@ -3198,13 +3200,17 @@
             {
               "name": "Alan Soutar",
               "country": "GB-SCT",
-              "sets": 1
+              "sets": 1,
+              "average": 91.7,
+              "oneEighties": 2
             },
             {
               "name": "Ryan Joyce",
               "country": "GB-ENG",
               "seed": 27,
-              "sets": 5
+              "sets": 5,
+              "average": 95.6,
+              "oneEighties": 8
             }
           ],
           "session": "afternoon",
