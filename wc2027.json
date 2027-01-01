@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2026-12-31T23:11:00Z",
-  "checkedAt": "2027-01-01T12:41:00Z",
+  "updatedAt": "2027-01-01T13:11:00Z",
+  "checkedAt": "2027-01-01T13:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3032,7 +3032,7 @@
               "name": "Daryl Gurney",
               "country": "GB-NIR",
               "sets": 0,
-              "average": 94.0,
+              "average": 94,
               "oneEighties": 2
             },
             {
@@ -3193,16 +3193,18 @@
           "id": "qf-4",
           "slot": 4,
           "date": "2027-01-01",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Alan Soutar",
-              "country": "GB-SCT"
+              "country": "GB-SCT",
+              "sets": 0
             },
             {
               "name": "Ryan Joyce",
               "country": "GB-ENG",
-              "seed": 27
+              "seed": 27,
+              "sets": 1
             }
           ],
           "session": "afternoon",
