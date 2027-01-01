@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2027-01-01T14:45:00Z",
-  "checkedAt": "2027-01-01T14:45:00Z",
+  "updatedAt": "2027-01-01T15:11:00Z",
+  "checkedAt": "2027-01-01T15:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -1460,7 +1460,7 @@
               "oneEighties": 1
             },
             {
-              "name": "José Marques",
+              "name": "Jos\u00e9 Marques",
               "country": "PT",
               "sets": 0,
               "average": 94,
@@ -1613,7 +1613,7 @@
               "oneEighties": 4
             },
             {
-              "name": "Anton Östlund",
+              "name": "Anton \u00d6stlund",
               "country": "SE",
               "sets": 2,
               "average": 86.9,
@@ -3180,12 +3180,12 @@
             {
               "name": "Gary Anderson",
               "country": "GB-SCT",
-              "sets": 0
+              "sets": 1
             },
             {
               "name": "Ross Smith",
               "country": "GB-ENG",
-              "sets": 0
+              "sets": 2
             }
           ],
           "session": "afternoon",
