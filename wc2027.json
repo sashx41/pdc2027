@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2027-01-01T22:11:00Z",
-  "checkedAt": "2027-01-01T22:11:00Z",
+  "updatedAt": "2027-01-01T22:41:00Z",
+  "checkedAt": "2027-01-01T22:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3137,22 +3137,27 @@
           "id": "qf-1",
           "slot": 1,
           "date": "2027-01-01",
-          "status": "live",
+          "status": "done",
           "players": [
             {
               "name": "Luke Littler",
               "country": "GB-ENG",
-              "sets": 4
+              "sets": 5,
+              "average": 106.0,
+              "oneEighties": 13
             },
             {
               "name": "Rob Cross",
               "seed": 24,
               "country": "GB-ENG",
-              "sets": 2
+              "sets": 3,
+              "average": 103.6,
+              "oneEighties": 15
             }
           ],
           "session": "evening",
-          "order": 2
+          "order": 2,
+          "winner": "Luke Littler"
         },
         {
           "id": "qf-2",
@@ -3243,6 +3248,23 @@
       "starts": "2027-01-02",
       "matches": [
         {
+          "id": "sf-1",
+          "slot": 1,
+          "date": "2027-01-02",
+          "status": "scheduled",
+          "players": [
+            {
+              "name": "Luke Littler",
+              "country": "GB-ENG"
+            },
+            {
+              "name": "Luke Humphries",
+              "country": "GB-ENG"
+            }
+          ],
+          "dateTbc": true
+        },
+        {
           "id": "sf-2",
           "slot": 2,
           "date": "2027-01-02",
@@ -3258,8 +3280,7 @@
               "country": "GB-ENG"
             }
           ],
-          "session": "evening",
-          "order": 1
+          "dateTbc": true
         }
       ]
     },
