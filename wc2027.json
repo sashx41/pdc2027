@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2027-01-01T20:40:00Z",
-  "checkedAt": "2027-01-01T20:40:00Z",
+  "updatedAt": "2027-01-01T21:11:00Z",
+  "checkedAt": "2027-01-01T21:11:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3137,16 +3137,18 @@
           "id": "qf-1",
           "slot": 1,
           "date": "2027-01-01",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Luke Littler",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             },
             {
               "name": "Rob Cross",
               "seed": 24,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             }
           ],
           "session": "evening",
@@ -3161,13 +3163,17 @@
             {
               "name": "Luke Humphries",
               "country": "GB-ENG",
-              "sets": 5
+              "sets": 5,
+              "average": 101.8,
+              "oneEighties": 17
             },
             {
               "name": "Andrew Gilding",
               "seed": 28,
               "country": "GB-ENG",
-              "sets": 1
+              "sets": 1,
+              "average": 93.8,
+              "oneEighties": 9
             }
           ],
           "session": "evening",
