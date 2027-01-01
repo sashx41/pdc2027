@@ -4,8 +4,8 @@
   "venue": "Alexandra Palace, London",
   "firstDay": "2026-12-11",
   "final": "2027-01-03",
-  "updatedAt": "2027-01-01T16:11:00Z",
-  "checkedAt": "2027-01-01T19:11:00Z",
+  "updatedAt": "2027-01-01T19:41:00Z",
+  "checkedAt": "2027-01-01T19:41:00Z",
   "rounds": [
     {
       "id": "r1",
@@ -3156,16 +3156,18 @@
           "id": "qf-2",
           "slot": 2,
           "date": "2027-01-01",
-          "status": "scheduled",
+          "status": "live",
           "players": [
             {
               "name": "Luke Humphries",
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 1
             },
             {
               "name": "Andrew Gilding",
               "seed": 28,
-              "country": "GB-ENG"
+              "country": "GB-ENG",
+              "sets": 0
             }
           ],
           "session": "evening",
